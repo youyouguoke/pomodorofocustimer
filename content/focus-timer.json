@@ -1,0 +1,162 @@
+{
+  "title": "Focus Timer – Free Online Countdown for One Session",
+  "description": "Free online focus timer. Pick any length from 1 to 120 minutes, press Start, and get an alarm when your focus session ends. No account needed.",
+  "h1": "Free Focus Timer",
+  "heroText": "This focus timer counts down one session from the moment you press Start. It opens at 25 minutes and takes any length from 1 to 120, shows the time left in the page and in the tab title, then plays your chosen alarm and moves on to the break. It is free and needs no account.",
+  "ctas": [
+    {
+      "label": "Start my session",
+      "href": "/focus-timer/",
+      "primary": true
+    },
+    {
+      "label": "Run full Pomodoro cycles",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-run-one-session",
+      "body": "The dial on this page counts one session down. Set its length, press Start, and the alarm sounds at zero.",
+      "items": [
+        {
+          "body": "Open Settings and set Focus from 1 to 120 minutes. The dial fills with ticks for the whole length.",
+          "title": "Set the minutes"
+        },
+        {
+          "body": "The button under the dial, or the space bar. The ticks go out as the minutes pass, and the page title shows the time left from another tab.",
+          "title": "Press Start"
+        },
+        {
+          "body": "Pause holds the time, Resume continues it, Reset starts the session over.",
+          "title": "Pause, resume or reset"
+        },
+        {
+          "body": "Beep, chime, bell, digital or none at the volume you set, or your own uploaded MP3.",
+          "title": "Hear the alarm"
+        }
+      ],
+      "title": "How to run one session"
+    },
+    {
+      "id": "difference-from-pomodoro",
+      "body": "The home page timer runs focus, short break and long break in turn and switches by itself. This page runs one countdown and stops. Use it when the breaks are already in your calendar, when the session length changes every time, or when you want the simplest dial possible. The 50/10 page sets a 50-minute focus with a 10-minute break for you.",
+      "title": "Difference from the pomodoro cycle"
+    },
+    {
+      "id": "what-the-page-remembers",
+      "body": "The length you set, the alarm you chose, your tasks and the day's finished sessions are kept in this browser's storage and nowhere else; an alarm file you upload is read on your device and never uploaded. No account, no ads, no tracking of a session.",
+      "title": "What the page remembers"
+    },
+    {
+      "id": "choosing-a-length",
+      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session.",
+      "title": "Choosing a length"
+    },
+    {
+      "id": "a-daily-goal",
+      "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score.",
+      "title": "A daily goal"
+    },
+    {
+      "id": "back-to-the-timer",
+      "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start.",
+      "title": "Back to the timer"
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/focus-timer/#app",
+        "name": "Pomodoro Timer",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "url": "https://site.example/focus-timer/",
+        "description": "Free online focus timer that counts down one session from 1 to 120 minutes and plays an alarm when it ends.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Pomodoro Timer"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/focus-timer/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the focus timer free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every length, the alarm and the session counts are free in your browser."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the focus timer work when I switch tabs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The countdown keeps running and the tab title shows the time left. Where your browser allows notifications, you also get one when the session ends."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a length other than 25 minutes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Any whole number of minutes from 1 to 120 works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The timer runs without one and today's sessions, minutes and streak are kept on your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when the countdown ends?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Your chosen alarm plays, a notification appears where the browser allows it, and the break countdown starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it stop me from opening other sites?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. It measures time and rings; it does not block anything."
+            }
+          }
+        ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pomodoro Timer",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Focus Timer",
+            "item": "https://site.example/focus-timer/"
+          }
+        ]
+      }
+    ]
+  }
+}

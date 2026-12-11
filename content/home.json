@@ -1,0 +1,329 @@
+{
+  "title": "Pomodoro Timer – Free Online Focus Timer with Breaks",
+  "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see today's focus minutes on any phone or desktop.",
+  "h1": "Free Pomodoro Timer",
+  "heroText": "Press Start and give one task the next 25 minutes. This pomodoro timer runs in the tab you are reading, with no account, no sign-up and no ads. When the session ends you hear an alarm, the break begins on its own, and the finished session lands on today's record.",
+  "ctas": [
+    {
+      "label": "Start my session",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Try the 50/10 timer",
+      "href": "/50-10-timer/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the timer works",
+      "body": "The dial is the timer. Its sixty ticks are the minutes of the session, and they go out one by one as the session is spent, while the digits count down in the middle. When the session ends the alarm sounds and the timer moves to the break on its own.",
+      "steps": [
+        {
+          "title": "Pick one task",
+          "body": "Type it into the task list under the dial, or just decide it. One task per session is the whole rule."
+        },
+        {
+          "title": "Press Start",
+          "body": "The countdown begins at once. Space does the same, and pauses and resumes afterwards."
+        },
+        {
+          "title": "Work until the alarm",
+          "body": "The label at the top of the dial says Focus or Break, and the browser tab's title shows the time left."
+        },
+        {
+          "title": "Take the break",
+          "body": "Five minutes after a session, fifteen after every fourth one. Tick the task as done and it counts as one finished session."
+        }
+      ]
+    },
+    {
+      "id": "settings-and-limits",
+      "title": "Settings and limits",
+      "body": "Open Settings for everything you may want to change. Each value takes effect on the next session, or at once when the timer is idle.",
+      "items": [
+        {
+          "title": "Lengths from 1 to 120 minutes",
+          "body": "Focus, short break and long break each have their own field, plus how many sessions fall between long breaks."
+        },
+        {
+          "title": "Alarm and volume",
+          "body": "A digital beep, a chime, a bell, none, or your own audio file. The slider sets how loud it plays."
+        },
+        {
+          "title": "Ambient sound",
+          "body": "Rain, a café or brown noise plays while the timer runs and stops with it."
+        },
+        {
+          "title": "Automatic starts",
+          "body": "Start the next break, the next session, or both without a click."
+        },
+        {
+          "title": "Clock and colour",
+          "body": "A 24-hour clock, a dark theme, and fullscreen from the button beside the dial."
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-pomodoro-technique",
+      "title": "What the Pomodoro Technique is",
+      "body": "The Pomodoro Technique is a way of working that Francesco Cirillo worked out as a student in the late 1980s, when he committed to short stretches of study with a tomato-shaped kitchen timer ([Francesco Cirillo](https://www.pomodorotechnique.com/)). Pomodoro is the Italian word for tomato, so a tomato timer is the same thing by another name."
+    },
+    {
+      "id": "why-it-helps-you-start",
+      "title": "Why it helps you start",
+      "body": "A short session is easy to agree to. Twenty-five minutes of one task, written on a dial, is a smaller promise than an open afternoon, so you begin sooner. The break at the end is part of the method, not a reward: it is what lets you give the next session the same attention.",
+      "items": [
+        {
+          "title": "One task at a time",
+          "body": "The task list shows the one thing this session is for, so a second job waits in the list instead of on your mind."
+        },
+        {
+          "title": "A visible end",
+          "body": "The ticks going out and the digits counting down tell you how long is left without your checking a clock."
+        },
+        {
+          "title": "A count you can see",
+          "body": "Today's finished sessions, your focus minutes and your streak sit under the dial and grow as you work."
+        }
+      ]
+    },
+    {
+      "id": "choose-your-session-length",
+      "title": "Choose your session length",
+      "body": "The timer opens on 25 and 5. Change the two lengths in Settings when your work asks for another rhythm, and the timer keeps your choice for next time.",
+      "table": {
+        "caption": "Three focus rhythms and the work they suit",
+        "columns": [
+          "Focus",
+          "Break",
+          "Longer break",
+          "Good for"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "25 min",
+              "5 min",
+              "After every 4th session",
+              "Everyday work and study"
+            ]
+          },
+          {
+            "cells": [
+              "15 min",
+              "5 min",
+              "After every 4th session",
+              "Starting something you keep putting off"
+            ]
+          },
+          {
+            "cells": [
+              "50 min",
+              "10 min",
+              "After every 3rd session",
+              "Writing, programming and design"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "ways-to-use-it",
+      "title": "Ways to use it",
+      "body": "The same dial serves several kinds of session. The lengths change, the working does not.",
+      "items": [
+        {
+          "title": "Study",
+          "body": "One 25-minute session per chapter or problem set, with a short break to stand up. The long break after four is a good place to change subject."
+        },
+        {
+          "title": "Deep work",
+          "body": "Set focus to 50 or 90 minutes and the break to 10, turn the automatic starts on, and leave the tab alone until the alarm."
+        },
+        {
+          "title": "Chores",
+          "body": "A 15-minute session is enough to clear a desk or a sink. The alarm is the permission to stop."
+        },
+        {
+          "title": "A 50/10 day",
+          "body": "For the fifty-minute rhythm there is a page set up for it: the [50/10 timer](/50-10-timer/)."
+        }
+      ]
+    },
+    {
+      "id": "take-a-real-break",
+      "title": "Take a real break",
+      "body": "A break works when it is not more of the same screen. The timer plays its alarm at the end of the session, so you do not have to watch for the moment to get up.",
+      "items": [
+        {
+          "title": "Stand and look away",
+          "body": "Walk to a window, pour water, or stretch. Five minutes passes faster than you expect."
+        },
+        {
+          "title": "Leave the task noted",
+          "body": "Write the next step into the task list before the break, so the next session starts with a sentence and not a search."
+        },
+        {
+          "title": "Keep the long break long",
+          "body": "The fifteen minutes after four sessions is for food and daylight. Leave the desk for it."
+        }
+      ]
+    },
+    {
+      "id": "ambient-sound-or-silence",
+      "title": "Ambient sound or silence",
+      "body": "The timer runs in silence by default and plays only the alarm. If a room is too quiet or too loud, Settings offers rain, a café and brown noise that play under the countdown and stop when the timer stops. Choose none to keep the session silent.",
+      "items": []
+    },
+    {
+      "id": "build-a-daily-habit",
+      "title": "Build a daily habit",
+      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account."
+    },
+    {
+      "id": "start-now",
+      "title": "Start now",
+      "body": "Press Start on the dial above and give one task the next session. The [single focus timer](/focus-timer/) counts one session without breaks."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is one pomodoro 25 minutes long?",
+      "answer": "Cirillo's kitchen timer set the length, and it has lasted because it is a compromise. It is long enough to make real progress on a task and short enough that committing to it feels easy. The fixed end also gives the work a small deadline, which keeps you from drifting off."
+    },
+    {
+      "question": "Does the timer keep running when I switch tabs or lock my phone?",
+      "answer": "Yes. The countdown follows your device's clock, so the alarm and the notification still arrive on time while the tab is in the background. Sessions already on your record stay there either way."
+    },
+    {
+      "question": "Will I hear the alarm if my phone is on silent?",
+      "answer": "No. A muted phone or laptop stays muted, and no web page can override that. If you rely on sound, turn the ringer on before you start, or allow notifications so the end of the session still shows on screen."
+    },
+    {
+      "question": "How many sessions should I do in a day?",
+      "answer": "There is no required number. People who work this way for a whole day often reach about eight sessions, which fills a working day once breaks are taken out. Set a goal you can keep for a week, then adjust it."
+    },
+    {
+      "question": "Do I have to stop when the alarm rings if I am in flow?",
+      "answer": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Pomodoro Timer",
+        "description": "A free online pomodoro timer with no account and no ads.",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://site.example/#org",
+        "name": "Pomodoro Timer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://site.example/#webpage",
+        "url": "https://site.example/",
+        "name": "Pomodoro Timer – Free Online Focus Timer with Breaks",
+        "isPartOf": {
+          "@id": "https://site.example/#website"
+        },
+        "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see today's focus minutes on any phone or desktop.",
+        "breadcrumb": {
+          "@id": "https://site.example/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://site.example/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pomodoro Timer",
+            "item": "https://site.example/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "Pomodoro Timer",
+        "url": "https://site.example/",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Any web browser",
+        "description": "A free online pomodoro timer that counts down focus sessions, switches to breaks with a long break after every fourth session, and records finished sessions without an account.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Focus and break sessions in sequence, with a long break after every fourth session",
+          "Alarm and notification when a session ends",
+          "Today's sessions, focus minutes and streak kept on the device"
+        ],
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is one pomodoro 25 minutes long?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cirillo's kitchen timer set the length, and it has lasted because it is a compromise. It is long enough to make real progress on a task and short enough that committing to it feels easy. The fixed end also gives the work a small deadline, which keeps you from drifting off."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the timer keep running when I switch tabs or lock my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The countdown follows your device's clock, so the alarm and the notification still arrive on time while the tab is in the background. Sessions already on your record stay there either way."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I hear the alarm if my phone is on silent?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. A muted phone or laptop stays muted, and no web page can override that. If you rely on sound, turn the ringer on before you start, or allow notifications so the end of the session still shows on screen."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many sessions should I do in a day?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no required number. People who work this way for a whole day often reach about eight sessions, which fills a working day once breaks are taken out. Set a goal you can keep for a week, then adjust it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I have to stop when the alarm rings if I am in flow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

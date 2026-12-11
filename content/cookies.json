@@ -1,0 +1,74 @@
+{
+  "title": "Pomodoro Timer – Cookie and Storage Policy",
+  "description": "How Pomodoro Timer stores your timer settings, task list and finished sessions in your browser, and what the sign-in and the payment provider set.",
+  "h1": "Cookies and site storage",
+  "heroText": "The free timer sets no advertising or tracking cookies. What it remembers, such as your session lengths, your task list and today's finished sessions, is kept in your own browser, so your focus stats stay on your device.",
+  "ctas": [
+    {
+      "label": "See what Pro adds",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-timer-stores",
+      "title": "What the timer keeps",
+      "body": "This storage belongs to the browser on the device you are using, and it is not sent to an advertising network.",
+      "items": [
+        {
+          "title": "Your settings",
+          "body": "Session lengths and your chosen alarm, so the timer opens the way you left it."
+        },
+        {
+          "title": "Your sessions",
+          "body": "Each finished focus session, which is how the page shows today's count, your minutes and your streak."
+        },
+        {
+          "title": "Your control",
+          "body": "Clearing this site's data in your browser removes all of it. There is no copy elsewhere unless you sign in."
+        }
+      ]
+    },
+    {
+      "id": "when-you-sign-in-or-pay",
+      "title": "When you sign in or pay",
+      "body": "Signing in for the Pro plan sets a login cookie so the site knows it is you. Pro syncs your settings, task list and session history across your devices, which means a copy is kept on the site's server.",
+      "items": [
+        {
+          "title": "Checkout",
+          "body": "Payment is handled by the payment provider, which sets its own cookies under its own policy. Card details never reach this site."
+        },
+        {
+          "title": "Your choices",
+          "body": "Block or delete cookies in your browser settings at any time. The free timer keeps working; signing in will not."
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "These two pages hold the full rules.",
+      "items": [
+        {
+          "title": "Privacy policy",
+          "body": "The [privacy policy](/privacy/) explains what personal data the site holds when you have an account, and how to ask for it to be deleted."
+        },
+        {
+          "title": "Terms of service",
+          "body": "The [terms of service](/terms/) set the rules for using the site and the Pro plan."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies and site storage",
+    "url": "https://site.example/cookies/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}
