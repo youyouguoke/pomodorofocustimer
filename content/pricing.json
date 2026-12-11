@@ -1,0 +1,163 @@
+{
+  "title": "Pomodoro Timer Pricing – Free Plan and Pro",
+  "description": "Pomodoro Timer pricing: the focus timer is free with no account. Pro adds a 3650-item history and use on up to 5 devices, monthly or yearly, and cancels anytime.",
+  "h1": "Pomodoro Timer pricing",
+  "heroText": "The timer is free for anyone who wants to sit down and start a session. Pro is for people who use it every day and want their history kept longer and available on more than one device.",
+  "ctas": [
+    {
+      "label": "Start a free session",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Choose your plan",
+      "body": "Two ways to use the same timer. Pay monthly or pay for a year and spend less.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "For starting a session today. $0. The full timer with breaks and alarms, and today's sessions, minutes and streak on your device."
+        },
+        {
+          "title": "Pro",
+          "body": "For daily use. $1.99 a month, billed monthly. Renews each month until you cancel."
+        },
+        {
+          "title": "Pro (yearly)",
+          "body": "For people who will keep using it. $1.33 a month, save 33% against the monthly plan, billed $15.99 yearly."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "Free vs Pro",
+      "body": "These are the rows that differ. Everything else about the timer is the same on both plans.",
+      "table": {
+        "caption": "What separates the free timer from Pro",
+        "columns": [
+          "Free",
+          "Pro"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "History",
+              "Today's sessions, minutes and streak"
+            ]
+          },
+          {
+            "cells": [
+              "Devices",
+              "The browser you are using"
+            ]
+          },
+          {
+            "cells": [
+              "Account",
+              "Not needed"
+            ]
+          },
+          {
+            "cells": [
+              "Cancel",
+              "Nothing to cancel"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-11"
+      }
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Secure checkout. You can cancel any time."
+    }
+  ],
+  "faq": [
+    {
+      "question": "How does Pro billing work?",
+      "answer": "You pay in advance for the period you chose. The monthly plan renews each month and the yearly plan renews each year until you cancel."
+    },
+    {
+      "question": "How do I cancel?",
+      "answer": "You may cancel at any time, and cancelling stops the next charge. If you would like us to do it for you, write through the form on the contact page with the email you paid with."
+    },
+    {
+      "question": "What happens to my access when I cancel?",
+      "answer": "Nothing changes right away. Pro keeps working until the end of the period you already paid for, then your account returns to the free plan."
+    },
+    {
+      "question": "Can I get a refund?",
+      "answer": "There is no fixed refund window. Payments are handled by the payment provider under its buyer rules and the consumer law that applies to you. To ask for a refund, write through the form on the [contact page](/contact/) with the date of the charge and the plan you bought."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Product",
+        "@id": "https://site.example/pricing/#pro",
+        "name": "Pro",
+        "description": "Paid plan of Pomodoro Timer with a 3650-item history and use on up to 5 devices.",
+        "brand": {
+          "@type": "Organization",
+          "name": "Pomodoro Timer"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "1.99",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro (yearly)",
+            "price": "15.99",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/pricing/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Pro billing work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You pay in advance for the period you chose. The monthly plan renews each month and the yearly plan renews each year until you cancel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You may cancel at any time, and cancelling stops the next charge."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens to my access when I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pro keeps working until the end of the period you already paid for, then your account returns to the free plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I get a refund?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "There is no fixed refund window. Payments are handled by the payment provider under its buyer rules and the consumer law that applies to you. Ask through the contact page form with the date of the charge and the plan you bought."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

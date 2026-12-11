@@ -1,0 +1,60 @@
+{
+  "title": "Refund Policy – Pomodoro Timer",
+  "description": "How to cancel the Pomodoro Timer Pro plan, what happens to your access after you cancel, and how to ask for a refund through the contact form.",
+  "h1": "Refund Policy and Cancellation Terms",
+  "heroText": "This policy applies to the paid Pro plan. The free timer costs nothing, so there is nothing to cancel or refund on it.",
+  "ctas": [
+    {
+      "label": "See what Pro includes",
+      "href": "/pricing/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancel-anytime",
+      "title": "Cancel at any time",
+      "body": "You can cancel your Pro subscription whenever you want. Cancelling stops the next charge and takes nothing away immediately.",
+      "items": [
+        {
+          "title": "Your access continues",
+          "body": "The plan keeps working until the end of the period you already paid for, whether that period is a month or a year."
+        },
+        {
+          "title": "How to cancel",
+          "body": "Write through the [contact form](/contact/) from the address you signed in with. Ask before the renewal date so the next charge is stopped in time."
+        }
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Asking for a refund",
+      "body": "Pomodoro Timer offers no money-back guarantee and no fixed refund window. You can still ask for a refund, and each request is looked at on its own.",
+      "items": [
+        {
+          "title": "What to include",
+          "body": "Send the address you paid with, the date of the payment, the plan you bought and the reason for your request through the [contact form](/contact/)."
+        },
+        {
+          "title": "What happens next",
+          "body": "Your request is reviewed and answered through the same form. A refund that is granted goes back through the payment provider to the original payment method."
+        }
+      ]
+    },
+    {
+      "id": "payments-and-your-rights",
+      "title": "Payments and your rights",
+      "body": "Payments are processed by the site's payment provider and covered by its buyer rules and by the consumer law that applies to you. Nothing on this page limits any right the law gives you, including a right to a refund."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy and Cancellation Terms",
+    "url": "https://site.example/refund/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}

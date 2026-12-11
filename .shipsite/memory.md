@@ -1,0 +1,23 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+- 2026-12-11 · 番茄钟站点的首屏是一枚代码绘制的刻度表盘（深青绿底、番茄红刻度、奶油色主按钮），不请求任何图片或绘图密钥；手机上 Start 必须在首屏上半部，表盘 280px。 — why: 本工作区没有绘图密钥也没有官方媒体；首屏渲染实测手机上表盘过大把 Start 压到中线以下。 (from run_3813362f-4df-design)
+
+## Open issues
+_(none yet)_
+
+## Lessons
+- 2026-12-11 · 退款规则必须写进产品方案的 /refund/ 页规格（eligibility、process、timing 齐全）：定价合同 monetization/1.3 没有退款字段，文案冻结拿不到退款条款就会停。 — why: 2026-12-11 文案冻结因无退款条款停摆，定价环节无法承载该规则。 (from dijiang:turn_2dd6ba36d2fd4b548c3f)

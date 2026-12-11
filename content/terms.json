@@ -1,0 +1,55 @@
+{
+  "title": "Terms of Service – Pomodoro Timer",
+  "description": "The terms for using Pomodoro Timer: what the free timer and the Pro plan provide, how subscriptions renew and end, and what the site does not promise.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover the free timer and the paid Pro plan. By using the site you accept them.",
+  "ctas": [
+    {
+      "label": "Contact Pomodoro Timer",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "Pomodoro Timer is an independent site run by its owner. It is not affiliated with the makers of any other timer or productivity app."
+    },
+    {
+      "id": "using-the-timer",
+      "title": "Using the free timer",
+      "body": "The timer runs in your browser and keeps its records on your device. Clearing your browser's data can erase those records, so copy anything you want to keep. How the information is handled is in the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "the-pro-plan",
+      "title": "The Pro plan",
+      "body": "Pro is a subscription that renews at the end of each period until you cancel it. Cancelling, access after cancelling and refunds are governed by the [refund policy](/refund/)."
+    },
+    {
+      "id": "fair-use",
+      "title": "Fair use",
+      "body": "Do not overload the site with automated requests, try to interfere with how it works, or use it to break any law."
+    },
+    {
+      "id": "no-guarantee",
+      "title": "No guarantee of results",
+      "body": "The site is provided as it is. It does not promise a particular amount of focus, output or improvement, and it may pause for maintenance. Nothing here limits rights the law gives you."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "The terms may be updated as the site changes, and the current version is always this page. The latest site changes are listed on the [updates page](/updates/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "url": "https://site.example/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}

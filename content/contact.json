@@ -1,0 +1,78 @@
+{
+  "title": "Contact Pomodoro Timer – Send a Bug, Idea or Billing Question",
+  "description": "Write to the maker of Pomodoro Timer about a wrong result, a missing feature, a Pro billing question or your data. The form says what to include for each.",
+  "h1": "Contact Pomodoro Timer",
+  "heroText": "Use the form on this page to write to the person who runs Pomodoro Timer. Messages go into the site's own inbox and are read in the order they arrive, so include what you saw and what you expected in one message.",
+  "ctas": [
+    {
+      "label": "Open the free timer",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Pick the case that fits your message and add the details named under it. They are what turn a note into something that can be fixed or answered.",
+      "items": [
+        {
+          "title": "A timer that behaved oddly",
+          "body": "Say which browser and device you used, the session lengths you set, and what happened instead of the alarm, the automatic short break or the tab-title countdown."
+        },
+        {
+          "title": "A feature you want",
+          "body": "Describe the result you wanted: how you work, and what the timer would need to show or do."
+        },
+        {
+          "title": "Your focus stats",
+          "body": "If today's count, focus minutes or your streak looked wrong, send the session lengths and roughly when you started and stopped."
+        },
+        {
+          "title": "A Pro plan or billing question",
+          "body": "Include the email address you paid with and whether you pay monthly or yearly. Refunds follow the [refund and cancellation policy](/refund/)."
+        },
+        {
+          "title": "Your data",
+          "body": "To ask what the site holds about you or to have it deleted, write from the email address your account uses, or say that you never created one. Details are in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "before-you-send",
+      "title": "Two things that save a reply",
+      "body": "Most timer reports come down to one of these, so check them first and mention the result in your message.",
+      "items": [
+        {
+          "title": "Background alarms",
+          "body": "A browser can delay a tab that is in the background. Keep the timer tab open and on screen, and allow notifications for the site."
+        },
+        {
+          "title": "A number that vanished",
+          "body": "Free sessions, including your task list and focus stats, are kept in this browser only. Clearing site data or switching device starts them again."
+        }
+      ]
+    },
+    {
+      "id": "what-this-page-cannot-do",
+      "title": "What this page cannot help with",
+      "body": "Pomodoro Timer is an independent site and is not affiliated with the companies behind Forest or any other focus app. Write to them about their accounts, subscriptions or apps.",
+      "items": [
+        {
+          "title": "Other timer sites and apps",
+          "body": "This site cannot change, cancel or look up an order placed anywhere else."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Pomodoro Timer",
+    "url": "https://site.example/contact/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}

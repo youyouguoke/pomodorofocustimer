@@ -1,0 +1,37 @@
+import type { PageContent } from "@/lib/content";
+import type { UiStrings } from "@/lib/ui-strings";
+import { formatMessage } from "@/lib/ui-strings";
+import { inline, Section as KitSection, Points, Faq, Closing } from "@/components/Layout";
+
+/** The page's approved sections in array order; each id gets its own markup. */
+export function PageSections({ content, t, toolHref = "/" }: { content: PageContent; t: UiStrings; toolHref?: string }) {
+  return (
+    <>
+      {(content.sections ?? []).map((s) => (
+        <KitSection key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
+          {s.steps?.length ? <ol className="steps">{s.steps.map((st, i) => <li key={i}>{inline(String(typeof st === "string" ? st : (st as any).text ?? (st as any).title ?? ""))}</li>)}</ol> : null}
+          {s.items?.length ? <Points items={s.items.map((it: any) => ({ title: it.title, text: it.body ? inline(it.body) : undefined }))} /> : null}
+          {s.table ? <Table table={s.table} t={t} /> : null}
+          {s.image ? <figure className="figure"><img src={s.image.src} alt={s.image.alt ?? ""} loading="lazy" />{s.image.caption ? <figcaption>{s.image.caption}</figcaption> : null}</figure> : null}
+        </KitSection>
+      ))}
+      {content.faq?.length ? <KitSection id="faq" title={t.faqTitle}><Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} /></KitSection> : null}
+      <Closing title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
+    </>
+  );
+}
+
+function Table({ table, t }: { table: any; t: UiStrings }) {
+  const cols: string[] = table.columns ?? [];
+  const rows: { cells: string[] }[] = table.rows ?? [];
+  return (
+    <div className="table-wrap">
+      <table>
+        {table.caption ? <caption>{table.caption}</caption> : null}
+        <thead><tr><th scope="col" aria-label={cols[0] ?? ""}></th>{cols.slice(1).map((c) => <th key={c} scope="col">{c}</th>)}</tr></thead>
+        <tbody>{rows.map((r, i) => <tr key={i}><th scope="row">{inline(r.cells[0] ?? "")}</th>{r.cells.slice(1).map((c, j) => <td key={j}>{inline(c ?? "")}</td>)}</tr>)}</tbody>
+      </table>
+      {table.lastCheckedAt ? <p className="table-checked"><time dateTime={table.lastCheckedAt}>{formatMessage(t.tableChecked, { date: table.lastCheckedAt })}</time></p> : null}
+    </div>
+  );
+}
