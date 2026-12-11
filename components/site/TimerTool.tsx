@@ -264,7 +264,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   });
 
   return (
-    <div className="timer" data-timer="" data-state={error && status === "idle" ? "error" : status} data-phase={phase} data-tool-output="">
+    <div className="timer" data-timer="" data-state={error && status === "idle" ? "error" : status} data-phase={phase} data-capability="focus-countdown" data-tool-output="">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -302,7 +302,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
 
-        <div role="group" className="record" aria-label={t.todayLabel}>
+        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats">
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
@@ -319,7 +319,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         <TimerOptions
           t={t} settings={settings} onChange={patch} single={single}
           onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
-          fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify}
+          fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify} notifyCapability="alarm-notifications"
           onTestAlarm={testAlarm} testing={testing}
           ambient={ambient} onAmbient={setAmbient}
           tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}

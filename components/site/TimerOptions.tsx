@@ -15,6 +15,7 @@ type Props = {
   onFile: (buffer: ArrayBuffer | null) => void;
   fileError: string;
   notifyStatus: string;
+  notifyCapability?: string;
   onRequestNotify: () => void;
   onTestAlarm: () => void;
   testing: boolean;
@@ -108,7 +109,7 @@ export function TimerOptions(props: Props) {
 
         <div className="opt-group">
           <span className="opt-label">{t.optNotify}</span>
-          <p className="notify" data-notify-status="">{props.notifyStatus || t.notifyOff}</p>
+          <p className="notify" data-notify-status="" data-capability={props.notifyCapability}>{props.notifyStatus || t.notifyOff}</p>
           <button type="button" className="secondary" onClick={props.onRequestNotify}>{t.enableNotifications}</button>
         </div>
 
