@@ -264,7 +264,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   });
 
   return (
-    <div className="timer" data-timer="" data-state={error && status === "idle" ? "error" : status} data-phase={phase} data-capability="focus-countdown" data-tool-output="">
+    <div className="timer" data-timer="" data-state={error && status === "idle" ? "error" : status === "running" || status === "paused" ? "working" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec" data-tool-output="">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -294,7 +294,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         )}
 
         <div className="actions">
-          <button type="button" className="primary" data-primary="" onClick={start} aria-label={primaryLabel}>
+          <button type="button" className="primary" data-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
             {primaryLabel}
           </button>
           <span className="key">Space</span>

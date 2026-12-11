@@ -45,7 +45,7 @@ export function TimerOptions(props: Props) {
   const numberField = (name: string, label: string, value: number, max: number) => (
     <label className="field">
       <span>{label}</span>
-      <input name={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
+      <input name={name} id={name} data-tool-input={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
       <small>{t.minutesUnit}</small>
     </label>
   );
@@ -77,7 +77,7 @@ export function TimerOptions(props: Props) {
           <label className="field" hidden={settings.alarm !== "custom"}>
             <span>{t.optAlarmFile}</span>
             <span className="upload">
-              <input name="pfile" id="pfile" type="file" accept="audio/*" onChange={(e) => {
+              <input name="pfile" id="pfile" data-tool-input="pfile" type="file" accept="audio/*" onChange={(e) => {
                 const file = e.target.files?.[0] ?? null;
                 setFileName(file ? file.name : "");
                 if (!file) { props.onFile(null); return; }
