@@ -41,11 +41,10 @@ export function TimerOptions(props: Props) {
   const alarmText = (kind: AlarmKind) => kind === "beep" ? t.optAlarmDigital : kind === "chime" ? t.optAlarmChime : kind === "bell" ? t.optAlarmBell : kind === "custom" ? t.optAlarmCustom : t.optAlarmNone;
   const ambientText = (kind: AmbientKind) => kind === "rain" ? t.ambientRain : kind === "cafe" ? t.ambientCafe : t.ambientBrown;
 
-  // name is the input's name; key is the setting it changes.
-  const numberField = (name: string, key: "focus" | "short" | "long", label: string, value: number, max: number) => (
+  const numberField = (name: string, label: string, value: number, max: number) => (
     <label className="field">
       <span>{label}</span>
-      <input name={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [key]: Number(e.target.value) } as Partial<Settings>)} />
+      <input name={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
       <small>{t.minutesUnit}</small>
     </label>
   );
@@ -55,13 +54,13 @@ export function TimerOptions(props: Props) {
       <summary>{t.moreOptions}</summary>
       <div className="opts">
         <div className="opts-grid">
-          {numberField("pfocus", "focus", t.optFocus, settings.focus, MINUTES_MAX)}
-          {!props.single && numberField("pshort", "short", t.optShort, settings.short, 30)}
-          {!props.single && numberField("plong", "long", t.optLong, settings.long, 60)}
+          {numberField("pfocus", t.optFocus, settings.focus, MINUTES_MAX)}
+          {!props.single && numberField("pshort", t.optShort, settings.short, 30)}
+          {!props.single && numberField("plong", t.optLong, settings.long, 60)}
           {!props.single && (
             <label className="field">
               <span>{t.optEvery}</span>
-              <input name="pevery" type="number" inputMode="numeric" min={2} max={8} step={1} value={settings.longEvery} onChange={(e) => onChange({ longEvery: Number(e.target.value) })} />
+              <input name="pevery" type="number" inputMode="numeric" min={2} max={8} step={1} value={settings.longEvery} onChange={(e) => onChange({ longEvery: e.target.value === "" ? undefined : Number(e.target.value) })} />
               <small>{t.optEveryUnit}</small>
             </label>
           )}

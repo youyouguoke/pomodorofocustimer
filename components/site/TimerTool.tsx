@@ -18,10 +18,20 @@ type Props = { t: UiStrings; initial?: Partial<Settings>; single?: boolean; proH
 const PRO_HINT_KEY = "pomodoro.prohint";
 const DIAL = 300;
 
-// The first render is the same on the server and in the browser (the defaults), so hydration matches;
-// a saved setup and the share link's parameters are applied once the tool is mounted.
 function readInitial(initial?: Partial<Settings>): Settings {
-  return { ...DEFAULTS, ...(initial ?? {}) };
+  let stored: Partial<Settings> = {};
+  let tasks: Task[] = [];
+  if (typeof window !== "undefined") {
+    const local = loadLocal();
+    stored = local.settings;
+    tasks = local.tasks;
+    stored = { ...stored, ...settingsFromParams(window.location.search) };
+  }
+  return { ...DEFAULTS, ...stored, ...(initial ?? {}), ...(singleMode(initial, stored) ? { mode: "focus" } : {}) };
+}
+
+function singleMode(initial?: Partial<Settings>, stored?: Partial<Settings>): boolean {
+  return false;
 }
 
 export default function TimerTool({ t, initial, single = false, proHref }: Props) {
@@ -30,9 +40,9 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const [session, setSession] = useState(1);
   const [status, setStatus] = useState<TimerStatus>("idle");
   const [remaining, setRemaining] = useState(minutesFor(settings, phase) * 60_000);
-  const [tasks, setTasks] = useState<Task[]>([]);
+  const [tasks, setTasks] = useState<Task[]>(() => (typeof window === "undefined" ? [] : loadLocal().tasks));
   const [activeTask, setActiveTask] = useState("");
-  const [stats, setStats] = useState<DayStats>({ day: "", sessions: 0, minutes: 0, streak: 0 });
+  const [stats, setStats] = useState<DayStats>(() => (typeof window === "undefined" ? { day: "", sessions: 0, minutes: 0, streak: 0 } : loadStats()));
   const [ambient, setAmbient] = useState<AmbientKind[]>([]);
   const [error, setError] = useState("");
   const [notifyStatus, setNotifyStatus] = useState("");
@@ -62,22 +72,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const spent = spentTicks(shown, total);
   const label = phase === "focus" ? t.modeFocus : phase === "short" ? t.modeShort : t.modeLong;
 
-  const mounted = useRef(false);
-  useEffect(() => {
-    if (mounted.current) return;
-    mounted.current = true;
-    // (loads below; the first render's defaults are never saved over the visitor's setup)
-    const local = loadLocal();
-    const fromLink = settingsFromParams(window.location.search);
-    const restored: Settings = { ...DEFAULTS, ...local.settings, ...fromLink, ...(single ? { mode: "focus" } : {}) };
-    setSettings(restored);
-    if (single) setPhase("focus"); else if (fromLink.mode) setPhase(fromLink.mode);
-    setRemaining(minutesFor(restored, single ? "focus" : fromLink.mode ?? "focus") * 60_000);
-    setTasks(local.tasks);
-    setStats(loadStats());
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-  useEffect(() => { if (mounted.current) saveLocal(SETTINGS_KEY, settings); }, [settings]);
+  useEffect(() => { saveLocal(SETTINGS_KEY, settings); }, [settings]);
   useEffect(() => { document.documentElement.dataset.theme = settings.dark ? "dark" : "light"; }, [settings.dark]);
   useEffect(() => { try { localStorage.setItem("pomofocus.tasks", JSON.stringify(tasks)); } catch {} }, [tasks]);
   useEffect(() => {
@@ -269,7 +264,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   });
 
   return (
-    <div className="timer" data-timer="" data-capability="focus-countdown" data-operation="start" data-state={error && status === "idle" ? "error" : status} data-phase={phase} data-tool-output="">
+    <div className="timer" data-timer="" data-state={error && status === "idle" ? "error" : status} data-phase={phase} data-tool-output="">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -299,7 +294,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         )}
 
         <div className="actions">
-          <button type="button" className="primary" data-primary="" data-jtbd-action="start" onClick={start} aria-label={primaryLabel}>
+          <button type="button" className="primary" data-primary="" onClick={start} aria-label={primaryLabel}>
             {primaryLabel}
           </button>
           <span className="key">Space</span>
@@ -307,7 +302,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
 
-        <div role="group" className="record" data-capability="cycle-and-stats" data-operation="record" aria-label={t.todayLabel}>
+        <div role="group" className="record" aria-label={t.todayLabel}>
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
