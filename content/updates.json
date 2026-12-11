@@ -1,0 +1,67 @@
+{
+  "title": "Updates – What Changed on Pomodoro Timer",
+  "description": "See every change made to Pomodoro Timer, newest first: what was added to the timer, the session counts, the alarms and the Pro plan, and what each change means for you.",
+  "h1": "Updates on Pomodoro Timer",
+  "heroText": "This page records each change to the site. Read it to see what the timer does today and what was added since you last used it.",
+  "ctas": [
+    {
+      "label": "Use the timer",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Ask about a change",
+      "href": "/contact/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to-read-this-list",
+      "title": "How to read this list",
+      "body": "Entries run newest first. Each one says what changed and what it means for your sessions, so you can tell in a few seconds whether it affects you."
+    },
+    {
+      "id": "first-release",
+      "title": "First release",
+      "body": "The first version of the site contains everything below. Later entries will be added above this one.",
+      "items": [
+        {
+          "title": "The timer",
+          "body": "Focus and short-break sessions run in sequence, with a long break after every fourth. The focus length is editable from 1 to 120 minutes, and the remaining time shows in the page and the tab title."
+        },
+        {
+          "title": "Sessions counted",
+          "body": "Each finished focus session is recorded, and the page shows today's sessions, focus minutes and a streak without an account."
+        },
+        {
+          "title": "Alarms and notifications",
+          "body": "A chosen alarm ends every session. When the browser allows it, a system notification arrives on time while the tab is in the background."
+        },
+        {
+          "title": "The 50/10 page",
+          "body": "A page with the timer set up for longer sessions and ten-minute breaks: [50/10 Timer](/50-10-timer/)."
+        },
+        {
+          "title": "The Pro plan",
+          "body": "A paid plan that keeps your history across devices. See [pricing](/pricing/) for what it includes."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Updates on Pomodoro Timer",
+    "url": "https://site.example/updates/",
+    "about": "Changes made to the Pomodoro Timer site",
+    "author": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}

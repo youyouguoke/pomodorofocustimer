@@ -1,0 +1,22 @@
+{
+  "available": [
+    "/images/real-break-window.png",
+    "/images/vision-manifest.json",
+    "/images/entities/25-min.svg",
+    "/images/entities/15-min.svg",
+    "/images/entities/50-min.svg",
+    "/images/entities/history.svg",
+    "/images/entities/devices.svg",
+    "/images/entities/account.svg",
+    "/images/entities/cancel.svg",
+    "/images/entities/9-00-9-50.svg",
+    "/images/entities/9-50-10-00.svg",
+    "/images/entities/10-00-10-50.svg",
+    "/images/entities/10-50-11-00.svg",
+    "/images/entities/11-00-11-50.svg",
+    "/images/entities/11-50-12-00.svg",
+    "/images/entities/12-00-12-50.svg",
+    "/images/entities/12-50.svg"
+  ],
+  "missing": []
+}

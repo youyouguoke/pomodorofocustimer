@@ -1,0 +1,1470 @@
+{
+  "title": "Pomodoro Timer – Free Online Pomodoro Timer",
+  "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see your daily focus stats on any phone or desktop.",
+  "brandName": "Pomodoro Timer",
+  "domain": "https-pomodoro-focus-timer-io-https-visualtimer-com-seo.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "Pomodoro Timer – Free Online Focus Timer with Breaks",
+      "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see today's focus minutes on any phone or desktop.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Timer",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "c63a29e34679ef123df16bce91ffa584a9e516dd32327bd14d0c6aca5a14bc89",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:1502e78d6bd6e887fb6452f5e3ef4d78d36654f72e3c3071f953bfbde833d4d1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/focus-timer/",
+      "contentKey": "focus-timer",
+      "title": "Focus Timer – Free Online Countdown for One Session",
+      "description": "Free online focus timer. Pick any length from 1 to 120 minutes, press Start, and get an alarm when your focus session ends. No account needed.",
+      "index": true,
+      "canonical": "/focus-timer/",
+      "navLabel": "Focus Timer",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/focus-timer/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f29457f95309c6dc16811c027116c9f94510534ed69a7e03ea227994a9c98d81",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:5a70ae40d3b25722385ee6dd3175d583ebce3cb8f5bee458d78cccf200b10db9",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Pomodoro Timer Pricing – Free Plan and Pro",
+      "description": "Pomodoro Timer pricing: the focus timer is free with no account. Pro adds a 3650-item history and use on up to 5 devices, monthly or yearly, and cancels anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "a713089e3eca05f90d9e0d8af25fde096b99cec6d92af8e3a7286734cab0d04c",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:ad04252d75b86c9bd3351337de9f9bfd6b74687aca69acd2e58105fbfbc6eb26",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/50-10-timer/",
+      "contentKey": "50-10-timer",
+      "title": "50/10 Timer – Pomodoro Timer with 50-Minute Focus, 10-Minute Break",
+      "description": "Free online 50/10 timer: 50 minutes of focus, then a 10-minute break, with the next round started for you. It counts your finished sessions without an account.",
+      "index": true,
+      "canonical": "/50-10-timer/",
+      "navLabel": "50/10 Timer",
+      "role": "tool",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/50-10-timer/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "7f4539efdb5ce4c8cb6a0105363291896e1f2cf89c9e414756ca4f44bf108d32",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:60735e4bcdfdc27f88952d09145de05a74321046eff2217b03fc338b6ef6c41f",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/updates/",
+      "contentKey": "updates",
+      "title": "Updates – What Changed on Pomodoro Timer",
+      "description": "See every change made to Pomodoro Timer, newest first: what was added to the timer, the session counts, the alarms and the Pro plan, and what each change means for you.",
+      "index": false,
+      "canonical": "/updates/",
+      "navLabel": "Updates",
+      "role": "feature",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/updates/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "9c7927e752c58d6b89ade45656f61135973b0850f99b8ad49803c597bcac09f6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:989ca7af5614af9d4789777acac14c8e40adeb3fa2a736e39e4a8364a07b761d",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Refund Policy – Pomodoro Timer",
+      "description": "How to cancel the Pomodoro Timer Pro plan, what happens to your access after you cancel, and how to ask for a refund through the contact form.",
+      "index": true,
+      "canonical": "/refund/",
+      "navLabel": "Refund Policy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "963d2780a11ebcbbff521471e9b8299c272768afd6ec8815c7556a5e2b7c3431",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:79db83fa3d67755fdd743ac5bed460ff11c531967aa47fda45681533ad92da58",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Pomodoro Timer",
+      "description": "What Pomodoro Timer stores: session records kept in your own browser, the account details kept when you sign up for Pro, and how to ask for them to be deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "289e8be19c46c65089566aae662c06df48bd1886f07f13570456a7b4e38cffb2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:2f802a0addc2b5552354b6cb3797345471547f92ee3defbdf21ec3ecb0059c0b",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – Pomodoro Timer",
+      "description": "The terms for using Pomodoro Timer: what the free timer and the Pro plan provide, how subscriptions renew and end, and what the site does not promise.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "fef69b05f3c6b6764a9ef91e7a116f568b1cc6abe6bda1b18605f725217bf42c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:3a851905b48411e489801ad635fce4a33471629df5bd4f0e4b2c527fc89fb822",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Pomodoro Timer – Send a Bug, Idea or Billing Question",
+      "description": "Write to the maker of Pomodoro Timer about a wrong result, a missing feature, a Pro billing question or your data. The form says what to include for each.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "41c56eb32fe961ebf6941f43be53fb44d34204f064ccd33f6ccbea5bfaeb5f4d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:1a1b60dd190c7bfb0b312b9bc98007b88f34687f9513de503493707c62feb2f1",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Pomodoro Timer – Cookie and Storage Policy",
+      "description": "How Pomodoro Timer stores your timer settings, task list and finished sessions in your browser, and what the sign-in and the payment provider set.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Pomodoro Timer – Cookie and Storage Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "038858548d40d00a60d4ce13792e8a1f8e776971a5e276b5dc67d25354ba017e",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:9e769dc957107da633c12b8828d03d09934acf6c79dcec52c64f62955f87411e",
+      "verdict": "not_applicable",
+      "publicExposure": true,
+      "lastModified": "2026-12-11"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Timer",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [
+    {
+      "label": "Guides",
+      "items": [
+        {
+          "label": "Focus Timer",
+          "href": "/focus-timer/"
+        },
+        {
+          "label": "50/10 Timer",
+          "href": "/50-10-timer/"
+        }
+      ]
+    }
+  ],
+  "navMore": [],
+  "design": {
+    "background": "#0f4f47",
+    "surface": "#17675d",
+    "text": "#f6efe3",
+    "accent": "#ff6b57",
+    "font": "Karla, system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "",
+    "navigationModel": "",
+    "heroComposition": "",
+    "radiusFamily": "",
+    "buttonGeometry": "",
+    "surfaceTreatment": "",
+    "backgroundTexture": "",
+    "dataDisplay": "",
+    "iconLanguage": "",
+    "sectionSequence": [],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "",
+      "",
+      ""
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#0f4f47",
+      "surface": "#17675d",
+      "text": "#f6efe3",
+      "accent": "#ff6b57",
+      "secondary": "#8fd3a7",
+      "gradient": {
+        "angle": 195,
+        "from": "#2c5249",
+        "to": "#57574c"
+      },
+      "font": "Karla, system-ui, sans-serif",
+      "headingFont": "Manrope, system-ui, sans-serif"
+    },
+    "variantDefaults": {
+      "hero": "",
+      "tool": "",
+      "cards": ""
+    },
+    "aestheticDirection": "",
+    "customDialect": {
+      "space": {
+        "related": 0.9,
+        "group": 1.1,
+        "section": 1.2
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "One small promise, then a break.",
+      "lede": "Press Start, give one task the next 25 minutes, and let the timer decide when you stop."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "只有一行紧凑标题，读作工具的名字，居中",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "上发条番茄钟的刻度表盘：60 道刻度、中心等宽数字、一个奶油色主按钮与次要动作，底边一行是今日节数、分钟与连续天数；时长",
+          "capability": "focus-countdown",
+          "motion": "刻度每秒由奶油白变番茄红一格；到点时整页底色过渡到叶绿"
+        },
+        {
+          "type": "prose",
+          "variant": "编号与正文同字号的步骤列表，不装卡片",
+          "source": "how-it-works"
+        },
+        {
+          "type": "prose",
+          "source": "what-is-the-pomodoro-technique"
+        },
+        {
+          "type": "table",
+          "variant": "三种节奏的真实表格，数字等宽",
+          "source": "choose-your-session-length",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "media",
+                  "source": "take-a-real-break"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "安静的收尾，只有一个回到表盘的动作 Start my session",
+          "source": "start-now"
+        },
+        {
+          "type": "faq",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/focus-timer/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "同一表盘，预设为单段：响铃后停在 00:00 并显示 Session done，不进入休息",
+            "capability": "focus-countdown"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-run-one-session"
+          },
+          {
+            "type": "prose",
+            "source": "choosing-a-length"
+          },
+          {
+            "type": "prose",
+            "source": "a-daily-goal"
+          },
+          {
+            "type": "actions",
+            "source": "back-to-the-timer"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/50-10-timer/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "同一表盘，预设 50 分钟专注、10 分钟休息，本轮进度三个点",
+            "capability": "cycle-and-stats"
+          },
+          {
+            "type": "table",
+            "source": "a-morning-schedule",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "prose",
+            "source": "who-50-10-suits"
+          },
+          {
+            "type": "actions",
+            "source": "start-a-session"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "variant": "买家熟悉的定价页：Free 与 Pro 并排，Pro 卡番茄红边带且是唯一实心按钮；年付大字为折合月价 1.33，旁写省",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "source": "comparison",
+            "mobilePresentation": "priority"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/updates/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-read-this-list"
+          },
+          {
+            "type": "timeline",
+            "variant": "纵向时间线，每条左侧一道刻度短线",
+            "source": "first-release"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "before-you-send"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "payments-and-your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "your-choices-and-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "changes"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "questions"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "只有一行紧凑标题，读作工具的名字，居中",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "上发条番茄钟的刻度表盘：60 道刻度、中心等宽数字、一个奶油色主按钮与次要动作，底边一行是今日节数、分钟与连续天数；时长",
+            "capability": "focus-countdown",
+            "motion": "刻度每秒由奶油白变番茄红一格；到点时整页底色过渡到叶绿"
+          },
+          {
+            "type": "prose",
+            "variant": "编号与正文同字号的步骤列表，不装卡片",
+            "source": "how-it-works"
+          },
+          {
+            "type": "prose",
+            "source": "what-is-the-pomodoro-technique"
+          },
+          {
+            "type": "table",
+            "variant": "三种节奏的真实表格，数字等宽",
+            "source": "choose-your-session-length",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "source": "take-a-real-break"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "variant": "安静的收尾，只有一个回到表盘的动作 Start my session",
+            "source": "start-now"
+          },
+          {
+            "type": "faq",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "focus-countdown",
+      "title": "Focus countdown",
+      "jtbd": "Counts down a focus session (default 25 minutes, editable 1-120) from the moment the visitor presses Start, shows remaining minutes and seconds in the page and the tab title, then plays the alarm and switches to the break timer.",
+      "inputs": [
+        {
+          "id": "pfocus",
+          "kind": "number",
+          "label": "Focus minutes",
+          "placeholder": "25",
+          "required": true
+        },
+        {
+          "id": "palarm",
+          "kind": "select",
+          "label": "Alarm sound",
+          "required": true,
+          "options": [
+            {
+              "value": "beep",
+              "label": "Beep"
+            },
+            {
+              "value": "chime",
+              "label": "Chime"
+            },
+            {
+              "value": "custom",
+              "label": "Custom file"
+            }
+          ]
+        },
+        {
+          "id": "pfile",
+          "kind": "file",
+          "label": "Alarm file",
+          "required": true,
+          "typical": {
+            "kind": "song",
+            "profile": "a short MP3, WAV or OGG alarm sound, 1 to 5 seconds, under 1 MB"
+          }
+        }
+      ],
+      "output": {
+        "label": "Remaining time on a tick dial",
+        "description": "A 60-tick dial whose ticks turn tomato red as time passes, mm:ss digits at its centre, the same time in the tab title, a Start/Pause button that swaps its label, a Reset action and the phase name. The"
+      },
+      "acceptance": [
+        {
+          "id": "starts-on-first-click",
+          "given": {
+            "pfocus": "25",
+            "palarm": "beep"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "assert-text",
+              "target": "[data-timer-digits]",
+              "contains": "25:00"
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 2500
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-timer-digits]",
+              "contains": "24:5"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-timer]",
+              "attr": "data-state",
+              "equals": "running"
+            },
+            {
+              "do": "assert-text",
+              "target": "title",
+              "contains": "24:"
+            }
+          ]
+        },
+        {
+          "id": "pause-and-reset",
+          "given": {
+            "pfocus": "25",
+            "palarm": "beep"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 1500
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-timer]",
+              "attr": "data-state",
+              "equals": "paused"
+            },
+            {
+              "do": "click",
+              "target": "Reset"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-timer-digits]",
+              "contains": "25:00"
+            }
+          ]
+        },
+        {
+          "id": "custom-alarm-needs-a-file",
+          "given": {
+            "pfocus": "25",
+            "palarm": "custom"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Choose an audio file first"
+            }
+          ],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Test alarm"
+            }
+          ],
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The countdown follows the device clock entirely in the browser; a custom alarm file is read and played locally and never uploaded."
+    },
+    {
+      "id": "cycle-and-stats",
+      "title": "Session cycle and daily record",
+      "jtbd": "Runs focus and short-break sessions in sequence with a long break after every fourth session, and records each finished focus session so the page shows today's session count, focus minutes and streak without an account.",
+      "inputs": [
+        {
+          "id": "pfocus",
+          "kind": "number",
+          "label": "Focus minutes",
+          "placeholder": "25",
+          "required": true
+        },
+        {
+          "id": "pshort",
+          "kind": "number",
+          "label": "Short break minutes",
+          "placeholder": "5",
+          "required": true
+        },
+        {
+          "id": "plong",
+          "kind": "number",
+          "label": "Long break minutes",
+          "placeholder": "15",
+          "required": true
+        }
+      ],
+      "output": {
+        "label": "Today's sessions, minutes and streak",
+        "description": "After each focus session the page switches to the break by itself, the ground turns leaf green and the phase label reads Short break or Long break (after every 4th session). Under the dial a record ro"
+      },
+      "acceptance": [
+        {
+          "id": "one-session-lands-on-today",
+          "given": {
+            "pfocus": "1",
+            "pshort": "1",
+            "plong": "2"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait",
+              "ms": 10000
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-phase-label]",
+              "contains": "Short break"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-today-sessions]",
+              "contains": "1"
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-today-minutes]",
+              "contains": "1"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Finished sessions are counted in the visitor's browser storage only; no account and no server."
+    },
+    {
+      "id": "alarm-notifications",
+      "title": "Alarm and notifications",
+      "jtbd": "Plays the visitor's chosen alarm at the end of each session and, when the browser allows, shows a system notification at the correct time after the tab has been in the background.",
+      "inputs": [
+        {
+          "id": "palarm",
+          "kind": "select",
+          "label": "Alarm sound",
+          "required": true,
+          "options": [
+            {
+              "value": "beep",
+              "label": "Beep"
+            },
+            {
+              "value": "chime",
+              "label": "Chime"
+            },
+            {
+              "value": "custom",
+              "label": "Custom file"
+            }
+          ]
+        },
+        {
+          "id": "pfile",
+          "kind": "file",
+          "label": "Alarm file",
+          "required": true,
+          "typical": {
+            "kind": "song",
+            "profile": "a short MP3, WAV or OGG alarm sound, 1 to 5 seconds, under 1 MB"
+          }
+        }
+      ],
+      "output": {
+        "label": "The alarm playing and a notification status line",
+        "description": "The chosen alarm plays at the end of every session; Test alarm plays it now. Enable notifications asks the browser only when pressed; under it a status line [data-notify-status] reads Notifications on"
+      },
+      "acceptance": [
+        {
+          "id": "custom-file-alarm-plays",
+          "given": {
+            "palarm": "custom"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Test alarm"
+            },
+            {
+              "do": "expect-audio"
+            }
+          ],
+          "files": {
+            "pfile": {
+              "name": "shipsite-test-music.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        },
+        {
+          "id": "notification-permission-asked-on",
+          "given": {
+            "palarm": "beep"
+          },
+          "expect": [],
+          "actions": [
+            {
+              "do": "click",
+              "target": "Enable notifications"
+            },
+            {
+              "do": "wait",
+              "ms": 800
+            },
+            {
+              "do": "assert-text",
+              "target": "[data-notify-status]",
+              "contains": "otification"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The alarm is synthesised in the browser or read from the visitor's own file; notifications use the browser's Notification API and involve no server."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [],
+    "toolPromises": [
+      "Counts down a focus session (default 25 minutes, editable 1-120) from the moment the visitor presses Start, shows remaining minutes and seconds in the page and the tab title, then plays the alarm and switches to the break timer.",
+      "Runs focus and short-break sessions in sequence with a long break after every fourth session, and records each finished focus session so the page shows today's session count, focus minutes and streak without an account.",
+      "Plays the visitor's chosen alarm at the end of each session and, when the browser allows, shows a system notification at the correct time after the tab has been in the background."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "bb0e970096131a1789cef9c94a11116c77146bf93f206fa5a1fec0164958760b",
+  "assetPlan": [
+    {
+      "path": "/images/real-break-window.png",
+      "subject": "A person standing at a window with a glass of water, looking outside",
+      "purpose": "",
+      "alt": "Someone standing by a window holding a glass of water and looking out",
+      "source": "https://images.pexels.com/photos/8525214/pexels-photo-8525214.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/contemplative-asian-man-looking-through-wet-window-8525214/",
+      "license": "pexels-license",
+      "attribution": "chiến bá via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "take-a-real-break",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set at its column's width beside the section text in a 12px radius frame, slightly darkened toward the page's teal, no border",
+      "shape": "a rounded 4:5 portrait",
+      "caption": "A break counts when you leave the desk: a glass of water and a window are enough."
+    },
+    {
+      "path": "/images/entities/25-min.svg",
+      "subject": "25 min",
+      "purpose": "",
+      "alt": "25 min",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "25 min",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/15-min.svg",
+      "subject": "15 min",
+      "purpose": "",
+      "alt": "15 min",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "15 min",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/50-min.svg",
+      "subject": "50 min",
+      "purpose": "",
+      "alt": "50 min",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "50 min",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/history.svg",
+      "subject": "History",
+      "purpose": "",
+      "alt": "History",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "History",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/devices.svg",
+      "subject": "Devices",
+      "purpose": "",
+      "alt": "Devices",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Devices",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/account.svg",
+      "subject": "Account",
+      "purpose": "",
+      "alt": "Account",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Account",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cancel.svg",
+      "subject": "Cancel",
+      "purpose": "",
+      "alt": "Cancel",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "Cancel",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/9-00-9-50.svg",
+      "subject": "9:00 – 9:50",
+      "purpose": "",
+      "alt": "9:00 – 9:50",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "9:00 – 9:50",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/9-50-10-00.svg",
+      "subject": "9:50 – 10:00",
+      "purpose": "",
+      "alt": "9:50 – 10:00",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "9:50 – 10:00",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/10-00-10-50.svg",
+      "subject": "10:00 – 10:50",
+      "purpose": "",
+      "alt": "10:00 – 10:50",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "10:00 – 10:50",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/10-50-11-00.svg",
+      "subject": "10:50 – 11:00",
+      "purpose": "",
+      "alt": "10:50 – 11:00",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "10:50 – 11:00",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/11-00-11-50.svg",
+      "subject": "11:00 – 11:50",
+      "purpose": "",
+      "alt": "11:00 – 11:50",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "11:00 – 11:50",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/11-50-12-00.svg",
+      "subject": "11:50 – 12:00",
+      "purpose": "",
+      "alt": "11:50 – 12:00",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "11:50 – 12:00",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/12-00-12-50.svg",
+      "subject": "12:00 – 12:50",
+      "purpose": "",
+      "alt": "12:00 – 12:50",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "12:00 – 12:50",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/12-50.svg",
+      "subject": "12:50",
+      "purpose": "",
+      "alt": "12:50",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "12:50",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#0f4f47;--surface:#17675d;--text:#f6efe3;--accent:#ff6b57;--on-accent:#20130f;--secondary:#8fd3a7;--line:rgba(246,239,227,.28);--radius:12px}\nhtml{background:var(--background)}\nbody{font-family:Karla,system-ui,sans-serif;color:var(--text);line-height:1.55;background:var(--background);transition:background-color .6s ease}\nh1,h2,h3,[data-timer-digits]{font-family:Manrope,system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}\n[data-timer-digits]{font-weight:800;font-variant-numeric:tabular-nums;line-height:1}\nbutton:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}\n@media (prefers-reduced-motion:reduce){body{transition:none}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "focus-countdown",
+      "cycle-and-stats",
+      "alarm-notifications"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Karla:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/real-break-window.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Timers",
+      "links": [
+        {
+          "label": "Pomodoro Timer",
+          "href": "/"
+        },
+        {
+          "label": "Focus Timer",
+          "href": "/focus-timer/"
+        },
+        {
+          "label": "50/10 Timer",
+          "href": "/50-10-timer/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Updates",
+          "href": "/updates/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Refund Policy",
+          "href": "/refund/"
+        },
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Pomodoro Timer is an independent site run by its owner, not affiliated with Pomofocus, Forest or the authors of the Pomodoro Technique. Your sessions are counted in your own browser; nothing here is medical advice.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
+    ]
+  }
+}

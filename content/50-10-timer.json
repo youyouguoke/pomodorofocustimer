@@ -1,0 +1,207 @@
+{
+  "title": "50/10 Timer – Pomodoro Timer with 50-Minute Focus, 10-Minute Break",
+  "description": "Free online 50/10 timer: 50 minutes of focus, then a 10-minute break, with the next round started for you. It counts your finished sessions without an account.",
+  "h1": "Free 50/10 Timer",
+  "heroText": "This free 50/10 timer runs one 50-minute focus session, then a 10-minute break, then starts the next round on its own. Press Start, work on a single task until the alarm sounds, and the page keeps count of what you finish. No account or sign-up is needed.",
+  "ctas": [
+    {
+      "label": "Start the 50/10 timer",
+      "href": "/50-10-timer/",
+      "primary": true
+    },
+    {
+      "label": "Try the classic 25-minute timer",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "difference-from-pomodoro",
+      "title": "How it differs from the classic Pomodoro",
+      "body": "The classic rhythm pairs a 25 minute timer with a 5-minute break, so you stop six times in a three-hour morning. The 50/10 rhythm halves the number of stops and doubles the length of each pause. On this page the timer is preset to 50 and 10; the lengths are still yours to change in Settings, from 1 to 120 minutes.",
+      "items": [
+        {
+          "title": "Short, well-defined tasks",
+          "body": "Email, tidy-up and admin are usually done in a few minutes, so a shorter block fits them better. The [main timer](/) starts on that length."
+        },
+        {
+          "title": "Breaks you can use",
+          "body": "Ten minutes is enough to walk outside, get a drink or stretch without watching the clock. A 5-minute pause rarely covers more than standing up."
+        },
+        {
+          "title": "The same rules apply",
+          "body": "Work on one task, note distractions for later, and stop when it rings. Both lengths count finished sessions in the same way."
+        }
+      ]
+    },
+    {
+      "id": "a-morning-schedule",
+      "title": "Three hours, timed",
+      "body": "One round takes exactly an hour, so every session starts on the hour and every break ends on it. Here is how a late morning looks if you press Start at nine. Auto-start is off by default, so press Start once at the end of each break, or turn it on in Settings to let the rounds follow each other on their own.",
+      "table": {
+        "caption": "A late morning with the timer, from a 9:00 start",
+        "columns": [
+          "Time",
+          "Session",
+          "What you do"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "9:00 – 9:50",
+              "Focus",
+              "First task of the day"
+            ]
+          },
+          {
+            "cells": [
+              "9:50 – 10:00",
+              "Break",
+              "Leave the desk"
+            ]
+          },
+          {
+            "cells": [
+              "10:00 – 10:50",
+              "Focus",
+              "Second task, or the same one"
+            ]
+          },
+          {
+            "cells": [
+              "10:50 – 11:00",
+              "Break",
+              "Drink and a short walk"
+            ]
+          },
+          {
+            "cells": [
+              "11:00 – 11:50",
+              "Focus",
+              "Third task"
+            ]
+          },
+          {
+            "cells": [
+              "11:50 – 12:00",
+              "Break",
+              "Stretch, check nothing"
+            ]
+          },
+          {
+            "cells": [
+              "12:00 – 12:50",
+              "Focus",
+              "Fourth session"
+            ]
+          },
+          {
+            "cells": [
+              "12:50",
+              "Longer break",
+              "Eat before another round"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-the-timer-does-for-you",
+      "title": "What the timer does for you",
+      "body": "The timer takes care of the clock so you can stop checking it.",
+      "items": [
+        {
+          "title": "Time at a glance",
+          "body": "The remaining minutes and seconds sit in the page and in the browser tab's title, so one look at the tab tells you how long is left. The ticks around the dial go out as the session is spent."
+        },
+        {
+          "title": "A signal you will notice",
+          "body": "Your chosen alarm sounds at the end of each session. The browser asks for notification permission after you press Start, and where it is granted a system notification also arrives on time while the tab is in the background."
+        },
+        {
+          "title": "A record you can see",
+          "body": "Each finished focus session is counted, and the page shows today's sessions, your focus minutes and your current streak, kept in this browser. A longer history kept across devices is part of [Pro](/pricing/)."
+        },
+        {
+          "title": "A length that fits you",
+          "body": "Custom durations from 1 to 120 minutes are one edit away in Settings when a full 50 is more than the time you have."
+        }
+      ]
+    },
+    {
+      "id": "who-50-10-suits",
+      "title": "Who works well with 50 and 10",
+      "body": "The longer block pays off when a task takes a while to get into.",
+      "items": [
+        {
+          "title": "Deep, single-track work",
+          "body": "Programming, drafting, translating and design reward staying inside one problem. The long block allows a warm-up of a few minutes and still leaves most of the session for progress."
+        },
+        {
+          "title": "Study blocks",
+          "body": "Used as a study timer, one block covers a chapter or one problem set. Plan one subject per block and let the break be the moment you switch books."
+        }
+      ]
+    },
+    {
+      "id": "start-a-session",
+      "title": "Start your first 50-minute session",
+      "body": "Choose one task, then press Start on the 50/10 timer above. The clock is its job from there."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Why is the break longer after the fourth session?",
+      "answer": "The timer follows the Pomodoro rule of a longer break after every fourth focus session. Four sessions of this length add up to over three hours of work, so the longer pause is where you eat, walk or rest before another round. The interval is yours to change in Settings, from every 1 to every 8 sessions."
+    },
+    {
+      "question": "How many 50/10 sessions should I do in a day?",
+      "answer": "It depends on the work. Four sessions, about four hours, is a full day of demanding mental work for most people. Stop when you notice you are re-reading the same paragraph; an extra session then adds little."
+    },
+    {
+      "question": "What if I finish my task before the time is up?",
+      "answer": "Start the next task on your list instead of stopping the timer. Moving between two planned tasks costs less than breaking the block. If nothing is left, let the session end and use the time to plan tomorrow."
+    },
+    {
+      "question": "Is the 50/10 rhythm still the Pomodoro technique?",
+      "answer": "The 50/10 timer keeps the method's two rules, one task for a timed session and a real break afterwards, and only changes the lengths. The [classic 25-minute version](/) runs on the main page, and the [one-session countdown](/focus-timer/) is there when you want no breaks in between."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/50-10-timer/#app",
+        "name": "50/10 Timer",
+        "url": "https://site.example/50-10-timer/",
+        "applicationCategory": "ProductivityApplication",
+        "operatingSystem": "Any (web browser)",
+        "description": "Free online timer that runs 50 minutes of focus, then a 10-minute break, and counts finished sessions without an account.",
+        "isAccessibleForFree": true,
+        "publisher": {
+          "@type": "Organization",
+          "name": "Pomodoro Timer"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Pomodoro Timer",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "50/10 Timer",
+            "item": "https://site.example/50-10-timer/"
+          }
+        ]
+      }
+    ]
+  }
+}

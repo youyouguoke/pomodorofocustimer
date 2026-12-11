@@ -1,0 +1,16 @@
+{
+  "name": "Pomodoro Timer",
+  "short_name": "Pomodoro Timer",
+  "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see your daily focus stats on any phone or desktop.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0f4f47",
+  "theme_color": "#0f4f47",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

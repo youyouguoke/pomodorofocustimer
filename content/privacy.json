@@ -1,0 +1,55 @@
+{
+  "title": "Privacy Policy – Pomodoro Timer",
+  "description": "What Pomodoro Timer stores: session records kept in your own browser, the account details kept when you sign up for Pro, and how to ask for them to be deleted.",
+  "h1": "Privacy Policy",
+  "heroText": "The timer works without an account, and the sessions you finish are kept in your own browser. Personal details are needed only if you buy the Pro plan or send a message.",
+  "ctas": [
+    {
+      "label": "Contact Pomodoro Timer",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-account-needed",
+      "title": "Using the free timer",
+      "body": "The free timer asks for nothing that identifies you. Your session counts, focus minutes and streak are stored by your browser on your device and leave it only if Pro is active, as described below."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (success or failure, the plan and the duration), never what you typed, uploaded or recorded. A custom alarm sound you choose is read by your own browser and never leaves your device."
+    },
+    {
+      "id": "when-you-sign-in",
+      "title": "When you sign up for Pro",
+      "body": "Pro links your plan and history to an account. For that, the site keeps the email address you sign in with and the sessions recorded on your devices."
+    },
+    {
+      "id": "payments",
+      "title": "Payments",
+      "body": "Card details are entered with the payment provider and never reach this site. A record of your payment is kept so your plan can be checked and renewed, as the [refund policy](/refund/) describes."
+    },
+    {
+      "id": "contact-messages",
+      "title": "Messages you send",
+      "body": "What you write through the [contact form](/contact/) is kept so your message can be read and answered."
+    },
+    {
+      "id": "your-choices-and-rights",
+      "title": "Your choices and rights",
+      "body": "You can ask for a copy of the personal details held about you, or for them to be deleted, by writing through the contact form and naming the address you signed in with. What ending Pro early means for a payment already made is set out in the [refund policy](/refund/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "url": "https://site.example/privacy/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Pomodoro Timer"
+    }
+  }
+}

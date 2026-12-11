@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-11T16:58:25.500Z",
+  "assets": {
+    "/images/real-break-window.png": {
+      "path": "/images/real-break-window.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#1b3825",
+        "#2a4838",
+        "#042619",
+        "#46543d",
+        "#24371d"
+      ],
+      "contentDescription": "Side profile of a young man with glasses behind a rain-speckled window, green blurred background, partial white text on his dark shirt visible at bottom.",
+      "subjectTags": [
+        "person",
+        "profile",
+        "window",
+        "rain",
+        "glasses",
+        "portrait"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 78,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-11T16:58:25.500Z",
+      "sourceEtag": "c1c5f16ba827922aad6a0fd4bda84e5d"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-11T16:58:25.500Z"
+  }
+}
