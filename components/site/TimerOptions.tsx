@@ -15,7 +15,6 @@ type Props = {
   onFile: (buffer: ArrayBuffer | null) => void;
   fileError: string;
   notifyStatus: string;
-  notifyCapability?: string;
   onRequestNotify: () => void;
   onTestAlarm: () => void;
   testing: boolean;
@@ -67,10 +66,11 @@ export function TimerOptions(props: Props) {
           )}
         </div>
 
+        <div className="opt-tool" data-capability="alarm-notifications" data-operation="tool-spec" data-state={props.testing ? "working" : props.notifyStatus || props.fileError ? "success" : "idle"}>
         <div className="opt-group">
           <label className="field">
             <span>{t.optAlarm}</span>
-            <select name="palarm" value={settings.alarm} onChange={(e) => onChange({ alarm: e.target.value as AlarmKind })}>
+            <select name="palarm" id="palarm" data-tool-input="palarm" value={settings.alarm} onChange={(e) => onChange({ alarm: e.target.value as AlarmKind })}>
               {ALARMS.map((kind) => <option key={kind} value={kind}>{alarmText(kind)}</option>)}
             </select>
           </label>
@@ -109,8 +109,9 @@ export function TimerOptions(props: Props) {
 
         <div className="opt-group">
           <span className="opt-label">{t.optNotify}</span>
-          <p className="notify" data-notify-status="" data-capability={props.notifyCapability}>{props.notifyStatus || t.notifyOff}</p>
-          <button type="button" className="secondary" onClick={props.onRequestNotify}>{t.enableNotifications}</button>
+          <p className="notify" data-notify-status="">{props.notifyStatus || t.notifyOff}</p>
+          <button type="button" className="secondary" data-jtbd-action={props.notifyStatus ? undefined : ""} onClick={props.onRequestNotify}>{t.enableNotifications}</button>
+        </div>
         </div>
 
         <div className="opt-group">
@@ -129,7 +130,7 @@ export function TimerOptions(props: Props) {
           </ul>
           <form className="task-add" onSubmit={(e) => { e.preventDefault(); const title = draft.trim(); if (!title) return; props.onTasks([...props.tasks, { id: String(Date.now()), title, sessions: 0, done: false }]); setDraft(""); }}>
             <input value={draft} maxLength={120} placeholder={t.taskPlaceholder} onChange={(e) => setDraft(e.target.value)} aria-label={t.taskPlaceholder} />
-            <button type="submit" className="secondary">{t.taskAdd}</button>
+            <button type="button" className="secondary" onClick={(e) => e.currentTarget.form?.requestSubmit()}>{t.taskAdd}</button>
           </form>
         </div>
 

@@ -302,7 +302,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
 
-        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats">
+        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-operation="tool-spec" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
@@ -319,7 +319,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         <TimerOptions
           t={t} settings={settings} onChange={patch} single={single}
           onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
-          fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify} notifyCapability="alarm-notifications"
+          fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify}
           onTestAlarm={testAlarm} testing={testing}
           ambient={ambient} onAmbient={setAmbient}
           tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}
