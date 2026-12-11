@@ -111,7 +111,7 @@ export function TimerOptions(props: Props) {
         <div className="opt-group">
           <span className="opt-label">{t.optNotify}</span>
           <p className="notify" data-notify-status="">{props.notifyStatus || t.notifyOff}</p>
-          <button type="button" className="secondary" data-jtbd-action={props.notifyStatus ? undefined : ""} onClick={props.onRequestNotify}>{t.enableNotifications}</button>
+          <button type="button" className="secondary" onClick={props.onRequestNotify}>{t.enableNotifications}</button>
         </div>
         </div>
 
