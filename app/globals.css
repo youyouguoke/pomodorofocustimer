@@ -240,9 +240,9 @@ summary:focus-visible {
 .timer .controls { display: grid; gap: 18px; justify-items: center; width: 100%; }
 .timer .modes { display: inline-flex; padding: 4px; background: rgba(0, 0, 0, 0.25); border-radius: 999px; gap: 4px; }
 .timer .mode {
-  border: 0;
-  background: transparent;
-  color: var(--teal-text);
+  border: 2px solid rgba(246, 239, 227, 0.5);
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--cream);
   border-radius: 999px;
   padding: 8px 18px;
   font: inherit;
@@ -265,7 +265,7 @@ summary:focus-visible {
   min-width: 200px;
   min-height: 64px;
   padding: 0 40px;
-  border: 0;
+  border: 2px solid var(--cream);
   border-radius: 999px;
   background: var(--cream);
   color: var(--teal);
@@ -276,10 +276,15 @@ summary:focus-visible {
   transition: transform 350ms var(--ease), background var(--transition), color var(--transition);
 }
 .timer .primary:hover { background: #fff; }
+  .timer .actions .secondary { min-height: 64px; }
 .timer .primary:active { transform: scale(0.94); }
 .timer[data-state="running"] .primary { background: var(--accent); color: var(--on-accent); }
 .timer[data-state="running"] .primary:hover { background: var(--accent-deep); color: #fff; }
 .timer[data-state="paused"] .primary { background: var(--mint); color: #0b2a25; }
+.timer .actions .secondary { flex: 0 0 auto; align-self: center; }
+.timer .upload { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px 0 4px; border-radius: var(--radius-sm); border: 2px dashed rgba(246, 239, 227, 0.5); background: var(--teal-2); }
+.timer .upload input[type="file"] { width: auto; max-width: 60%; padding: 8px; border: 2px solid var(--cream); border-radius: var(--radius-sm); background: var(--teal-2); color: var(--cream); font-size: 0.85rem; }
+.timer .upload-name { padding-right: 8px; color: var(--cream); font-weight: 400; overflow-wrap: anywhere; }
 .timer .key {
   font-size: 0.78rem;
   font-weight: 700;
@@ -577,6 +582,7 @@ html[data-theme="dark"] .contact-form input, html[data-theme="dark"] .contact-fo
   .ss-header-actions button { white-space: nowrap; }
   .timer .modes { flex-wrap: nowrap; gap: 4px; }
   .timer .mode { white-space: nowrap; padding: 8px 10px; font-size: 0.9rem; }
+  .timer .mode[aria-pressed="true"] { background: var(--teal); color: var(--cream); border-color: var(--cream); }
   .ss-hero .ss-hero-tool { padding-left: 12px; padding-right: 12px; }
   .site-footer .ss-footer-columns { grid-template-columns: 1fr 1fr; }
 }
