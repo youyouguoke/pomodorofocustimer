@@ -35,7 +35,8 @@ const AMBIENT: AmbientKind[] = ["rain", "cafe", "brown"];
 
 export function TimerOptions(props: Props) {
   const { t, settings, onChange } = props;
-  const [open, setOpen] = useState(false);
+  // Open on first load, so the durations are in reach without a click; the visitor can fold it.
+  const [open, setOpen] = useState(true);
   const [fileName, setFileName] = useState("");
   const [draft, setDraft] = useState("");
   const alarmText = (kind: AlarmKind) => kind === "beep" ? t.optAlarmDigital : kind === "chime" ? t.optAlarmChime : kind === "bell" ? t.optAlarmBell : kind === "custom" ? t.optAlarmCustom : t.optAlarmNone;
@@ -44,7 +45,7 @@ export function TimerOptions(props: Props) {
   const numberField = (name: string, label: string, value: number, max: number) => (
     <label className="field">
       <span>{label}</span>
-      <input name={name} id={name} data-tool-input={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
+      <input name={name} id={name} data-tool-input={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name.slice(1)]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
       <small>{t.minutesUnit}</small>
     </label>
   );
