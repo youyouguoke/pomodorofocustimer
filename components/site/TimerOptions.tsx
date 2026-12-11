@@ -56,7 +56,7 @@ export function TimerOptions(props: Props) {
       <div className="opts">
         <div className="opts-grid">
           {numberField("pfocus", t.optFocus, settings.focus, MINUTES_MAX)}
-          {!props.single && numberField("pshort", t.optShort, settings.short, 30)}
+          numberField("pshort", t.optShort, settings.short, 30)
           {!props.single && numberField("plong", t.optLong, settings.long, 60)}
           {!props.single && (
             <label className="field">

@@ -155,6 +155,103 @@
       ]
     },
     {
+      "id": "pomodoro-timer-for-studying",
+      "title": "A pomodoro timer for studying",
+      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset, 25 minutes a session with a 5-minute break. In the task bar above the dial, write the questions or the chapter this session has to get through and press Enter, then mark it as the task you are on. One session, one named piece of work: that is what makes a pomodoro for students different from an hour of sitting with a book.",
+      "items": [
+        {
+          "title": "Minutes 0 to 2: settle",
+          "body": "Phone away, book open, the task written in the task bar. Recall what the last session covered; two minutes is enough to bring it back."
+        },
+        {
+          "title": "Minutes 2 to 22: work",
+          "body": "Only the named task: the ten questions, the four pages, the one proof. A thought that is not the task gets a note in the margin, for the break."
+        },
+        {
+          "title": "Minutes 22 to 25: recap",
+          "body": "Close the book and write down what the session established. Those three lines are what the next session starts from."
+        }
+      ]
+    },
+    {
+      "id": "how-long-to-study",
+      "title": "Reciting, problem sets and papers: how long a session",
+      "body": "The study preset is 25 minutes. Change Focus minutes in Settings when the subject needs another length; the break follows it.",
+      "table": {
+        "columns": [
+          "Work",
+          "Focus session",
+          "Break",
+          "Why"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Reciting and memorising",
+              "15 to 20 minutes",
+              "5 minutes",
+              "Recall drops after a stretch of effort; a short session ends while it is still good"
+            ]
+          },
+          {
+            "cells": [
+              "Problem sets and drills",
+              "25 to 30 minutes",
+              "5 minutes",
+              "About five to eight problems: enough to warm up and still finish"
+            ]
+          },
+          {
+            "cells": [
+              "One hard proof or one long question",
+              "45 to 50 minutes",
+              "10 minutes",
+              "A single problem needs the warm-up and then a long run; the [50/10 timer](/50-10-timer/) sets it"
+            ]
+          },
+          {
+            "cells": [
+              "Writing a paper or a thesis chapter",
+              "50 minutes",
+              "10 minutes",
+              "A paragraph or a page at a time; plan the next one in the break"
+            ]
+          },
+          {
+            "cells": [
+              "Languages and vocabulary",
+              "15 minutes",
+              "3 to 5 minutes",
+              "One list, one dialogue, then a gap before the next"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-to-do-in-a-study-break",
+      "title": "What to do in a study break",
+      "body": "A study timer only helps if the break is a break. Leave the desk, and leave the phone where it was.",
+      "items": [
+        {
+          "title": "Move",
+          "body": "Stand, walk to the water fountain, look out of a window. Five minutes of that resets attention better than any feed."
+        },
+        {
+          "title": "Recall without the book",
+          "body": "On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
+        },
+        {
+          "title": "Eat on the long break",
+          "body": "After four sessions the timer gives a 15-minute break. Food and a stretch, not another screen."
+        },
+        {
+          "title": "Change books in the break",
+          "body": "The break is the moment to switch subjects. Write the next task in the task bar before you press Start."
+        }
+      ]
+    },
+    {
       "id": "take-a-real-break",
       "title": "Take a real break",
       "body": "A break works when it is not more of the same screen. The timer plays its alarm at the end of the session, so you do not have to watch for the moment to get up.",
@@ -210,6 +307,18 @@
     {
       "question": "Do I have to stop when the alarm rings if I am in flow?",
       "answer": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
+    },
+    {
+      "question": "Is 25 minutes too short for hard study?",
+      "answer": "No, if one session has one named task. Write the five questions or the four pages in the task bar and work only on them. A subject that needs a longer run, such as one hard proof, takes 45 or 50 minutes in Settings."
+    },
+    {
+      "question": "Can I use the study timer on my phone?",
+      "answer": "Yes. The timer runs in the browser, so a phone or a tablet shows the same dial, alarm and session count. Add the page to the home screen to open it in one tap."
+    },
+    {
+      "question": "How do I keep count of what I have studied?",
+      "answer": "Type each piece of work in the task bar above the dial. Each finished session is added to that task, and the page shows today's sessions and minutes on your device."
     }
   ],
   "schema": {

@@ -129,7 +129,9 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
     const wasFocus = phaseRef.current === "focus";
     stopAlarm();
     let next: { phase: Phase; session: number };
-    if (singleRef.current) next = { phase: "focus", session: 1 };
+    // A single-session timer stays on focus, unless the visitor asked for breaks:
+    // then one focus session is followed by its short break, and back to focus.
+    if (singleRef.current) next = wasFocus && current.autoStartBreaks ? { phase: "short", session: 1 } : { phase: "focus", session: 1 };
     else next = nextPhase(current, phaseRef.current, sessionRef.current);
     if (phaseRef.current === "focus") {
       const updated = recordSession(statsRef.current, current.focus);
