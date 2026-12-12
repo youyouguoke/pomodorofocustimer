@@ -1,8 +1,8 @@
 {
-  "title": "Pomodoro Timer – Free Online Focus Timer with Breaks",
-  "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see today's focus minutes on any phone or desktop.",
-  "h1": "Free Pomodoro Timer",
-  "heroText": "Press Start and give one task the next 25 minutes. This pomodoro timer runs in the tab you are reading, with no account, no sign-up and no ads. When the session ends you hear an alarm, the break begins on its own, and the finished session lands on today's record.",
+  "title": "Pomodoro Timer App – Free, No Download, No Account",
+  "description": "A free pomodoro timer app that runs in your browser: nothing to download, no account, no ads. Set focus and break lengths, get a reminder when each ends, and see today's focus minutes on any phone or desktop.",
+  "h1": "Free Pomodoro Timer App",
+  "heroText": "This pomodoro timer app opens in the tab you already have. Set focus and breaks from 1 to 120 minutes, press Start, and get a reminder when each ends. No download, no account, no ads.",
   "ctas": [
     {
       "label": "Start my session",
@@ -18,8 +18,8 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How the timer works",
-      "body": "The dial is the timer. Its sixty ticks are the minutes of the session, and they go out one by one as the session is spent, while the digits count down in the middle. When the session ends the alarm sounds and the timer moves to the break on its own.",
+      "title": "The timer is right here: start a 25-minute session",
+      "body": "Press Start on the dial above and give one task the next 25 minutes. The alarm ends the session, the break follows, and the counter under the dial adds the minutes. No download stands between you and the first round.",
       "steps": [
         {
           "title": "Pick one task",
@@ -38,6 +38,108 @@
           "body": "Five minutes after a session, fifteen after every fourth one. Tick the task as done and it counts as one finished session."
         }
       ]
+    },
+    {
+      "id": "add-to-home-screen",
+      "title": "Add it to your phone's home screen and open it like an app",
+      "body": "This pomodoro app is a web page, so it installs the way a bookmark does and takes no storage worth counting. Once the icon is on your home screen, the focus timer app opens on the timer by itself, with your lengths, task list and today's minutes as you left them.",
+      "items": [
+        {
+          "title": "On iPhone and iPad",
+          "body": "Open the page in Safari, tap Share, then Add to Home Screen."
+        },
+        {
+          "title": "On Android",
+          "body": "Open the page in Chrome, tap the three-dot menu, then Add to Home screen."
+        },
+        {
+          "title": "On a computer",
+          "body": "In Chrome or Edge open the browser menu and choose Install or Cast, save and share, then Create shortcut, with Open as window ticked."
+        }
+      ]
+    },
+    {
+      "id": "turn-on-reminders",
+      "title": "Turn on reminders and catch the end of every focus and break",
+      "body": "A timer you have to watch is not doing its job. Press Enable notifications under More options and this pomodoro timer application tells you when the session ends and when the break is over, even while you work in another window. The tab title keeps counting down from any other tab, and the alarm plays either way.",
+      "items": [
+        {
+          "title": "Focus over. Take a break.",
+          "body": "A notification and the alarm you chose end every session."
+        },
+        {
+          "title": "Break over. Back to focus.",
+          "body": "The same notification brings you back when the break runs out."
+        },
+        {
+          "title": "Blocked or unavailable",
+          "body": "The alarm still plays in the tab, and the tab title still shows the time left."
+        }
+      ]
+    },
+    {
+      "id": "versus-app-store-timers",
+      "title": "Compared with the pomodoro apps in the app stores: no account, no ads",
+      "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first.",
+      "table": {
+        "columns": [
+          "",
+          "This pomodoro timer app",
+          "A pomodoro app from a store"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Account",
+              "None. Open the page and start.",
+              "Often required before the first session."
+            ]
+          },
+          {
+            "cells": [
+              "Ads",
+              "None.",
+              "Banners between sessions in many free versions."
+            ]
+          },
+          {
+            "cells": [
+              "Download",
+              "Nothing to install.",
+              "An install from the app store."
+            ]
+          },
+          {
+            "cells": [
+              "Devices",
+              "Any phone, tablet or computer with a browser.",
+              "The one or two systems it was built for."
+            ]
+          },
+          {
+            "cells": [
+              "Updates",
+              "Always the current version when you open it.",
+              "Through the store, after you allow them."
+            ]
+          },
+          {
+            "cells": [
+              "Your records",
+              "Kept on your own device.",
+              "Kept on your device or on the maker's server."
+            ]
+          },
+          {
+            "cells": [
+              "Focus and breaks",
+              "1 to 120 minutes each, set on the dial.",
+              "Set in the app's own screens."
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-12"
+      }
     },
     {
       "id": "settings-and-limits",
@@ -283,7 +385,7 @@
     },
     {
       "id": "start-now",
-      "title": "Start now",
+      "title": "Start a focus session now",
       "body": "Press Start on the dial above and give one task the next session. The [single focus timer](/focus-timer/) counts one session without breaks."
     }
   ],
@@ -319,6 +421,14 @@
     {
       "question": "How do I keep count of what I have studied?",
       "answer": "Type each piece of work in the task bar above the dial. Each finished session is added to that task, and the page shows today's sessions and minutes on your device."
+    },
+    {
+      "question": "Is there a pomodoro timer app to install?",
+      "answer": "No, and that is the point. This pomodoro app runs in the browser, so there is nothing to download. To open it like an app, use Add to Home Screen on a phone or Install in the browser menu on a computer."
+    },
+    {
+      "question": "Does the pomodoro timer application work offline?",
+      "answer": "Once the page is open the countdown, the alarm and the session counts run on your device. Reopening it later needs a connection, as any web page does."
     }
   ],
   "schema": {
@@ -344,7 +454,7 @@
         "@type": "WebPage",
         "@id": "https://site.example/#webpage",
         "url": "https://site.example/",
-        "name": "Pomodoro Timer – Free Online Focus Timer with Breaks",
+        "name": "Pomodoro Timer App – Free, No Download, No Account",
         "isPartOf": {
           "@id": "https://site.example/#website"
         },
@@ -429,6 +539,22 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a pomodoro timer app to install?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No, and that is the point. This pomodoro app runs in the browser, so there is nothing to download. To open it like an app, use Add to Home Screen on a phone or Install in the browser menu on a computer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does the pomodoro timer application work offline?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Once the page is open the countdown, the alarm and the session counts run on your device. Reopening it later needs a connection, as any web page does."
             }
           }
         ]

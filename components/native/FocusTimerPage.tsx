@@ -13,7 +13,7 @@ export default function FocusTimerPage(props: NativeRouteProps) {
       <SiteHeader config={config} path={props.route.path} />
       <main id="main">
         <HeroTool id="timer" title={content.h1} lead={content.heroText}>
-          <TimerTool t={t} single proHref="/pricing/" />
+          <TimerTool t={t} single />
         </HeroTool>
         <PageSections content={content} t={t} toolHref="#timer" />
       </main>

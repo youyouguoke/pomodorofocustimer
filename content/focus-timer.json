@@ -1,8 +1,8 @@
 {
-  "title": "Focus Timer – Free Online Countdown for One Session",
-  "description": "Free online focus timer. Pick any length from 1 to 120 minutes, press Start, and get an alarm when your focus session ends. No account needed.",
-  "h1": "Free Focus Timer",
-  "heroText": "This online timer counts down one focus session from the moment you press Start. It runs in the tab you have open, needs no download and no account, opens at 25 minutes and takes any length from 1 to 120, a 5 minute timer included. The time left shows in the page and in the tab title; at zero it plays your chosen alarm and, if you turn breaks on, moves on to the break.",
+  "title": "Online Timer – Free, Starts at Once, Nothing to Download",
+  "description": "A free online timer in your browser: set any length from 1 to 120 minutes, press Start, and get an alarm when it ends. A browser timer with no download and no account.",
+  "h1": "Free Online Timer",
+  "heroText": "This online timer starts the moment you press Start. Set any length from 1 to 120 minutes, get an alarm when it ends, and share the round with a link. A browser timer with nothing to download.",
   "ctas": [
     {
       "label": "Start my session",
@@ -16,6 +16,11 @@
     }
   ],
   "sections": [
+    {
+      "id": "start-pause-and-reset",
+      "title": "The first screen is the timer: open it and start",
+      "body": "This page opens on the online timer, already set. Press Start and it counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again."
+    },
     {
       "id": "how-to-run-one-session",
       "title": "How to use the online timer",
@@ -36,28 +41,9 @@
       ]
     },
     {
-      "id": "five-minute-timer",
-      "title": "The 5 minute timer",
-      "body": "For a 5 minute timer, type 5 into Focus minutes, or open the ready-made [5 minute countdown](/focus-timer/?focus=5&short=5#timer). The dial loads with five minutes on it and the 5 min timer starts when you press Start. Nothing else needs setting.",
-      "items": [
-        {
-          "title": "A 5 minute timer to begin",
-          "body": "Five minutes is short enough that starting costs nothing. Give the job you were avoiding five minutes; most of the time you keep going."
-        },
-        {
-          "title": "A 5 min timer between tasks",
-          "body": "Use it as a bridge: five minutes to clear the desk, close the old tabs and open the next file before a long session."
-        },
-        {
-          "title": "A five minute timer as a break",
-          "body": "After a 25-minute session a 5-minute break is the classic length. Start it by hand here, or let Start breaks automatically do it."
-        }
-      ]
-    },
-    {
-      "id": "start-pause-and-reset",
-      "title": "Start, pause and reset",
-      "body": "Three buttons under the dial, and the space bar for the first.",
+      "id": "start-pause-reset-share",
+      "title": "Start, pause, reset and share this round",
+      "body": "One row of controls sits under the dial, and each does what it says.",
       "items": [
         {
           "title": "Start",
@@ -74,81 +60,10 @@
       ]
     },
     {
-      "id": "difference-from-pomodoro",
-      "body": "The home page timer runs focus, short break and long break in turn and switches by itself. This page runs one countdown and adds a break only when you ask for one. Use it when the breaks are already in your calendar, when the session length changes every time, or when you want the simplest dial possible. The [50/10 page](/50-10-timer/) sets a 50-minute focus with a 10-minute break for you.",
-      "title": "Difference from the pomodoro cycle"
-    },
-    {
-      "id": "online-timer-or-phone",
-      "title": "Online timer or the timer on your phone",
-      "body": "Both are free. The difference is where the clock sits and what follows it.",
-      "table": {
-        "columns": [
-          "",
-          "This online timer",
-          "Your phone's timer"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Where the time shows",
-              "In the page and in the tab title, beside the work",
-              "In a separate app you switch to"
-            ]
-          },
-          {
-            "cells": [
-              "The alarm",
-              "Beep, chime, bell, digital or your own file, plus a desktop notification",
-              "The phone's default tones"
-            ]
-          },
-          {
-            "cells": [
-              "Breaks",
-              "A short break countdown after each session when you turn it on",
-              "One alarm, no break"
-            ]
-          },
-          {
-            "cells": [
-              "A record",
-              "Today's sessions, focus minutes and a streak, kept on your device",
-              "Only the clock app's laps"
-            ]
-          },
-          {
-            "cells": [
-              "Accounts and ads",
-              "None",
-              "None"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "what-five-minutes-finishes",
-      "title": "What five minutes can finish",
-      "body": "A 5 minute countdown is long enough for one whole small thing.",
-      "items": [
-        {
-          "title": "One small task",
-          "body": "A reply, a form, an order, a booking. Put the five minutes on it and it is done before the bell."
-        },
-        {
-          "title": "The start you were putting off",
-          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the 5 min timer makes it cheap."
-        },
-        {
-          "title": "A tidy-up",
-          "body": "Inbox to zero, desk cleared, notes filed."
-        },
-        {
-          "title": "A daily minimum",
-          "body": "Five minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
-        }
-      ]
+      "id": "where-breaks-are-set",
+      "title": "Where the break and the long break are set",
+      "items": [],
+      "body": "The short break, the long break and how many sessions come before a long break are set under More options on the [home page timer](/), which holds the complete settings."
     },
     {
       "id": "set-the-break-and-the-long-break",
@@ -170,6 +85,34 @@
         {
           "title": "Breaks in your calendar",
           "body": "Leave Start breaks automatically off when a meeting or a class already sets the pause. The timer rings and waits."
+        }
+      ]
+    },
+    {
+      "id": "difference-from-pomodoro",
+      "body": "The home page timer runs focus, short break and long break in turn and switches by itself. This page runs one countdown and adds a break only when you ask for one. Use it when the breaks are already in your calendar, when the session length changes every time, or when you want the simplest dial possible. The [50/10 page](/50-10-timer/) sets a 50-minute focus with a 10-minute break for you.",
+      "title": "Difference from the pomodoro cycle"
+    },
+    {
+      "id": "what-five-minutes-finishes",
+      "title": "What five minutes can finish",
+      "body": "A 5 minute countdown is long enough for one whole small thing.",
+      "items": [
+        {
+          "title": "One small task",
+          "body": "A reply, a form, an order, a booking. Put the five minutes on it and it is done before the bell."
+        },
+        {
+          "title": "The start you were putting off",
+          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the 5 min timer makes it cheap."
+        },
+        {
+          "title": "A tidy-up",
+          "body": "Inbox to zero, desk cleared, notes filed."
+        },
+        {
+          "title": "A daily minimum",
+          "body": "Five minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
         }
       ]
     },
@@ -232,7 +175,7 @@
     },
     {
       "id": "settings-for-work-and-study",
-      "title": "Settings for work and self-study",
+      "title": "Lengths people use at work and while self-studying",
       "body": "Lengths and alarms that people who use this browser timer at a desk or in a library come back to.",
       "table": {
         "columns": [
@@ -299,9 +242,28 @@
       "title": "A daily goal"
     },
     {
+      "id": "five-minute-timer",
+      "title": "The 5 minute timer",
+      "body": "For a 5 minute timer, type 5 into Focus minutes, or open the ready-made [5 minute countdown](/focus-timer/?focus=5&short=5#timer). The dial loads with five minutes on it and the 5 min timer starts when you press Start. Nothing else needs setting.",
+      "items": [
+        {
+          "title": "A 5 minute timer to begin",
+          "body": "Five minutes is short enough that starting costs nothing. Give the job you were avoiding five minutes; most of the time you keep going."
+        },
+        {
+          "title": "A 5 min timer between tasks",
+          "body": "Use it as a bridge: five minutes to clear the desk, close the old tabs and open the next file before a long session."
+        },
+        {
+          "title": "A five minute timer as a break",
+          "body": "After a 25-minute session a 5-minute break is the classic length. Start it by hand here, or let Start breaks automatically do it."
+        }
+      ]
+    },
+    {
       "id": "back-to-the-timer",
       "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start.",
-      "title": "Back to the timer"
+      "title": "Back to the timer: start a round"
     }
   ],
   "schema": {
@@ -471,5 +433,6 @@
       "question": "Does the timer keep running if I close the tab?",
       "answer": "No. The countdown runs in the tab, so keep it open while you work. Finished sessions stay in today's count when you come back."
     }
-  ]
+  ],
+  "faqTitle": "Questions about the online timer"
 }

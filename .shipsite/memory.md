@@ -11,7 +11,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 _(none yet)_
 
 ## Never do
-_(none yet)_
+- 2026-12-12 · Never connect pomodoro-focus-timer.io to this site: it is a competitor's domain. The owner's real domain is pomodorofocustimer.app. (from dijiang:turn_a9e93323317a41589834)
 
 ## Product decisions
 - 2026-12-11 · 番茄钟站点的首屏是一枚代码绘制的刻度表盘（深青绿底、番茄红刻度、奶油色主按钮），不请求任何图片或绘图密钥；手机上 Start 必须在首屏上半部，表盘 280px。 — why: 本工作区没有绘图密钥也没有官方媒体；首屏渲染实测手机上表盘过大把 Start 压到中线以下。 (from run_3813362f-4df-design)
@@ -20,4 +20,5 @@ _(none yet)_
 - 2026-12-11 · Acceptance sample "one-session-lands-on-today" (pfocus=1, waits 10 s) expects a break after 10 s; a 1-minute focus needs 60 s, so the tool is correct and that ruler line is answered in self_review, not fixed. — why: Measured on the built site: Start with 1 min focus reads SHORT BREAK at 60.4 s with the session on today. (from run_f7fa8494-5f2)
 
 ## Lessons
+- 2026-12-12 · A skip link parked with left:-999px makes QA report "elements extend past the viewport"; park it at left:8px; top:-100px instead (focus brings it to top:8px). — why: Post-launch finding 1 on this site: the off-screen-left skip link widened the page in QA's overflow probe. (from run_69d056bb-ed7)
 - 2026-12-11 · 退款规则必须写进产品方案的 /refund/ 页规格（eligibility、process、timing 齐全）：定价合同 monetization/1.3 没有退款字段，文案冻结拿不到退款条款就会停。 — why: 2026-12-11 文案冻结因无退款条款停摆，定价环节无法承载该规则。 (from dijiang:turn_2dd6ba36d2fd4b548c3f)
