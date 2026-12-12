@@ -5,7 +5,7 @@
   "heroText": "Use the form on this page to write to the person who runs Pomodoro Timer. Messages go into the site's own inbox and are read in the order they arrive, so include what you saw and what you expected in one message.",
   "ctas": [
     {
-      "label": "Open the free timer",
+      "label": "Start a focus session",
       "href": "/",
       "primary": false
     }
