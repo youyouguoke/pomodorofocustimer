@@ -295,6 +295,17 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-11"
+    },
+    {
+      "path": "/pomodoro-technique/",
+      "contentKey": "pomodoro-technique",
+      "role": "guide",
+      "title": "What Is the Pomodoro Technique? Steps, Timing and Who It Fits",
+      "description": "Learn what the pomodoro technique is, its five steps, why sessions last 25 minutes, how to adjust durations, and whether it suits you.",
+      "index": true,
+      "navLabel": "Pomodoro Technique",
+      "lastModified": "2026-12-12",
+      "canonical": "/pomodoro-technique/"
     }
   ],
   "nav": [
@@ -318,6 +329,10 @@
         {
           "label": "50/10 Timer",
           "href": "/50-10-timer/"
+        },
+        {
+          "label": "Pomodoro Technique",
+          "href": "/pomodoro-technique/"
         }
       ]
     }
@@ -1416,6 +1431,10 @@
         {
           "label": "50/10 Timer",
           "href": "/50-10-timer/"
+        },
+        {
+          "label": "Pomodoro Technique",
+          "href": "/pomodoro-technique/"
         }
       ]
     },

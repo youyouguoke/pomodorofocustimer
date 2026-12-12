@@ -10,6 +10,7 @@ import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import FocusTimerPage from "./FocusTimerPage";
 import PricingPage from "./PricingPage";
+import PomodoroTechniquePage from "./PomodoroTechniquePage";
 import PrivacyPage from "./PrivacyPage";
 import RefundPage from "./RefundPage";
 import TermsPage from "./TermsPage";
@@ -32,6 +33,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/cookies/": CookiesPage,
   "/focus-timer/": FocusTimerPage,
   "/pricing/": PricingPage,
+  "/pomodoro-technique/": PomodoroTechniquePage,
   "/privacy/": PrivacyPage,
   "/refund/": RefundPage,
   "/terms/": TermsPage,
