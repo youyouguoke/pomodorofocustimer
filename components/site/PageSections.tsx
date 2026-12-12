@@ -4,7 +4,7 @@ import { formatMessage } from "@/lib/ui-strings";
 import { inline, Section as KitSection, Points, Faq, Closing } from "@/components/Layout";
 
 /** The page's approved sections in array order; each id gets its own markup. */
-export function PageSections({ content, t, toolHref = "/" }: { content: PageContent; t: UiStrings; toolHref?: string }) {
+export function PageSections({ content, t, toolHref = "/", closingId }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string }) {
   return (
     <>
       {(content.sections ?? []).map((s) => (
@@ -16,7 +16,7 @@ export function PageSections({ content, t, toolHref = "/" }: { content: PageCont
         </KitSection>
       ))}
       {content.faq?.length ? <KitSection id="faq" title={t.faqTitle}><Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} /></KitSection> : null}
-      <Closing title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
+      <Closing id={closingId} title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
     </>
   );
 }
