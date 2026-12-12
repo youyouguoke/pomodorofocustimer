@@ -1,10 +1,12 @@
 // The /pomodoro-technique/ guide: the same header, hero, reading sections and footer as
-// /focus-timer/ and /updates/, without a tool (it is content, and links to the timers).
+// /focus-timer/ and /updates/, with the site's own timer at the top so the method can be used
+// the moment it is read.
 import type { NativeRouteProps } from "./registry";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
 import { HeroTool } from "@/components/Layout";
+import TimerTool from "@/components/site/TimerTool";
 
 export default function PomodoroTechniquePage(props: NativeRouteProps) {
   const { content, config } = props;
@@ -13,8 +15,10 @@ export default function PomodoroTechniquePage(props: NativeRouteProps) {
     <>
       <SiteHeader config={config} path={props.route.path} />
       <main id="main">
-        <HeroTool id="lead" title={content.h1} lead={content.heroText}>{null}</HeroTool>
-        <PageSections content={content} t={t} />
+        <HeroTool id="timer" title={content.h1} lead={content.heroText}>
+          <TimerTool t={t} />
+        </HeroTool>
+        <PageSections content={content} t={t} toolHref="#timer" />
       </main>
       <SiteFooter config={config} />
     </>
