@@ -15,7 +15,7 @@ export function PageSections({ content, t, toolHref = "/", closingId }: { conten
           {s.image ? <figure className="figure"><img src={s.image.src} alt={s.image.alt ?? ""} loading="lazy" />{s.image.caption ? <figcaption>{s.image.caption}</figcaption> : null}</figure> : null}
         </KitSection>
       ))}
-      {content.faq?.length ? <KitSection id="faq" title={t.faqTitle}><Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} /></KitSection> : null}
+      {content.faq?.length ? <KitSection id="faq" title={(content as { faqTitle?: string }).faqTitle ?? t.faqTitle}><Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} /></KitSection> : null}
       <Closing id={closingId} title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
     </>
   );

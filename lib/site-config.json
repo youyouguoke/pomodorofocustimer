@@ -9,8 +9,8 @@
     {
       "path": "/",
       "contentKey": "home",
-      "title": "Pomodoro Timer – Free Online Focus Timer with Breaks",
-      "description": "A free online pomodoro timer with no account and no ads. Start a 25 minute focus session, get a break reminder, and see today's focus minutes on any phone or desktop.",
+      "title": "Pomodoro Timer App – Free, No Download, No Account",
+      "description": "A free pomodoro timer app that runs in your browser: nothing to download, no account, no ads. Set focus and break lengths, get a reminder when each ends, and see today's focus minutes on any phone or desktop.",
       "index": true,
       "canonical": "/",
       "navLabel": "Timer",
@@ -47,8 +47,8 @@
     {
       "path": "/focus-timer/",
       "contentKey": "focus-timer",
-      "title": "Focus Timer – Free Online Countdown for One Session",
-      "description": "Free online focus timer. Pick any length from 1 to 120 minutes, press Start, and get an alarm when your focus session ends. No account needed.",
+      "title": "Online Timer – Free, Starts at Once, Nothing to Download",
+      "description": "A free online timer in your browser: set any length from 1 to 120 minutes, press Start, and get an alarm when it ends. A browser timer with no download and no account.",
       "index": true,
       "canonical": "/focus-timer/",
       "navLabel": "Focus Timer",
