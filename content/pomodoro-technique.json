@@ -1,0 +1,118 @@
+{
+  "title": "What Is the Pomodoro Technique? Steps, Timing and Who It Fits",
+  "description": "Learn what the pomodoro technique is, its five steps, why sessions last 25 minutes, how to adjust durations, and whether it suits you.",
+  "h1": "What Is the Pomodoro Technique?",
+  "heroText": "The pomodoro technique is a way of working in short, timed blocks: one 25-minute focus session, a short break, and a longer break after several sessions. Francesco Cirillo created it, and you can run it right now with the free timer on this site — nothing to download, no account.",
+  "ctas": [
+    {
+      "label": "Start a 25/5 session",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Run one focus session",
+      "href": "/focus-timer/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-five-pomodoro-steps",
+      "title": "The five pomodoro steps, on this timer",
+      "body": "Each step below maps to one setting of the timer on the home page, so you can act on it immediately.",
+      "items": [
+        {
+          "title": "1. Pick one task",
+          "body": "Choose the single thing this session is for. One task, one session — not a list."
+        },
+        {
+          "title": "2. Start a focus session",
+          "body": "Open the home page timer, already set to 25 minutes, and press Start. Nothing has to be configured first."
+        },
+        {
+          "title": "3. Work until the alarm",
+          "body": "Stay on the task until the timer rings. If a distraction appears, note it down and return to the task."
+        },
+        {
+          "title": "4. Take the short break",
+          "body": "With Start breaks automatically on, the timer switches to the short break by itself when the session ends."
+        },
+        {
+          "title": "5. Take the long break",
+          "body": "After the set number of sessions, the timer runs a longer break before the next round of focus."
+        }
+      ]
+    },
+    {
+      "id": "why-25-minutes",
+      "title": "Why 25 minutes",
+      "body": "Twenty-five minutes is short enough that starting does not feel like a commitment — you are only promising a small block — and long enough to get real work done inside it. The short break after each session and the longer break after several restore attention, so the next session starts fresh instead of squeezed."
+    },
+    {
+      "id": "adjust-durations",
+      "title": "Change the durations for your own rhythm",
+      "body": "The classic lengths are a starting point, not a rule. Under More options on the home page timer you can set the focus minutes, the short break, the long break and how many sessions come before the long break. If you cannot decide, run the standard cycle once and change one number at a time."
+    },
+    {
+      "id": "who-it-suits",
+      "title": "Who it suits — and who it doesn't",
+      "body": "The technique fits some kinds of work better than others. It makes no medical or treatment claims; it is simply a way of structuring time.",
+      "items": [
+        {
+          "title": "It suits you if…",
+          "body": "You struggle to start things you don't feel like doing, you get interrupted by notifications, or you are a student or remote worker whose time is your own to structure."
+        },
+        {
+          "title": "It fits less well if…",
+          "body": "Your day is cut into meetings and calls, your work needs long unbroken stretches, or a ringing alarm mid-task costs you more than the break gives back."
+        }
+      ]
+    },
+    {
+      "id": "longer-variations",
+      "title": "A longer rhythm: 50/10",
+      "body": "Some developers and writers prefer fewer, longer sessions. The [50/10 timer](/50-10-timer/) runs a 50-minute focus with a 10-minute break for you. And when you want just one timed session with no automatic breaks, the [focus timer](/focus-timer/) runs any single length."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the pomodoro technique in one sentence?",
+      "answer": "Working in short timed focus sessions separated by breaks, so starting is easy and attention gets regular rest."
+    },
+    {
+      "question": "Who invented the pomodoro method?",
+      "answer": "Francesco Cirillo."
+    },
+    {
+      "question": "What are the pomodoro steps?",
+      "answer": "Pick one task, start a focus session, work until the alarm, take a short break, and take a longer break after several sessions."
+    },
+    {
+      "question": "Why does a pomodoro session last 25 minutes?",
+      "answer": "It is short enough to start without dread and long enough to accomplish something real inside it."
+    },
+    {
+      "question": "How long is a short break?",
+      "answer": "Usually 5 minutes; you can change it under the timer's break settings."
+    },
+    {
+      "question": "After how many sessions comes the long break?",
+      "answer": "After the number of sessions you set in the timer's options; the timer switches to it by itself."
+    },
+    {
+      "question": "What should I do if I get distracted mid-session?",
+      "answer": "Note the distraction down and return to the task; deal with it in the break."
+    },
+    {
+      "question": "Can I change the session length?",
+      "answer": "Yes — the focus, break and long-break durations are all adjustable under More options on the home page timer."
+    },
+    {
+      "question": "Is the pomodoro technique good for studying?",
+      "answer": "Many students use it for exactly that: one 25-minute block per question set or chapter, with breaks between."
+    },
+    {
+      "question": "What if 25 minutes feels too short?",
+      "answer": "Try the 50/10 rhythm instead: longer focus with a longer break."
+    }
+  ]
+}
