@@ -20,7 +20,7 @@ const primary = {
   skipToContent: "Skip to content",
   navMore: "More",
   faqTitle: "Questions and answers",
-  closingAction: "Open the free timer",
+  closingAction: "Start my session",
   tableChecked: "Checked {date}",
   contactEmailLabel: "Your email for the reply",
   contactMessageLabel: "Your message",
