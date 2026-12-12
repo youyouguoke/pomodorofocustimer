@@ -237,14 +237,14 @@ summary:focus-visible {
 }
 .dialwrap .under { font-size: 0.9rem; color: var(--teal-text); }
 
-.timer .controls { display: grid; gap: 18px; justify-items: center; width: 100%; }
-.timer .modes { display: inline-flex; padding: 4px; background: rgba(0, 0, 0, 0.25); border-radius: 999px; gap: 4px; }
+.timer .controls { display: grid; min-width: 0; max-width: 100%; gap: 18px; justify-items: center; width: 100%; }
+.timer .modes { display: inline-flex; flex-wrap: wrap; justify-content: center; max-width: 100%; min-width: 0; padding: 4px; background: rgba(0, 0, 0, 0.25); border-radius: 999px; gap: 4px; }
 .timer .mode {
   border: 2px solid rgba(246, 239, 227, 0.5);
   background: rgba(255, 255, 255, 0.12);
   color: var(--cream);
   border-radius: 999px;
-  padding: 8px 18px;
+  padding: 8px clamp(10px, 2.6vw, 18px);
   font: inherit;
   font-weight: 700;
   cursor: pointer;
@@ -496,6 +496,7 @@ summary:focus-visible {
 .figure-day line { stroke: var(--line); }
 
 table.ss-table, .ss-section table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.table-wrap { max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; }
 .ss-section th, .ss-section td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .ss-section th { color: var(--teal); font-family: var(--font-display, sans-serif); }
 
@@ -571,8 +572,8 @@ html[data-theme="dark"] .ss-section h2, html[data-theme="dark"] .ss-section h3 {
 html[data-theme="dark"] .contact-form input, html[data-theme="dark"] .contact-form textarea, html[data-theme="dark"] .contact-form select { border-color: #3a7f74; }
 
 /* ---------- Skip link, phone header ---------- */
-.skip-link { position: absolute; left: -999px; }
-.skip-link:focus { left: 8px; top: 8px; z-index: 100; background: var(--cream); color: var(--teal); padding: 8px 14px; border-radius: 8px; }
+.skip-link { position: absolute; left: 8px; top: -100px; }
+.skip-link:focus { top: 8px; z-index: 100; background: var(--cream); color: var(--teal); padding: 8px 14px; border-radius: 8px; }
 @media (max-width: 720px) {
   @media (max-width: 480px) {
   .ss-header-actions > div:not(.ss-header-menu) button { font-size: 0.8rem !important; padding: 6px 10px !important; min-height: 36px !important; white-space: nowrap; }
@@ -580,7 +581,7 @@ html[data-theme="dark"] .contact-form input, html[data-theme="dark"] .contact-fo
   .ss-header-row { gap: 6px; }
 }
   .ss-header-actions button { white-space: nowrap; }
-  .timer .modes { flex-wrap: nowrap; gap: 4px; }
+  .timer .modes { flex-wrap: wrap; gap: 4px; }
   .timer .mode { white-space: nowrap; padding: 8px 10px; font-size: 0.9rem; }
   .timer .mode[aria-pressed="true"] { background: var(--teal); color: var(--cream); border-color: var(--cream); }
   .ss-hero .ss-hero-tool { padding-left: 12px; padding-right: 12px; }
