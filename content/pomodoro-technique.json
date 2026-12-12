@@ -77,88 +77,9 @@
       ]
     },
     {
-      "id": "pomodoro-technique-interruptions",
-      "title": "Pomodoro technique interruptions: what to do mid-session",
-      "body": "Interruptions are the part of the method most pages skip, and the part that decides whether it holds up in a real workplace. Cirillo's own distinction is the useful one: internal interruptions come from you, external ones from other people.",
-      "items": [
-        {
-          "title": "Internal: a thought, an urge, a tab",
-          "body": "You suddenly remember an email, want to check the news or feel the itch to tidy the desk. Write the thought on paper or in the task list, tell yourself it can wait until the break, and go back to the task. Most of these urges are gone ten minutes later."
-        },
-        {
-          "title": "External: a call, a colleague, a message",
-          "body": "If it can wait, say so: I am free in fifteen minutes. If it cannot, end the session and start a new one later. A pomodoro that was broken does not count as half of one."
-        },
-        {
-          "title": "Protect the next session",
-          "body": "Put your phone on silent and close the inbox before you press Start. Every interruption you prevent in advance is one you do not have to handle."
-        }
-      ]
-    },
-    {
-      "id": "how-many-pomodoros-a-day",
-      "title": "How many pomodoros a day",
-      "body": "Beginners often plan eight or more and give up by lunchtime. A more honest starting figure is eight to twelve pomodoros for a full-time day of self-directed work, and four to six for a day that also holds meetings, study hours or childcare.",
-      "items": [
-        {
-          "title": "Start lower than you think",
-          "body": "Plan four pomodoros for your first day and complete them. A plan you keep beats a plan that looks impressive."
-        },
-        {
-          "title": "A pomodoro takes about half an hour",
-          "body": "With its break, each round is about 30 minutes, so eight pomodoros is four hours of clock time. Count that before you fill the day."
-        }
-      ]
-    },
-    {
-      "id": "common-beginner-mistakes",
-      "title": "Common beginner mistakes",
-      "items": [
-        {
-          "title": "Stopping when the task feels done",
-          "body": "The session ends at the alarm. If the piece is finished, use the remaining minutes to check it or begin the next piece."
-        },
-        {
-          "title": "Skipping breaks to save time",
-          "body": "Four sessions without breaks leave you tired by the afternoon, and the afternoon is where the day is lost."
-        },
-        {
-          "title": "Making the session shorter each time",
-          "body": "Twenty-five minutes is the rule you are training. Changing it whenever work feels hard turns the timer into a stopwatch."
-        },
-        {
-          "title": "Choosing vague tasks",
-          "body": "Write tasks you can start in one minute, such as Draft the first two paragraphs, not Work on the report."
-        },
-        {
-          "title": "Giving up after a broken session",
-          "body": "One interrupted pomodoro means the day is being tested, not that it has failed. Start the next one."
-        },
-        {
-          "title": "Counting time instead of sessions",
-          "body": "Two hours at the desk is not four pomodoros. Only completed sessions count, and that is what makes the number useful."
-        }
-      ]
-    },
-    {
       "id": "start-with-this-timer",
       "title": "Start with the timer on this page",
       "body": "You now know the rules, the breaks, what to do about interruptions, how many pomodoros to plan and the mistakes to watch for. The timer at the top of this page is set to 25 minutes of focus, a 5-minute break and a 15-minute long break every four rounds, exactly as the method prescribes. Pick one task, scroll up and press Start."
-    },
-    {
-      "id": "who-it-suits",
-      "title": "Who it suits — and who it doesn't",
-      "body": "The technique fits some kinds of work better than others. It makes no medical or treatment claims; it is simply a way of structuring time.",
-      "items": [
-        {
-          "title": "It suits you if…",
-          "body": "You struggle to start things you don't feel like doing, you get interrupted by notifications, or you are a student or remote worker whose time is your own to structure."
-        },
-        {
-          "title": "It fits less well if…",
-          "body": "Your day is cut into meetings and calls, your work needs long unbroken stretches, or a ringing alarm mid-task costs you more than the break gives back."
-        }
-      ]
     },
     {
       "id": "longer-variations",
@@ -206,6 +127,22 @@
     {
       "question": "What if 25 minutes feels too short?",
       "answer": "Try the 50/10 rhythm instead: longer focus with a longer break."
+    },
+    {
+      "question": "Pomodoro technique interruptions: what to do mid-session",
+      "answer": "Interruptions are the part of the method most pages skip, and the part that decides whether it holds up in a real workplace. Cirillo's own distinction is the useful one: internal interruptions come from you, external ones from other people. Internal: a thought, an urge, a tab: You suddenly remember an email, want to check the news or feel the itch to tidy the desk. Write the thought on paper or in the task list, tell yourself it can wait until the break, and go back to the task. Most of these urges are gone ten minutes later. External: a call, a colleague, a message: If it can wait, say so: I am free in fifteen minutes. If it cannot, end the session and start a new one later. A pomodoro that was broken does not count as half of one. Protect the next session: Put your phone on silent and close the inbox before you press Start. Every interruption you prevent in advance is one you do not have to handle."
+    },
+    {
+      "question": "How many pomodoros a day",
+      "answer": "Beginners often plan eight or more and give up by lunchtime. A more honest starting figure is eight to twelve pomodoros for a full-time day of self-directed work, and four to six for a day that also holds meetings, study hours or childcare. Start lower than you think: Plan four pomodoros for your first day and complete them. A plan you keep beats a plan that looks impressive. A pomodoro takes about half an hour: With its break, each round is about 30 minutes, so eight pomodoros is four hours of clock time. Count that before you fill the day."
+    },
+    {
+      "question": "Common beginner mistakes",
+      "answer": "Stopping when the task feels done: The session ends at the alarm. If the piece is finished, use the remaining minutes to check it or begin the next piece. Skipping breaks to save time: Four sessions without breaks leave you tired by the afternoon, and the afternoon is where the day is lost. Making the session shorter each time: Twenty-five minutes is the rule you are training. Changing it whenever work feels hard turns the timer into a stopwatch. Choosing vague tasks: Write tasks you can start in one minute, such as Draft the first two paragraphs, not Work on the report. Giving up after a broken session: One interrupted pomodoro means the day is being tested, not that it has failed. Start the next one. Counting time instead of sessions: Two hours at the desk is not four pomodoros. Only completed sessions count, and that is what makes the number useful."
+    },
+    {
+      "question": "Who it suits — and who it doesn't",
+      "answer": "The technique fits some kinds of work better than others. It makes no medical or treatment claims; it is simply a way of structuring time. It suits you if…: You struggle to start things you don't feel like doing, you get interrupted by notifications, or you are a student or remote worker whose time is your own to structure. It fits less well if…: Your day is cut into meetings and calls, your work needs long unbroken stretches, or a ringing alarm mid-task costs you more than the break gives back."
     }
   ]
 }
