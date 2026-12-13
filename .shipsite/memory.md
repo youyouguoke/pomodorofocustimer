@@ -17,7 +17,6 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 - 2026-12-11 · 番茄钟站点的首屏是一枚代码绘制的刻度表盘（深青绿底、番茄红刻度、奶油色主按钮），不请求任何图片或绘图密钥；手机上 Start 必须在首屏上半部，表盘 280px。 — why: 本工作区没有绘图密钥也没有官方媒体；首屏渲染实测手机上表盘过大把 Start 压到中线以下。 (from run_3813362f-4df-design)
 
 ## Open issues
-- 2026-12-12 · The site setting SHIPSITE_SITE_DOMAIN is still the competitor's pomodoro-focus-timer.io, so the production deploy never attaches pomodorofocustimer.app; handed to the platform team on 2026-12-12 (orq_r3m8ho7w7y). The own — why: After the hand-off and a passing build check, check_site_setup still named the competitor's domain and curl to https://pomodorofocustimer.app made no connection. (from run_8a6c64cf-8f7)
 - 2026-12-11 · Acceptance sample "one-session-lands-on-today" (pfocus=1, waits 10 s) expects a break after 10 s; a 1-minute focus needs 60 s, so the tool is correct and that ruler line is answered in self_review, not fixed. — why: Measured on the built site: Start with 1 min focus reads SHORT BREAK at 60.4 s with the session on today. (from run_f7fa8494-5f2)
 
 ## Lessons

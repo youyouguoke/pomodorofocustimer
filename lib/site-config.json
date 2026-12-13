@@ -1486,5 +1486,14 @@
       "payment_platform"
     ]
   },
+  "analyticsTags": {
+    "ga4": "G-2K103361EZ",
+    "clarity": "zs8ljy1ihh",
+    "gtm": "GTM-PBZ3KP72",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "pomodorofocustimer.app"
+    }
+  },
   "googleSiteVerification": "dsvNRy-q5z4BSSHNVsjI4G8WHzU6HXlNrN_i_VO1qOw"
 }

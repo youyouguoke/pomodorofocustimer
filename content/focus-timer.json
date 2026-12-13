@@ -18,7 +18,7 @@
   "sections": [
     {
       "id": "start-pause-and-reset",
-      "title": "The first screen is the timer: open it and start",
+      "title": "The dial is already set: press Start",
       "body": "This page opens on the online timer, already set. Press Start and it counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again."
     },
     {
@@ -60,15 +60,9 @@
       ]
     },
     {
-      "id": "where-breaks-are-set",
-      "title": "Where the break and the long break are set",
-      "items": [],
-      "body": "The short break, the long break and how many sessions come before a long break are set under More options on the [home page timer](/), which holds the complete settings."
-    },
-    {
       "id": "set-the-break-and-the-long-break",
-      "title": "Set the break and the long break",
-      "body": "Breaks are off until you turn them on. Then the timer follows the lengths you set.",
+      "title": "Turn on a break after this session",
+      "body": "Breaks are off until you turn them on. Then the timer follows the lengths you set. set under More options on the [home page timer](/), which holds the complete settings. The short break length is set in the same place.",
       "items": [
         {
           "title": "Turn breaks on",
