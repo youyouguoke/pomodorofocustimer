@@ -224,7 +224,11 @@ export function siteOrigin(): string {
   const configured = process.env.NEXT_PUBLIC_SITE_URL?.trim();
   if (configured) {
     try {
-      return new URL(configured).origin;
+      const origin = new URL(configured).origin;
+      // A temporary host (the workers.dev address, the preview) is never the
+      // address search engines index: the formal domain is the default.
+      const host = new URL(configured).hostname;
+      if (!/(^|\.)(workers\.dev|shipsite-preview\.dev)$/.test(host)) return origin;
     } catch {
       // Fall through to the contract domain when the build-time override is invalid.
     }
