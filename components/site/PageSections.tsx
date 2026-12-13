@@ -5,17 +5,25 @@ import { inline, Section as KitSection, Points, Faq, Closing } from "@/component
 
 /** The page's approved sections in array order; each id gets its own markup. */
 export function PageSections({ content, t, toolHref = "/", closingId }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string }) {
+  const aliases = (content as { aliases?: { id: string; sectionId: string }[] }).aliases ?? [];
+  const faqAliases = aliases.filter((al) => al.sectionId === "faq");
   return (
     <>
       {(content.sections ?? []).map((s) => (
         <KitSection key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
+          {aliases.filter((al) => al.sectionId === s.id).map((al) => <span key={al.id} id={al.id} className="alias-anchor" />)}
           {s.steps?.length ? <ol className="steps">{s.steps.map((st, i) => <li key={i}>{inline(String(typeof st === "string" ? st : (st as any).text ?? (st as any).title ?? ""))}</li>)}</ol> : null}
           {s.items?.length ? <Points items={s.items.map((it: any) => ({ title: it.title, text: it.body ? inline(it.body) : undefined }))} /> : null}
           {s.table ? <Table table={s.table} t={t} /> : null}
           {s.image ? <figure className="figure"><img src={s.image.src} alt={s.image.alt ?? ""} loading="lazy" />{s.image.caption ? <figcaption>{s.image.caption}</figcaption> : null}</figure> : null}
         </KitSection>
       ))}
-      {content.faq?.length ? <KitSection id="faq" title={(content as { faqTitle?: string }).faqTitle ?? t.faqTitle}><Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} /></KitSection> : null}
+      {content.faq?.length ? (
+        <KitSection id="faq" title={(content as { faqTitle?: string }).faqTitle ?? t.faqTitle}>
+          {faqAliases.map((al) => <span key={al.id} id={al.id} className="alias-anchor" />)}
+          <Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} />
+        </KitSection>
+      ) : null}
       <Closing id={closingId} title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
     </>
   );

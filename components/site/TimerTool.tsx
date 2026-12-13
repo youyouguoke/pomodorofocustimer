@@ -300,7 +300,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
             {primaryLabel}
           </button>
           <span className="key">Space</span>
-          <button type="button" className="secondary" onClick={reset}>{t.reset}</button>
+          <button type="button" className="secondary reset" onClick={reset}>{t.reset}</button>
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
 

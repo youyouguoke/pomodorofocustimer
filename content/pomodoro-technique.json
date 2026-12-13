@@ -144,5 +144,23 @@
       "question": "Who it suits — and who it doesn't",
       "answer": "The technique fits some kinds of work better than others. It makes no medical or treatment claims; it is simply a way of structuring time. It suits you if…: You struggle to start things you don't feel like doing, you get interrupted by notifications, or you are a student or remote worker whose time is your own to structure. It fits less well if…: Your day is cut into meetings and calls, your work needs long unbroken stretches, or a ringing alarm mid-task costs you more than the break gives back."
     }
+  ],
+  "aliases": [
+    {
+      "id": "the-five-pomodoro-steps",
+      "sectionId": "what-is-the-pomodoro-technique"
+    },
+    {
+      "id": "why-25-minutes",
+      "sectionId": "breaks-and-long-breaks"
+    },
+    {
+      "id": "adjust-durations",
+      "sectionId": "start-with-this-timer"
+    },
+    {
+      "id": "who-it-suits",
+      "sectionId": "faq"
+    }
   ]
 }
