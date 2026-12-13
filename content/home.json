@@ -40,6 +40,44 @@
       ]
     },
     {
+      "id": "add-to-home-screen",
+      "title": "Add it to your phone's home screen and open it like an app",
+      "body": "This pomodoro app is a web page, so it installs the way a bookmark does and takes no storage worth counting. Once the icon is on your home screen, the focus timer app opens on the timer by itself, with your lengths, task list and today's minutes as you left them.",
+      "items": [
+        {
+          "title": "On iPhone and iPad",
+          "body": "Open the page in Safari, tap Share, then Add to Home Screen."
+        },
+        {
+          "title": "On Android",
+          "body": "Open the page in Chrome, tap the three-dot menu, then Add to Home screen."
+        },
+        {
+          "title": "On a computer",
+          "body": "In Chrome or Edge open the browser menu and choose Install or Cast, save and share, then Create shortcut, with Open as window ticked."
+        }
+      ]
+    },
+    {
+      "id": "turn-on-reminders",
+      "title": "Turn on reminders and catch the end of every focus and break",
+      "body": "A timer you have to watch is not doing its job. Press Enable notifications under More options and this pomodoro timer application tells you when the session ends and when the break is over, even while you work in another window. The tab title keeps counting down from any other tab, and the alarm plays either way.",
+      "items": [
+        {
+          "title": "Focus over. Take a break.",
+          "body": "A notification and the alarm you chose end every session."
+        },
+        {
+          "title": "Break over. Back to focus.",
+          "body": "The same notification brings you back when the break runs out."
+        },
+        {
+          "title": "Blocked or unavailable",
+          "body": "The alarm still plays in the tab, and the tab title still shows the time left."
+        }
+      ]
+    },
+    {
       "id": "versus-app-store-timers",
       "title": "Compared with the pomodoro apps in the app stores: no account, no ads",
       "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first.",
@@ -103,6 +141,57 @@
       }
     },
     {
+      "id": "settings-and-limits",
+      "title": "Settings and limits",
+      "body": "Open Settings for everything you may want to change. Each value takes effect on the next session, or at once when the timer is idle.",
+      "items": [
+        {
+          "title": "Lengths from 1 to 120 minutes",
+          "body": "Focus, short break and long break each have their own field, plus how many sessions fall between long breaks."
+        },
+        {
+          "title": "Alarm and volume",
+          "body": "A digital beep, a chime, a bell, none, or your own audio file. The slider sets how loud it plays."
+        },
+        {
+          "title": "Ambient sound",
+          "body": "Rain, a café or brown noise plays while the timer runs and stops with it."
+        },
+        {
+          "title": "Automatic starts",
+          "body": "Start the next break, the next session, or both without a click."
+        },
+        {
+          "title": "Clock and colour",
+          "body": "A 24-hour clock, a dark theme, and fullscreen from the button beside the dial."
+        }
+      ]
+    },
+    {
+      "id": "what-is-the-pomodoro-technique",
+      "title": "What the Pomodoro Technique is",
+      "body": "The Pomodoro Technique is a way of working that Francesco Cirillo worked out as a student in the late 1980s, when he committed to short stretches of study with a tomato-shaped kitchen timer ([Francesco Cirillo](https://www.pomodorotechnique.com/)). Pomodoro is the Italian word for tomato, so a tomato timer is the same thing by another name. If you want every rule spelled out, read our guide to the [pomodoro technique](/pomodoro-technique/)."
+    },
+    {
+      "id": "why-it-helps-you-start",
+      "title": "Why it helps you start",
+      "body": "A short session is easy to agree to. Twenty-five minutes of one task, written on a dial, is a smaller promise than an open afternoon, so you begin sooner. The break at the end is part of the method, not a reward: it is what lets you give the next session the same attention.",
+      "items": [
+        {
+          "title": "One task at a time",
+          "body": "The task list shows the one thing this session is for, so a second job waits in the list instead of on your mind."
+        },
+        {
+          "title": "A visible end",
+          "body": "The ticks going out and the digits counting down tell you how long is left without your checking a clock."
+        },
+        {
+          "title": "A count you can see",
+          "body": "Today's finished sessions, your focus minutes and your streak sit under the dial and grow as you work."
+        }
+      ]
+    },
+    {
       "id": "choose-your-session-length",
       "title": "Choose your session length",
       "body": "The timer opens on 25 and 5. Change the two lengths in Settings when your work asks for another rhythm, and the timer keeps your choice for next time.",
@@ -143,9 +232,159 @@
       }
     },
     {
+      "id": "ways-to-use-it",
+      "title": "Ways to use it",
+      "body": "The same dial serves several kinds of session. The lengths change, the working does not.",
+      "items": [
+        {
+          "title": "Study",
+          "body": "One 25-minute session per chapter or problem set, with a short break to stand up. The long break after four is a good place to change subject."
+        },
+        {
+          "title": "Deep work",
+          "body": "Set focus to 50 or 90 minutes and the break to 10, turn the automatic starts on, and leave the tab alone until the alarm."
+        },
+        {
+          "title": "Chores",
+          "body": "A 15-minute session is enough to clear a desk or a sink. The alarm is the permission to stop."
+        },
+        {
+          "title": "A 50/10 day",
+          "body": "For the fifty-minute rhythm there is a page set up for it: the [50/10 timer](/50-10-timer/)."
+        }
+      ]
+    },
+    {
+      "id": "pomodoro-timer-for-studying",
+      "title": "A pomodoro timer for studying",
+      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset, 25 minutes a session with a 5-minute break. In the task bar above the dial, write the questions or the chapter this session has to get through and press Enter, then mark it as the task you are on. One session, one named piece of work: that is what makes a pomodoro for students different from an hour of sitting with a book.",
+      "items": [
+        {
+          "title": "Minutes 0 to 2: settle",
+          "body": "Phone away, book open, the task written in the task bar. Recall what the last session covered; two minutes is enough to bring it back."
+        },
+        {
+          "title": "Minutes 2 to 22: work",
+          "body": "Only the named task: the ten questions, the four pages, the one proof. A thought that is not the task gets a note in the margin, for the break."
+        },
+        {
+          "title": "Minutes 22 to 25: recap",
+          "body": "Close the book and write down what the session established. Those three lines are what the next session starts from."
+        }
+      ]
+    },
+    {
+      "id": "how-long-to-study",
+      "title": "Reciting, problem sets and papers: how long a session",
+      "body": "The study preset is 25 minutes. Change Focus minutes in Settings when the subject needs another length; the break follows it.",
+      "table": {
+        "columns": [
+          "Work",
+          "Focus session",
+          "Break",
+          "Why"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Reciting and memorising",
+              "15 to 20 minutes",
+              "5 minutes",
+              "Recall drops after a stretch of effort; a short session ends while it is still good"
+            ]
+          },
+          {
+            "cells": [
+              "Problem sets and drills",
+              "25 to 30 minutes",
+              "5 minutes",
+              "About five to eight problems: enough to warm up and still finish"
+            ]
+          },
+          {
+            "cells": [
+              "One hard proof or one long question",
+              "45 to 50 minutes",
+              "10 minutes",
+              "A single problem needs the warm-up and then a long run; the [50/10 timer](/50-10-timer/) sets it"
+            ]
+          },
+          {
+            "cells": [
+              "Writing a paper or a thesis chapter",
+              "50 minutes",
+              "10 minutes",
+              "A paragraph or a page at a time; plan the next one in the break"
+            ]
+          },
+          {
+            "cells": [
+              "Languages and vocabulary",
+              "15 minutes",
+              "3 to 5 minutes",
+              "One list, one dialogue, then a gap before the next"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "what-to-do-in-a-study-break",
+      "title": "What to do in a study break",
+      "body": "A study timer only helps if the break is a break. Leave the desk, and leave the phone where it was.",
+      "items": [
+        {
+          "title": "Move",
+          "body": "Stand, walk to the water fountain, look out of a window. Five minutes of that resets attention better than any feed."
+        },
+        {
+          "title": "Recall without the book",
+          "body": "On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
+        },
+        {
+          "title": "Eat on the long break",
+          "body": "After four sessions the timer gives a 15-minute break. Food and a stretch, not another screen."
+        },
+        {
+          "title": "Change books in the break",
+          "body": "The break is the moment to switch subjects. Write the next task in the task bar before you press Start."
+        }
+      ]
+    },
+    {
+      "id": "take-a-real-break",
+      "title": "Take a real break",
+      "body": "A break works when it is not more of the same screen. The timer plays its alarm at the end of the session, so you do not have to watch for the moment to get up.",
+      "items": [
+        {
+          "title": "Stand and look away",
+          "body": "Walk to a window, pour water, or stretch. Five minutes passes faster than you expect."
+        },
+        {
+          "title": "Leave the task noted",
+          "body": "Write the next step into the task list before the break, so the next session starts with a sentence and not a search."
+        },
+        {
+          "title": "Keep the long break long",
+          "body": "The fifteen minutes after four sessions is for food and daylight. Leave the desk for it."
+        }
+      ]
+    },
+    {
+      "id": "ambient-sound-or-silence",
+      "title": "Ambient sound or silence",
+      "body": "The timer runs in silence by default and plays only the alarm. If a room is too quiet or too loud, Settings offers rain, a café and brown noise that play under the countdown and stop when the timer stops. Choose none to keep the session silent.",
+      "items": []
+    },
+    {
+      "id": "build-a-daily-habit",
+      "title": "Build a daily habit",
+      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account."
+    },
+    {
       "id": "start-now",
       "title": "Start a focus session now",
-      "body": "Press Start on the dial above and give one task the next session. The [single focus timer](/focus-timer/) counts one session without breaks. For the depth: [how the pomodoro technique works](/pomodoro-technique/), the [50/10 timer](/50-10-timer/) and the [questions below](#faq)."
+      "body": "Press Start on the dial above and give one task the next session. The [single focus timer](/focus-timer/) counts one session without breaks."
     }
   ],
   "faq": [
