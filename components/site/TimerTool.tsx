@@ -269,8 +269,8 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   return (
     <>
     {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it. */}
-    <div className="timer-stack" data-timer="" data-instrument="" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-tool-output="">
-    <div className="timer timer-head" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec">
+    <div className="timer-stack" data-timer="" data-capability="focus-countdown" data-operation="tool-spec" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-tool-output="">
+    <div className="timer timer-head" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-instrument="">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -307,6 +307,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           <button type="button" className="secondary reset" onClick={reset}>{t.reset}</button>
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
+        {error && <p className="tool-error" role="alert">{error}</p>}
 
         <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-operation="tool-spec" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
@@ -324,7 +325,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         open={foldOpen} onOpen={setFoldOpen}
         t={t} settings={settings} onChange={patch} single={single}
         onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
-        fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify}
+        notifyStatus={notifyStatus} onRequestNotify={requestNotify}
         onTestAlarm={testAlarm} testing={testing}
         ambient={ambient} onAmbient={setAmbient}
         tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}

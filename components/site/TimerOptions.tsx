@@ -13,7 +13,6 @@ type Props = {
   onChange: (patch: Partial<Settings>) => void;
   single: boolean;
   onFile: (buffer: ArrayBuffer | null) => void;
-  fileError: string;
   notifyStatus: string;
   onRequestNotify: () => void;
   onTestAlarm: () => void;
@@ -78,7 +77,6 @@ export function TimerOptions(props: Props) {
             </select>
           </label>
           <button type="button" className="secondary test-alarm" onClick={props.onTestAlarm} aria-busy={props.testing}>{t.testAlarm}</button>
-          {props.fileError && <p className="tool-error" role="alert">{props.fileError}</p>}
           <label className="field" hidden={settings.alarm !== "custom"}>
             <span>{t.optAlarmFile}</span>
             <span className="upload">
@@ -93,7 +91,7 @@ export function TimerOptions(props: Props) {
           </label>
         </div>
 
-        <div className="opt-tool" data-capability="alarm-notifications" data-operation="tool-spec" data-state={props.testing ? "working" : props.notifyStatus || props.fileError ? "success" : "idle"}>
+        <div className="opt-tool" data-capability="alarm-notifications" data-operation="tool-spec" data-state={props.testing ? "working" : props.notifyStatus ? "success" : "idle"}>
         <div className="opt-group">
           <label className="field">
             <span>{t.optVolume}</span>
