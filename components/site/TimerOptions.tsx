@@ -73,7 +73,7 @@ export function TimerOptions(props: Props) {
               {ALARMS.map((kind) => <option key={kind} value={kind}>{alarmText(kind)}</option>)}
             </select>
           </label>
-          <button type="button" className="secondary" onClick={props.onTestAlarm} aria-busy={props.testing}>{t.testAlarm}</button>
+          <button type="button" className="secondary test-alarm" onClick={props.onTestAlarm} aria-busy={props.testing}>{t.testAlarm}</button>
           {props.fileError && <p className="tool-error" role="alert">{props.fileError}</p>}
           <label className="field" hidden={settings.alarm !== "custom"}>
             <span>{t.optAlarmFile}</span>

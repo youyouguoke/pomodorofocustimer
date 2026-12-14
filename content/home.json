@@ -238,7 +238,7 @@
       "items": [
         {
           "title": "Study",
-          "body": "One 25-minute session per chapter or problem set, with a short break to stand up. The long break after four is a good place to change subject."
+          "body": "One session per chapter or problem set, with a short break to stand up. The long break after four is a good place to change subject."
         },
         {
           "title": "Deep work",
@@ -257,7 +257,7 @@
     {
       "id": "pomodoro-timer-for-studying",
       "title": "A pomodoro timer for studying",
-      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset, 25 minutes a session with a 5-minute break. In the task bar above the dial, write the questions or the chapter this session has to get through and press Enter, then mark it as the task you are on. One session, one named piece of work: that is what makes a pomodoro for students different from an hour of sitting with a book.",
+      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset with its short break. In the task bar above the dial, write the questions or the chapter this session has to get through and press Enter, then mark it as the task you are on. One session, one named piece of work: that is what makes a pomodoro for students different from an hour of sitting with a book.",
       "items": [
         {
           "title": "Minutes 0 to 2: settle",
@@ -276,7 +276,7 @@
     {
       "id": "how-long-to-study",
       "title": "Reciting, problem sets and papers: how long a session",
-      "body": "The study preset is 25 minutes. Change Focus minutes in Settings when the subject needs another length; the break follows it.",
+      "body": "The study preset keeps the classic session length. Change Focus minutes in Settings when the subject needs another length; the break follows it.",
       "table": {
         "columns": [
           "Work",

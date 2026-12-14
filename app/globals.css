@@ -186,7 +186,7 @@ summary:focus-visible {
   color: var(--cream);
 }
 .hero-line em { font-style: normal; color: var(--accent); }
-.ss-hero .ss-hero-tool { max-width: 760px; }
+.ss-hero .ss-hero-tool { max-width: 880px; }
 .ss-hero .ss-hero-tool > .timer { inline-size: auto; margin: 0; }
 .ss-hero .ss-hero-intro { max-width: 68ch; color: var(--teal-text); margin: 0 auto; padding: 28px 20px 40px; text-align: center; }
 .ss-hero .ss-hero-intro p { margin: 0; }
@@ -199,9 +199,13 @@ summary:focus-visible {
   justify-items: center;
   animation: timer-enter 400ms var(--ease) both;
   width: 100%;
-  max-width: 760px;
+  max-width: 880px;
   margin: 0 auto;
-  padding: 0 16px;
+  padding: 28px 24px;
+  border: 1px solid rgba(246, 239, 227, 0.28);
+  border-radius: var(--radius);
+  background: rgba(6, 36, 32, 0.55);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.28);
 }
 .dialwrap {
   position: relative;
@@ -452,6 +456,18 @@ summary:focus-visible {
 .timer .tasks .t-pick[data-done] { text-decoration: line-through; opacity: 0.6; }
 .timer .opt-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 
+/* Anchors for a section's other names sit on the section itself. */
+.alias-anchor { display: block; scroll-margin-top: 5rem; }
+
+/* ---------- Desktop: the dial and its controls side by side, the loop on one screen ---------- */
+@media (min-width: 1024px) {
+  .timer { grid-template-columns: 340px minmax(0, 1fr); align-items: center; column-gap: 36px; }
+  .timer .dialwrap { --dial: 320px; }
+  .timer .controls { gap: 14px; }
+  .timer .opts-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .timer .opts-quick .opt-group { grid-auto-flow: column; justify-content: start; align-items: end; }
+}
+
 /* ---------- Sections below the tool ---------- */
 .ss-section { padding: 56px 0; }
 .ss-section h2 { font-size: clamp(1.6rem, 2.6vw, 2.2rem); line-height: 1.15; color: var(--teal); }
@@ -581,10 +597,20 @@ html[data-theme="dark"] .contact-form input, html[data-theme="dark"] .contact-fo
   .ss-header-row { gap: 6px; }
 }
   .ss-header-actions button { white-space: nowrap; }
+  .timer .actions .reset, .timer .test-alarm {
+    min-height: 24px;
+    padding: 4px;
+    border: 0;
+    background: none;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .timer .actions .reset:hover, .timer .test-alarm:hover { background: none; text-decoration-thickness: 2px; }
   .timer .modes { flex-wrap: wrap; gap: 4px; }
   .timer .mode { white-space: nowrap; padding: 8px 10px; font-size: 0.9rem; }
   .timer .mode[aria-pressed="true"] { background: var(--teal); color: var(--cream); border-color: var(--cream); }
-  .ss-hero .ss-hero-tool { padding-left: 12px; padding-right: 12px; }
+  .timer { padding: 20px 12px; }
   .site-footer .ss-footer-columns { grid-template-columns: 1fr 1fr; }
 }
 html[data-theme="dark"] .skip-link:focus { background: var(--teal-dark, #0d2b2b); color: var(--cream); }
