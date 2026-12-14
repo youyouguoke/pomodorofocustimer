@@ -2,7 +2,7 @@
   "title": "50/10 Timer – Pomodoro Timer with 50-Minute Focus, 10-Minute Break",
   "description": "Free online 50/10 timer: 50 minutes of focus, then a 10-minute break, with the next round started for you. It counts your finished sessions without an account.",
   "h1": "Free 50/10 Timer",
-  "heroText": "This 50 minute focus timer is preset and ready: press Start for one 50-minute focus session, then a 10-minute break, with the next round ready on its own. It keeps count of what you finish, with no account or sign-up.",
+  "heroText": "This focus timer is preset and ready: press Start for one session, then a break, with the next round ready on its own. It keeps count of what you finish, with no account or sign-up.",
   "ctas": [
     {
       "label": "Start the 50/10 timer",
@@ -23,7 +23,7 @@
       "items": [
         {
           "title": "The warm-up is paid for",
-          "body": "It takes five or ten minutes to get back inside a problem. A 50-minute session leaves 40 of real progress; a 25-minute one leaves about 15."
+          "body": "It takes five or ten minutes to get back inside a problem. A session of this length leaves 40 of real progress; a 25-minute one leaves about 15."
         },
         {
           "title": "It lands on the clock",
@@ -176,14 +176,44 @@
         },
         {
           "title": "Let the rounds follow each other",
-          "body": "Turn on automatic starts in Settings and each break leads into the next 50 minute focus session by itself. By default the timer rings and waits for you."
+          "body": "Turn on automatic starts in Settings and each break leads into the next focus session by itself. By default the timer rings and waits for you."
         }
       ]
     },
     {
       "id": "difference-from-pomodoro",
       "title": "25/5 or 50/10: which to choose",
-      "body": "The 50 10 pomodoro halves the number of stops in a morning and doubles the length of each pause: four sessions and four ten-minute breaks in a three-hour morning, where the classic rhythm stops eight times for five minutes. Pick 25/5 for short, well-defined tasks such as email, admin and drills; pick 50/10 for work that is slow to enter and for breaks you can actually use. If you only want the short pause by itself, the [5 minute timer](/5-minute-timer/) runs it on its own. The rules are the same in both, and they are explained on the [Pomodoro technique](/pomodoro-technique/) page."
+      "body": "The 50 10 pomodoro halves the number of stops in a morning and doubles the length of each pause. Pick the one that fits the task in front of you. If you only want the short pause by itself, the [5 minute timer](/5-minute-timer/) runs it on its own. The rules are the same in both, and they are explained on the [Pomodoro technique](/pomodoro-technique/) page.",
+      "table": {
+        "caption": "The two rhythms side by side",
+        "columns": [
+          "Rhythm",
+          "Focus (minutes)",
+          "Break (minutes)",
+          "Stops in a three-hour morning",
+          "Suits"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "25/5",
+              "25",
+              "5",
+              "8, for five minutes each",
+              "Short, well-defined tasks such as email, admin and drills"
+            ]
+          },
+          {
+            "cells": [
+              "50/10",
+              "50",
+              "10",
+              "4, for ten minutes each",
+              "Work that is slow to enter, and breaks you can actually use"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "who-50-10-suits",
@@ -219,7 +249,7 @@
       "answer": "Start the next task on your list instead of stopping the timer. Moving between two planned tasks costs less than breaking the block. If nothing is left, let the session end and use the time to plan tomorrow."
     },
     {
-      "question": "Is a 50 minute focus session too long to stay focused?",
+      "question": "Is a session of this length too long to stay focused?",
       "answer": "For the first two or three rounds, most people can hold it when the task is specific and the phone is off. If you drift in the third round, plan three rounds and stop, rather than shortening the session."
     }
   ],
@@ -260,5 +290,5 @@
     ]
   },
   "closingTitle": "Start a 50/10 round",
-  "closingText": "The timer at the top is preset to 50 minutes of focus and a 10-minute break. Pick one task and press Start."
+  "closingText": "The timer at the top is preset and ready. Pick one task and press Start."
 }
