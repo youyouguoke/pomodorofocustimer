@@ -138,6 +138,14 @@ export type ToolSpec = {
 };
 
 export type SiteConfig = {
+  /** Analytics ids Shipsite keeps current; rendered on the production build only (components/Analytics.tsx). */
+  analyticsTags?: {
+    ga4?: string;
+    clarity?: string;
+    cloudflare?: string;
+    gtm?: string;
+    plausible?: { src?: string; domain?: string };
+  };
   title: string;
   description: string;
   brandName: string;
