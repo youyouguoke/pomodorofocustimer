@@ -18,7 +18,7 @@ export default function PomodoroTechniquePage(props: NativeRouteProps) {
         <HeroTool id="timer" title={content.h1} lead={content.heroText}>
           <TimerTool t={t} />
         </HeroTool>
-        <PageSections content={content} t={t} toolHref="#timer" />
+        <PageSections content={content} t={t} toolHref="/" closingId="pomodoro-technique-start" />
       </main>
       <SiteFooter config={config} />
     </>

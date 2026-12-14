@@ -24,7 +24,7 @@ export function PageSections({ content, t, toolHref = "/", closingId }: { conten
           <Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} />
         </KitSection>
       ) : null}
-      <Closing id={closingId} title={content.title ?? "Pomodoro Timer"} line="" action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
+      <Closing id={closingId} title={(content as { closingTitle?: string }).closingTitle ?? content.title ?? "Pomodoro Timer"} line={(content as { closingText?: string }).closingText ? inline((content as { closingText: string }).closingText) : undefined} action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
     </>
   );
 }

@@ -70,7 +70,7 @@ export type PageContent = {
   description?: string;
   eyebrow?: string;
   h1: string;
-  heroText: string;
+  closingTitle?: string; closingText?: string; heroText: string;
   ctas: PageCta[];
   sections: PageSection[];
   faq?: { question: string; answer: string }[];
