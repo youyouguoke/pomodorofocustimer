@@ -268,7 +268,9 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
 
   return (
     <>
-    <div className="timer timer-head" data-timer="" data-instrument="" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec" data-tool-output="">
+    {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it. */}
+    <div className="timer-stack" data-timer="" data-instrument="" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-tool-output="">
+    <div className="timer timer-head" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -336,6 +338,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           <button type="button" className="linklike" onClick={() => setProHint(false)}>{t.proHintDismiss}</button>
         </aside>
       )}
+    </div>
     </div>
     </>
   );
