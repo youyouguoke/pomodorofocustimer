@@ -306,6 +306,17 @@
       "navLabel": "Pomodoro Technique",
       "lastModified": "2026-12-12",
       "canonical": "/pomodoro-technique/"
+    },
+    {
+      "path": "/5-minute-timer/",
+      "contentKey": "5-minute-timer",
+      "role": "guide",
+      "title": "5 Minute Timer – Free Countdown for Breaks and Quick Tasks",
+      "description": "Set a free 5 minute countdown for pomodoro short breaks, quick task sprints or a breather. Runs in your browser on phone and desktop, no download or account.",
+      "index": true,
+      "navLabel": "5 minute timer",
+      "lastModified": "2026-12-14",
+      "canonical": "/5-minute-timer/"
     }
   ],
   "nav": [
@@ -333,6 +344,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "5 minute timer",
+          "href": "/5-minute-timer/"
         }
       ]
     }
@@ -1435,6 +1450,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "5 minute timer",
+          "href": "/5-minute-timer/"
         }
       ]
     },
