@@ -465,7 +465,7 @@ summary:focus-visible {
   .timer .dialwrap { --dial: 320px; }
   .timer .controls { gap: 14px; }
   .timer .opts-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .timer .opts-quick .opt-group { grid-auto-flow: column; justify-content: start; align-items: end; }
+
 }
 
 /* ---------- Sections below the tool ---------- */
