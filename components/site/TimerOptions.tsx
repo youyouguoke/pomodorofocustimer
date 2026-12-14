@@ -2,7 +2,7 @@
 
 // The timer's fold of settings: durations, alarm, ambient sound, notifications, tasks, share and display.
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { TASKS_KEY, MINUTES_MAX, type Settings, type Task } from "@/lib/pomodoro-engine";
 import type { AlarmKind, AmbientKind } from "@/lib/timer-sound";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
@@ -28,6 +28,8 @@ type Props = {
   onShare: () => void;
   fullscreen: boolean;
   onFullscreen: () => void;
+  open: boolean;
+  onOpen: (open: boolean) => void;
 };
 
 const ALARMS: AlarmKind[] = ["beep", "chime", "bell", "custom", "silent"];
@@ -35,8 +37,8 @@ const AMBIENT: AmbientKind[] = ["rain", "cafe", "brown"];
 
 export function TimerOptions(props: Props) {
   const { t, settings, onChange } = props;
-  // Folded by default: the mode buttons above already show each duration.
-  const [open, setOpen] = useState(false);
+  // The fold's state lives in the tool: the mode buttons above already show each duration.
+  const { open, onOpen } = props;
   // A custom alarm needs a file: choosing it unfolds the settings so the file field is in view.
   const needsFile = settings.alarm === "custom";
   const [fileName, setFileName] = useState("");
@@ -53,8 +55,7 @@ export function TimerOptions(props: Props) {
   );
 
   return (
-    <>
-    <details className="more" open={open || needsFile} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
+    <details className="more" open={open || needsFile} onToggle={(e) => onOpen((e.target as HTMLDetailsElement).open)}>
       <summary>{t.moreOptions}</summary>
       <div className="opts">
         <div className="opts-grid">
@@ -154,6 +155,5 @@ export function TimerOptions(props: Props) {
         </div>
       </div>
     </details>
-    </>
   );
 }

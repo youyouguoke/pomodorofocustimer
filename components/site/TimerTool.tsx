@@ -50,6 +50,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const [shareStatus, setShareStatus] = useState("");
   const [fullscreen, setFullscreen] = useState(false);
   const [proHint, setProHint] = useState(false);
+  const [foldOpen, setFoldOpen] = useState(false);
 
   const endAt = useRef<number | null>(null);
   const settingsRef = useRef(settings);
@@ -266,7 +267,8 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   });
 
   return (
-    <div className="timer" data-timer="" data-instrument="" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec" data-tool-output="">
+    <>
+    <div className="timer timer-head" data-timer="" data-instrument="" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-capability="focus-countdown" data-operation="tool-spec" data-tool-output="">
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
@@ -310,26 +312,32 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
         </div>
 
-        {proHint && proHref && (
-          <aside className="prohint" data-shipsite-paywall="" data-shipsite-cta="result" data-offer="pro">
-            <p>{t.proHintBody}</p>
-            <a href={proHref}>{t.proHintCta}</a>
-            <button type="button" className="linklike" onClick={() => setProHint(false)}>{t.proHintDismiss}</button>
-          </aside>
-        )}
-
-        <TimerOptions
-          t={t} settings={settings} onChange={patch} single={single}
-          onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
-          fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify}
-          onTestAlarm={testAlarm} testing={testing}
-          ambient={ambient} onAmbient={setAmbient}
-          tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}
-          shareStatus={shareStatus} onShare={share}
-          fullscreen={fullscreen} onFullscreen={toggleFullscreen}
-        />
       </div>
     </div>
+
+    {/* The fold and the pro note sit in a second panel under the instrument: the first screen asks only
+        for a mode and Start; durations, alarm, tasks and the rest unfold from here. */}
+    <div className="timer timer-foot" data-phase={phase}>
+      <TimerOptions
+        open={foldOpen} onOpen={setFoldOpen}
+        t={t} settings={settings} onChange={patch} single={single}
+        onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
+        fileError={error} notifyStatus={notifyStatus} onRequestNotify={requestNotify}
+        onTestAlarm={testAlarm} testing={testing}
+        ambient={ambient} onAmbient={setAmbient}
+        tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}
+        shareStatus={shareStatus} onShare={share}
+        fullscreen={fullscreen} onFullscreen={toggleFullscreen}
+      />
+      {proHint && proHref && (
+        <aside className="prohint" data-shipsite-paywall="" data-shipsite-cta="result" data-offer="pro">
+          <p>{t.proHintBody}</p>
+          <a href={proHref}>{t.proHintCta}</a>
+          <button type="button" className="linklike" onClick={() => setProHint(false)}>{t.proHintDismiss}</button>
+        </aside>
+      )}
+    </div>
+    </>
   );
 }
 
