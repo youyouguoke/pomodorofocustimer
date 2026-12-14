@@ -233,7 +233,38 @@
     {
       "id": "a-daily-goal",
       "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score.",
-      "title": "A daily goal"
+      "title": "A daily goal",
+      "table": {
+        "caption": "What the counter tells you at the end of a day",
+        "columns": [
+          "Finished today",
+          "The counter reads",
+          "What it means"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "One session",
+              "1 session and its minutes",
+              "The streak is kept"
+            ]
+          },
+          {
+            "cells": [
+              "Four sessions",
+              "4 sessions and their minutes",
+              "A workday's worth of focus for most people"
+            ]
+          },
+          {
+            "cells": [
+              "No session",
+              "0 sessions",
+              "The streak is not kept"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "five-minute-timer",
@@ -252,12 +283,63 @@
           "title": "A five minute timer as a break",
           "body": "After a 25-minute session a 5-minute break is the classic length. Start it by hand here, or let Start breaks automatically do it."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Two ways to set it",
+        "columns": [
+          "Where",
+          "What you do",
+          "What you get"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Focus minutes",
+              "Type 5",
+              "The dial loads with that length and starts when you press Start"
+            ]
+          },
+          {
+            "cells": [
+              "The ready-made link",
+              "Open the [5 minute countdown](/focus-timer/?focus=5&short=5#timer)",
+              "The same length, already set"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "back-to-the-timer",
       "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start.",
-      "title": "Back to the timer: start a round"
+      "title": "Back to the timer: start a round",
+      "table": {
+        "caption": "The controls for the next round",
+        "columns": [
+          "Control",
+          "What it does"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Focus minutes",
+              "Sets the length of this round"
+            ]
+          },
+          {
+            "cells": [
+              "Start",
+              "Begins the countdown"
+            ]
+          },
+          {
+            "cells": [
+              "Fullscreen",
+              "Keeps only the dial on the display, so the clock reads from across a room"
+            ]
+          }
+        ]
+      }
     }
   ],
   "schema": {

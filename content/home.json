@@ -75,7 +75,34 @@
           "title": "Blocked or unavailable",
           "body": "The alarm still plays in the tab, and the tab title still shows the time left."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Where each reminder appears",
+        "columns": [
+          "Moment",
+          "What the timer does"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Focus over. Take a break.",
+              "A notification and the alarm you chose end every session."
+            ]
+          },
+          {
+            "cells": [
+              "Break over. Back to focus.",
+              "The same notification brings you back when the break runs out."
+            ]
+          },
+          {
+            "cells": [
+              "Blocked or unavailable",
+              "The alarm still plays in the tab, and the tab title still shows the time left."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "versus-app-store-timers",
@@ -145,28 +172,45 @@
       "id": "settings-and-limits",
       "title": "Settings and limits",
       "body": "Open Settings for everything you may want to change. Each value takes effect on the next session, or at once when the timer is idle.",
-      "items": [
-        {
-          "title": "Lengths from 1 to 120 minutes",
-          "body": "Focus, short break and long break each have their own field, plus how many sessions fall between long breaks."
-        },
-        {
-          "title": "Alarm and volume",
-          "body": "A digital beep, a chime, a bell, none, or your own audio file. The slider sets how loud it plays."
-        },
-        {
-          "title": "Ambient sound",
-          "body": "Rain, a café or brown noise plays while the timer runs and stops with it."
-        },
-        {
-          "title": "Automatic starts",
-          "body": "Start the next break, the next session, or both without a click."
-        },
-        {
-          "title": "Clock and colour",
-          "body": "A 24-hour clock, a dark theme, and fullscreen from the button beside the dial."
-        }
-      ]
+      "table": {
+        "caption": "What Settings changes",
+        "columns": [
+          "Setting",
+          "Choices"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Lengths from 1 to 120 minutes",
+              "Focus, short break and long break each have their own field, plus how many sessions fall between long breaks."
+            ]
+          },
+          {
+            "cells": [
+              "Alarm and volume",
+              "A digital beep, a chime, a bell, none, or your own audio file. The slider sets how loud it plays."
+            ]
+          },
+          {
+            "cells": [
+              "Ambient sound",
+              "Rain, a café or brown noise plays while the timer runs and stops with it."
+            ]
+          },
+          {
+            "cells": [
+              "Automatic starts",
+              "Start the next break, the next session, or both without a click."
+            ]
+          },
+          {
+            "cells": [
+              "Clock and colour",
+              "A 24-hour clock, a dark theme, and fullscreen from the button beside the dial."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "what-is-the-pomodoro-technique",
@@ -350,7 +394,38 @@
           "title": "Change books in the break",
           "body": "The break is the moment to switch subjects. Write the next task in the task bar before you press Start."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What to do in each break",
+        "columns": [
+          "Break",
+          "Do",
+          "Keep away"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Short break",
+              "Move: stand, walk to the water fountain, look out of a window",
+              "The phone, which stays where it was"
+            ]
+          },
+          {
+            "cells": [
+              "Short break, next subject",
+              "Change books and write the next task in the task bar",
+              "A search for what comes next"
+            ]
+          },
+          {
+            "cells": [
+              "Long break",
+              "Eat and stretch; recall the last session aloud without the book",
+              "Another screen"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "take-a-real-break",
@@ -375,12 +450,81 @@
       "id": "ambient-sound-or-silence",
       "title": "Ambient sound or silence",
       "body": "The timer runs in silence by default and plays only the alarm. If a room is too quiet or too loud, Settings offers rain, a café and brown noise that play under the countdown and stop when the timer stops. Choose none to keep the session silent.",
-      "items": []
+      "items": [],
+      "table": {
+        "caption": "The sound settings",
+        "columns": [
+          "Setting",
+          "Choose it when",
+          "When it stops"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "None (the default)",
+              "The room is quiet enough and you want only the alarm",
+              "The session is silent from the start"
+            ]
+          },
+          {
+            "cells": [
+              "Rain, café or brown noise",
+              "The room is too quiet or too loud",
+              "When the timer stops"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "build-a-daily-habit",
       "title": "Build a daily habit",
-      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account."
+      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account.",
+      "table": {
+        "caption": "What the timer keeps, and where to find it",
+        "columns": [
+          "Part",
+          "Where it is",
+          "What it does"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Session counter",
+              "Under the dial",
+              "Adds up today's sessions and minutes"
+            ]
+          },
+          {
+            "cells": [
+              "Streak",
+              "Beside the counter",
+              "Counts the days in a row with at least one finished session"
+            ]
+          },
+          {
+            "cells": [
+              "Task list",
+              "Under the dial",
+              "Holds what comes next"
+            ]
+          },
+          {
+            "cells": [
+              "Share",
+              "On the timer",
+              "Copies a link with your lengths in it"
+            ]
+          },
+          {
+            "cells": [
+              "Dark theme, 24-hour clock, fullscreen",
+              "Settings",
+              "Change how the timer looks and shows the time"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "start-now",

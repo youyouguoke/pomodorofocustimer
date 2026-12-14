@@ -186,7 +186,7 @@ summary:focus-visible {
   color: var(--cream);
 }
 .hero-line em { font-style: normal; color: var(--accent); }
-.ss-hero .ss-hero-tool { max-width: 880px; }
+.ss-hero .ss-hero-tool { max-width: 1000px; }
 .ss-hero .ss-hero-tool > .timer-stack { inline-size: auto; margin: 0; }
 .ss-hero .ss-hero-tool > .timer-stack > .timer { inline-size: auto; margin: 0; }
 .ss-hero .ss-hero-intro { max-width: 68ch; color: var(--teal-text); margin: 0 auto; padding: 28px 20px 40px; text-align: center; }
