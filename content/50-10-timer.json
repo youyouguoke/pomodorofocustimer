@@ -2,7 +2,7 @@
   "title": "50/10 Timer – Pomodoro Timer with 50-Minute Focus, 10-Minute Break",
   "description": "Free online 50/10 timer: 50 minutes of focus, then a 10-minute break, with the next round started for you. It counts your finished sessions without an account.",
   "h1": "Free 50/10 Timer",
-  "heroText": "This free 50/10 timer runs one 50-minute focus session, then a 10-minute break, then has the next round ready on its own. Press Start, work on a single task until the alarm sounds, and the page keeps count of what you finish. No account or sign-up is needed.",
+  "heroText": "This 50 minute focus timer is preset and ready: press Start for one 50-minute focus session, then a 10-minute break, with the next round ready on its own. It keeps count of what you finish, with no account or sign-up.",
   "ctas": [
     {
       "label": "Start the 50/10 timer",
@@ -17,40 +17,9 @@
   ],
   "sections": [
     {
-      "id": "what-the-timer-does-for-you",
-      "title": "The 50/10 timer",
-      "body": "A 50 10 timer is a 50 minute timer with a 10 minute break after it: one hour a round, so every session starts on the hour. On this page the dial is preset to 50 and 10. Press Start, work on one task until the ring, and the break countdown is ready; with automatic starts on, the timer switches between focus and break by itself. The timer takes care of the clock so you can stop checking it.",
-      "items": [
-        {
-          "title": "50 minutes of focus",
-          "body": "One task, the tab with the dial open, the tab title showing the time left."
-        },
-        {
-          "title": "10 minutes of break",
-          "body": "The alarm sounds at 50:00 and the break countdown follows. Leave the desk; ten minutes is enough for a real pause."
-        },
-        {
-          "title": "It keeps switching",
-          "body": "Turn on automatic starts in Settings and each break leads into the next focus session, with a longer break after every fourth."
-        },
-        {
-          "title": "Time at a glance",
-          "body": "The remaining minutes and seconds sit in the page and in the browser tab's title, so one look at the tab tells you how long is left. The ticks around the dial go out as the session is spent."
-        },
-        {
-          "title": "A signal you will notice",
-          "body": "Your chosen alarm sounds at the end of each session, the break included. The browser asks for notification permission after you press Start, and where it is granted a system notification also arrives on time while the tab is in the background."
-        },
-        {
-          "title": "A record you can see",
-          "body": "Each finished focus session is counted, and the page shows today's sessions, your focus minutes and your current streak, kept in this browser."
-        }
-      ]
-    },
-    {
       "id": "why-50-minutes",
       "title": "Why 50 minutes",
-      "body": "Because the first minutes of any hard task are a warm-up, and 50 is the longest block that still ends within the hour.",
+      "body": "Because the first minutes of any hard task are a warm-up, and 50 is the longest block that still ends within the hour. A 50/10 timer is a 50 minute timer with a 10-minute break after it: one hour a round, so every session starts on the hour.",
       "items": [
         {
           "title": "The warm-up is paid for",
@@ -62,7 +31,11 @@
         },
         {
           "title": "It still ends",
-          "body": "The session has a visible end, so you can push for the whole length instead of settling in for a vague stretch of work."
+          "body": "The session has a visible end, so you can push for the whole length instead of settling in for a vague stretch of work. The tab title shows the time left, so one glance tells you how long is left."
+        },
+        {
+          "title": "The lengths are yours",
+          "body": "50 and 10 are only the preset this page starts on. Open Settings to set Focus minutes and Short break minutes anywhere from 1 to 120."
         }
       ]
     },
@@ -114,83 +87,8 @@
       }
     },
     {
-      "id": "difference-from-pomodoro",
-      "title": "50/10 or 25/5",
-      "body": "The classic rhythm pairs a 25 minute timer with a 5-minute break, so you stop six times in a three-hour morning. The 50/10 rhythm halves the number of stops and doubles the length of each pause. On this page the timer is preset to 50 and 10; the lengths are still yours to change in Settings, from 1 to 120 minutes. The rules do not change with the lengths: work on one task, note distractions for later, and stop when it rings.",
-      "table": {
-        "columns": [
-          "",
-          "50/10 timer",
-          "25/5 Pomodoro"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Sessions in a four-hour morning",
-              "4",
-              "8"
-            ]
-          },
-          {
-            "cells": [
-              "The break",
-              "10 minutes: enough to leave the desk",
-              "5 minutes: enough to stand up"
-            ]
-          },
-          {
-            "cells": [
-              "Suits",
-              "Work that is slow to enter: code, drafts, proofs, chapters",
-              "Short, well-defined tasks: email, admin, drills"
-            ]
-          },
-          {
-            "cells": [
-              "Where",
-              "This page, preset to 50 and 10",
-              "The [main timer](/), preset to 25 and 5"
-            ]
-          }
-        ]
-      },
-      "items": [
-        {
-          "title": "Pick 25/5 for short, well-defined tasks",
-          "body": "Email, tidy-up and admin are usually done in a few minutes, so a shorter block fits them better. The [main timer](/) starts on that length."
-        },
-        {
-          "title": "Pick 50/10 for breaks you can use",
-          "body": "Ten minutes is enough to walk outside, get a drink or stretch without watching the clock. A 5-minute pause rarely covers more than standing up; for those short pauses there is a separate [5 minute timer](/5-minute-timer/)."
-        },
-        {
-          "title": "One count for both",
-          "body": "Both lengths count finished sessions in the same way, and both follow the [Pomodoro technique](/pomodoro-technique/): one task per timed session, then a real break."
-        }
-      ]
-    },
-    {
-      "id": "who-50-10-suits",
-      "title": "Work that suits the 50/10 timer",
-      "body": "The longer block pays off when a task takes a while to get into.",
-      "items": [
-        {
-          "title": "Deep, single-track work",
-          "body": "Programming, drafting, translating and design reward staying inside one problem. The long block allows a warm-up of a few minutes and still leaves most of the session for progress."
-        },
-        {
-          "title": "Study blocks",
-          "body": "Used as a study timer, one block covers a chapter or one problem set. Plan one subject per block and let the break be the moment you switch books."
-        },
-        {
-          "title": "Writing and planning",
-          "body": "An article, a proposal or a quarter plan gets a whole outline or a whole section per round. Use the break to plan the next one."
-        }
-      ]
-    },
-    {
       "id": "a-morning-schedule",
-      "title": "Three hours, timed",
+      "title": "How to arrange the rounds",
       "body": "One round takes exactly an hour, so every session starts on the hour and every break ends on it. Here is how a late morning looks if you press Start at nine. Auto-start is off by default, so press Start once at the end of each break, or turn it on in Settings to let the rounds follow each other on their own.",
       "table": {
         "caption": "A late morning with the timer, from a 9:00 start",
@@ -258,24 +156,71 @@
           }
         ]
       }
+    },
+    {
+      "id": "the-10-minute-break",
+      "title": "How to use the 10 minute break",
+      "body": "Ten minutes is enough to leave the desk without watching the clock, which is what separates this rhythm from a 25/5 pomodoro. The alarm sounds at 50:00 and the break countdown follows; what you do with it decides how the next session starts.",
+      "items": [
+        {
+          "title": "Leave the room",
+          "body": "Walk outside or around the building, get a drink, stretch. A real pause needs a change of place, and ten minutes covers it."
+        },
+        {
+          "title": "Do not open the inbox",
+          "body": "Anything with its own pull, such as feeds or messages, will not end when the timer calls you back. Save them for the longer break."
+        },
+        {
+          "title": "Use the longer break after four rounds",
+          "body": "Four rounds of this length add up to over three hours of work, so the longer pause is where you eat, walk or rest before another round. The interval is yours to change in Settings, from every 2 to every 8 sessions."
+        },
+        {
+          "title": "Let the rounds follow each other",
+          "body": "Turn on automatic starts in Settings and each break leads into the next 50 minute focus session by itself. By default the timer rings and waits for you."
+        }
+      ]
+    },
+    {
+      "id": "difference-from-pomodoro",
+      "title": "25/5 or 50/10: which to choose",
+      "body": "The 50 10 pomodoro halves the number of stops in a morning and doubles the length of each pause: four sessions and four ten-minute breaks in a three-hour morning, where the classic rhythm stops eight times for five minutes. Pick 25/5 for short, well-defined tasks such as email, admin and drills; pick 50/10 for work that is slow to enter and for breaks you can actually use. If you only want the short pause by itself, the [5 minute timer](/5-minute-timer/) runs it on its own. The rules are the same in both, and they are explained on the [Pomodoro technique](/pomodoro-technique/) page."
+    },
+    {
+      "id": "who-50-10-suits",
+      "title": "Work that suits the 50/10 timer",
+      "body": "The longer block pays off when a task takes a while to get into.",
+      "items": [
+        {
+          "title": "Deep, single-track work",
+          "body": "Programming, drafting, translating and design reward staying inside one problem. The long block allows a warm-up of a few minutes and still leaves most of the session for progress."
+        },
+        {
+          "title": "Study blocks",
+          "body": "Used as a study timer, one block covers a chapter or one problem set. Plan one subject per block and let the break be the moment you switch books."
+        },
+        {
+          "title": "Writing and planning",
+          "body": "An article, a proposal or a quarter plan gets a whole outline or a whole section per round. Use the break to plan the next one."
+        }
+      ]
     }
   ],
   "faq": [
+    {
+      "question": "Is the 50/10 timer still the pomodoro technique?",
+      "answer": "It is the same method with longer lengths: one task per timed session, a real break after it, a longer break after four rounds, and finished sessions counted. Whether it suits you better than 25/5 is decided by the kind of work, see the section above."
+    },
     {
       "question": "Why is the break longer after the fourth session?",
       "answer": "Four rounds of this length add up to over three hours of work, so the longer pause is where you eat, walk or rest before another round. The interval is yours to change in Settings, from every 2 to every 8 sessions."
     },
     {
-      "question": "Can I change the 50 or the 10?",
-      "answer": "Yes. Open Settings and set Focus minutes and Short break minutes. The 50/10 pair is only the preset this page starts on."
-    },
-    {
-      "question": "Does the 50/10 timer start each round by itself?",
-      "answer": "Only if you turn on automatic starts in Settings. By default the timer rings and waits for you to press Start at the end of each break."
-    },
-    {
       "question": "What if I finish my task before the time is up?",
       "answer": "Start the next task on your list instead of stopping the timer. Moving between two planned tasks costs less than breaking the block. If nothing is left, let the session end and use the time to plan tomorrow."
+    },
+    {
+      "question": "Is a 50 minute focus session too long to stay focused?",
+      "answer": "For the first two or three rounds, most people can hold it when the task is specific and the phone is off. If you drift in the third round, plan three rounds and stop, rather than shortening the session."
     }
   ],
   "schema": {
@@ -313,5 +258,7 @@
         ]
       }
     ]
-  }
+  },
+  "closingTitle": "Start a 50/10 round",
+  "closingText": "The timer at the top is preset to 50 minutes of focus and a 10-minute break. Pick one task and press Start."
 }
