@@ -37,6 +37,8 @@ export function TimerOptions(props: Props) {
   const { t, settings, onChange } = props;
   // Folded by default: the mode buttons above already show each duration.
   const [open, setOpen] = useState(false);
+  // A custom alarm needs a file: choosing it unfolds the settings so the file field is in view.
+  const needsFile = settings.alarm === "custom";
   const [fileName, setFileName] = useState("");
   const [draft, setDraft] = useState("");
   const alarmText = (kind: AlarmKind) => kind === "beep" ? t.optAlarmDigital : kind === "chime" ? t.optAlarmChime : kind === "bell" ? t.optAlarmBell : kind === "custom" ? t.optAlarmCustom : t.optAlarmNone;
@@ -52,7 +54,7 @@ export function TimerOptions(props: Props) {
 
   return (
     <>
-    <details className="more" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
+    <details className="more" open={open || needsFile} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
       <summary>{t.moreOptions}</summary>
       <div className="opts">
         <div className="opts-grid">
