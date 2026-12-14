@@ -1,5 +1,5 @@
 {
-  "title": "Online Timer – Free, Starts at Once, Nothing to Download",
+  "title": "Focus Timer – Free Online Timer, Starts at Once, Nothing to Download",
   "description": "A free online timer in your browser: set any length from 1 to 120 minutes, press Start, and get an alarm when it ends. A browser timer with no download and no account.",
   "h1": "Free Online Timer",
   "heroText": "This online timer starts the moment you press Start. Set any length from 1 to 120 minutes, get an alarm when it ends, and share the round with a link. A browser timer with nothing to download.",
@@ -36,7 +36,7 @@
         },
         {
           "title": "Hear the alarm",
-          "body": "At zero your chosen alarm sounds (beep, chime, bell, digital or your own uploaded file) and, where the browser allows it, a desktop notification appears. If Start breaks automatically is on, the break countdown follows."
+          "body": "At zero your chosen alarm sounds (beep, chime, bell, digital or your own uploaded file) and, where the browser allows it, a desktop notification appears."
         }
       ]
     },
@@ -55,14 +55,14 @@
         },
         {
           "title": "Reset",
-          "body": "Puts the full length back on the dial and clears the running session. Keep the tab open: the countdown runs in it."
+          "body": "Puts the full length back on the dial and clears the running session."
         }
       ]
     },
     {
       "id": "set-the-break-and-the-long-break",
       "title": "Turn on a break after this session",
-      "body": "Breaks are off until you turn them on. Then the timer follows the lengths you set. set under More options on the [home page timer](/), which holds the complete settings. The short break length is set in the same place.",
+      "body": "Breaks are off until you turn them on. Then the timer follows the lengths set under More options on the [home page timer](/), which holds the complete settings.",
       "items": [
         {
           "title": "Turn breaks on",

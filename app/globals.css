@@ -648,3 +648,8 @@ main details, main details > * { border: 0; }
 label.field, label.field > *, .field input, .field select { min-width: 0; max-width: 100%; box-sizing: border-box; }
 .timer .phase, .timer .tasks li[data-active] .t-name { color: var(--mint); }
 html[data-theme="dark"] .ss-section.ss-band h2, html[data-theme="dark"] .ss-section.ss-band h3, html[data-theme="dark"] .ss-section.ss-band p, html[data-theme="dark"] .ss-section.ss-band li { color: var(--cream); }
+
+/* Record-table labels: keep terms such as "Your records" off three lines on narrow screens (the table scrolls in .ss-scroll). */
+.ss-scroll tbody th {
+  min-inline-size: 9.5rem;
+}

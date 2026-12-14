@@ -24,7 +24,10 @@ export async function handleApi(request, env, url) {
   const { pathname } = url;
   const method = request.method;
   if (pathname === "/api/_site/contact") return handleContact(request, env);
-  if (pathname === "/api/_site/events") { if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405); await request.arrayBuffer().catch(() => {}); return json({ ok: true, stored: false }); }
+  if (pathname === "/api/_site/events") {
+    if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+    return recordEvent(request, env);
+  }
 
   if (pathname === "/api/auth/config") {
     const ready = Boolean(env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET);
@@ -102,4 +105,29 @@ export async function handleApi(request, env, url) {
 
 function safeReturnTo(value) {
   return value && value.startsWith("/") && !value.startsWith("//") ? value : "/";
+}
+
+
+const EVENT_NAMES = new Set(["visit", "page_view", "task_start", "task_complete", "export", "price_view", "checkout_start", "sign_in"]);
+const hex16 = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => b.toString(16).padStart(2, "0")).join("");
+
+/** Stores one key event the site's own code reports (POST /api/_site/events) in shipsite_events. */
+export async function recordEvent(request, env) {
+  let body = null;
+  try { body = await request.json(); } catch { body = null; }
+  if (!body || typeof body !== "object") return json({ error: "bad_request" }, 400);
+  const name = typeof body.name === "string" ? body.name.trim().toLowerCase() : "";
+  if (!EVENT_NAMES.has(name)) return json({ ok: true, stored: false });
+  const path = typeof body.path === "string" ? body.path.slice(0, 2048) : "/";
+  const sid = typeof body.sid === "string" && /^[A-Za-z0-9_-]{1,64}$/.test(body.sid) ? body.sid : null;
+  const props = body.props && typeof body.props === "object" ? JSON.stringify(body.props) : null;
+  if (!env.DB) return json({ error: "db_unavailable" }, 503);
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, sid, props) VALUES (?, ?, ?, ?, ?)")
+      .bind("evt_" + hex16(), name, path, sid, props).run();
+  } catch (error) {
+    console.error("events-store-failed", error?.message);
+    return json({ ok: true, stored: false });
+  }
+  return json({ ok: true, stored: true });
 }

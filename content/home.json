@@ -82,6 +82,7 @@
       "title": "Compared with the pomodoro apps in the app stores: no account, no ads",
       "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first.",
       "table": {
+        "lastCheckedAt": "2026-12-13",
         "columns": [
           "",
           "This pomodoro timer app",
@@ -384,7 +385,7 @@
     {
       "id": "start-now",
       "title": "Start a focus session now",
-      "body": "Press Start on the dial above and give one task the next session. The [single focus timer](/focus-timer/) counts one session without breaks."
+      "body": "Your lengths, task list and today's minutes stay in this browser, so the next session starts where this one ended. The [single focus timer](/focus-timer/) counts one session without breaks."
     }
   ],
   "faq": [
@@ -414,7 +415,7 @@
     },
     {
       "question": "Can I use the study timer on my phone?",
-      "answer": "Yes. The timer runs in the browser, so a phone or a tablet shows the same dial, alarm and session count. Add the page to the home screen to open it in one tap."
+      "answer": "Yes. The timer runs in the browser, so a phone or a tablet shows the same dial, alarm and session count."
     },
     {
       "question": "How do I keep count of what I have studied?",
