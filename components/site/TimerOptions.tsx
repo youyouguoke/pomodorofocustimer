@@ -35,7 +35,7 @@ const AMBIENT: AmbientKind[] = ["rain", "cafe", "brown"];
 
 export function TimerOptions(props: Props) {
   const { t, settings, onChange } = props;
-  // Open on first load, so the durations are in reach without a click; the visitor can fold it.
+  // Folded by default: the mode buttons above already show each duration.
   const [open, setOpen] = useState(false);
   const [fileName, setFileName] = useState("");
   const [draft, setDraft] = useState("");
@@ -52,7 +52,9 @@ export function TimerOptions(props: Props) {
 
   return (
     <>
-      <div className="opts opts-quick">
+    <details className="more" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
+      <summary>{t.moreOptions}</summary>
+      <div className="opts">
         <div className="opts-grid">
           {numberField("pfocus", t.optFocus, settings.focus, MINUTES_MAX)}
           {numberField("pshort", t.optShort, settings.short, 30)}
@@ -65,7 +67,6 @@ export function TimerOptions(props: Props) {
             </label>
           )}
         </div>
-
         <div className="opt-group">
           <label className="field">
             <span>{t.optAlarm}</span>
@@ -88,11 +89,7 @@ export function TimerOptions(props: Props) {
             </span>
           </label>
         </div>
-      </div>
 
-    <details className="more" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)}>
-      <summary>{t.moreOptions}</summary>
-      <div className="opts">
         <div className="opt-tool" data-capability="alarm-notifications" data-operation="tool-spec" data-state={props.testing ? "working" : props.notifyStatus || props.fileError ? "success" : "idle"}>
         <div className="opt-group">
           <label className="field">
