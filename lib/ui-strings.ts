@@ -22,6 +22,7 @@ const primary = {
   faqTitle: "Questions and answers",
   closingAction: "Start my session",
   tableChecked: "Checked {date}",
+  pageUpdated: "Updated {date}",
   contactEmailLabel: "Your email for the reply",
   contactMessageLabel: "Your message",
   contactSend: "Send message",

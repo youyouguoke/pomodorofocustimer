@@ -50,6 +50,8 @@ export type PageTable = {
   columns: string[];
   rows: { cells: string[]; status?: "working" | "expired" | "unconfirmed"; recordKey?: string; evidenceRefs?: string[]; observedAt?: string; sourceUrl?: string }[];
   lastCheckedAt?: string;
+    /** Day the page's copy was last corrected, shown as a date on the page. */
+    updatedAt?: string;
 };
 
 export type PageVideo = { src: string; title: string };

@@ -107,62 +107,47 @@
     {
       "id": "versus-app-store-timers",
       "title": "Compared with the pomodoro apps in the app stores: no account, no ads",
-      "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first.",
+      "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first. A browser pomodoro timer also updates by itself: there is no new version to install when a setting is added.",
       "table": {
-        "lastCheckedAt": "2026-12-13",
         "columns": [
           "",
-          "This pomodoro timer app",
-          "A pomodoro app from a store"
+          "This browser timer",
+          "A store app"
         ],
         "rows": [
           {
             "cells": [
               "Account",
-              "None. Open the page and start.",
-              "Often required before the first session."
+              "None",
+              "Often required"
             ]
           },
           {
             "cells": [
               "Ads",
-              "None.",
-              "Banners between sessions in many free versions."
+              "None",
+              "Common in free apps"
             ]
           },
           {
             "cells": [
-              "Download",
-              "Nothing to install.",
-              "An install from the app store."
+              "Install",
+              "None: it opens in the tab",
+              "A download for each device"
             ]
           },
           {
             "cells": [
-              "Devices",
-              "Any phone, tablet or computer with a browser.",
-              "The one or two systems it was built for."
+              "Works on",
+              "Any phone, tablet or computer",
+              "The systems it was built for"
             ]
           },
           {
             "cells": [
               "Updates",
-              "Always the current version when you open it.",
-              "Through the store, after you allow them."
-            ]
-          },
-          {
-            "cells": [
-              "Your records",
-              "Kept on your own device.",
-              "Kept on your device or on the maker's server."
-            ]
-          },
-          {
-            "cells": [
-              "Focus and breaks",
-              "1 to 120 minutes each, set on the dial.",
-              "Set in the app's own screens."
+              "Always the current page",
+              "Through the store"
             ]
           }
         ]
@@ -220,7 +205,7 @@
     {
       "id": "why-it-helps-you-start",
       "title": "Why it helps you start",
-      "body": "A short session is easy to agree to. Twenty-five minutes of one task, written on a dial, is a smaller promise than an open afternoon, so you begin sooner. The break at the end is part of the method, not a reward: it is what lets you give the next session the same attention.",
+      "body": "A short session is easy to agree to. Twenty-five minutes of one task, written on a dial, is a smaller promise than an open afternoon, so you begin sooner. The break at the end is part of the method, not a reward: it is what lets you give the next session the same attention. The pomodoro timer makes that promise visible: the dial, not your willpower, says when the session is over.",
       "items": [
         {
           "title": "One task at a time",
@@ -239,38 +224,45 @@
     {
       "id": "choose-your-session-length",
       "title": "Choose your session length",
-      "body": "The timer opens on 25 and 5. Change the two lengths in Settings when your work asks for another rhythm, and the timer keeps your choice for next time.",
+      "body": "The timer opens on 25 and 5. Change the two lengths in Settings when your work asks for another rhythm, and the timer keeps your choice for next time. The pomodoro timer treats any pair the same way: focus, short break, and a long break after the number of rounds you set.",
       "table": {
-        "caption": "Three focus rhythms and the work they suit",
         "columns": [
+          "Rhythm",
           "Focus",
-          "Break",
-          "Longer break",
-          "Good for"
+          "Short break",
+          "Long break after"
         ],
         "rows": [
           {
             "cells": [
+              "Classic",
               "25 min",
               "5 min",
-              "After every 4th session",
-              "Everyday work and study"
+              "4 rounds"
             ]
           },
           {
             "cells": [
-              "15 min",
-              "5 min",
-              "After every 4th session",
-              "Starting something you keep putting off"
-            ]
-          },
-          {
-            "cells": [
+              "50/10",
               "50 min",
               "10 min",
-              "After every 3rd session",
-              "Writing, programming and design"
+              "3 rounds"
+            ]
+          },
+          {
+            "cells": [
+              "Deep work",
+              "90 min",
+              "15 min",
+              "2 rounds"
+            ]
+          },
+          {
+            "cells": [
+              "Quick jobs",
+              "15 min",
+              "3 min",
+              "4 rounds"
             ]
           }
         ]
@@ -279,7 +271,7 @@
     {
       "id": "ways-to-use-it",
       "title": "Ways to use it",
-      "body": "The same dial serves several kinds of session. The lengths change, the working does not.",
+      "body": "The same dial serves several kinds of session. The lengths change, the working does not. Whatever the length, the pomodoro timer keeps the same three counters under the dial: sessions, minutes and streak.",
       "items": [
         {
           "title": "Study",
@@ -321,7 +313,7 @@
     {
       "id": "how-long-to-study",
       "title": "Reciting, problem sets and papers: how long a session",
-      "body": "The study preset keeps the classic session length. Change Focus minutes in Settings when the subject needs another length; the break follows it.",
+      "body": "The study preset keeps the classic session length. Change Focus minutes in Settings when the subject needs another length; the break follows it. The pomodoro timer applies the new pair from the next session, never in the middle of the one running.",
       "table": {
         "columns": [
           "Work",
@@ -396,32 +388,21 @@
         }
       ],
       "table": {
-        "caption": "What to do in each break",
         "columns": [
-          "Break",
-          "Do",
-          "Keep away"
+          "Break length",
+          "What fits"
         ],
         "rows": [
           {
             "cells": [
-              "Short break",
-              "Move: stand, walk to the water fountain, look out of a window",
-              "The phone, which stays where it was"
+              "5 minutes",
+              "Stand, water, a look out of a window"
             ]
           },
           {
             "cells": [
-              "Short break, next subject",
-              "Change books and write the next task in the task bar",
-              "A search for what comes next"
-            ]
-          },
-          {
-            "cells": [
-              "Long break",
-              "Eat and stretch; recall the last session aloud without the book",
-              "Another screen"
+              "15 to 30 minutes",
+              "A walk, food, saying the last session aloud"
             ]
           }
         ]
@@ -444,7 +425,12 @@
           "title": "Keep the long break long",
           "body": "The fifteen minutes after four sessions is for food and daylight. Leave the desk for it."
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/real-break-window.png",
+        "alt": "A window with daylight coming through",
+        "caption": "The long break is for food and daylight: stand at a window, not another screen."
+      }
     },
     {
       "id": "ambient-sound-or-silence",
@@ -479,48 +465,40 @@
     {
       "id": "build-a-daily-habit",
       "title": "Build a daily habit",
-      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account.",
+      "body": "The counter under the dial adds up today's sessions and minutes, and the streak counts the days in a row with at least one finished session. Finish one session a day to keep it; the count stays in this browser, so the same device keeps it. The task list under the dial holds what comes next, and Share copies a link with your lengths in it. A dark theme, a 24-hour clock and fullscreen are in Settings, and every part is free with no account. Because the pomodoro timer keeps the list and the count side by side, the end of a round is the moment to write the next task.",
       "table": {
-        "caption": "What the timer keeps, and where to find it",
         "columns": [
-          "Part",
-          "Where it is",
-          "What it does"
+          "Sessions today",
+          "Minutes at 25 each",
+          "Long breaks taken"
         ],
         "rows": [
           {
             "cells": [
-              "Session counter",
-              "Under the dial",
-              "Adds up today's sessions and minutes"
+              "1",
+              "25",
+              "0"
             ]
           },
           {
             "cells": [
-              "Streak",
-              "Beside the counter",
-              "Counts the days in a row with at least one finished session"
+              "2",
+              "50",
+              "0"
             ]
           },
           {
             "cells": [
-              "Task list",
-              "Under the dial",
-              "Holds what comes next"
+              "4",
+              "100",
+              "1"
             ]
           },
           {
             "cells": [
-              "Share",
-              "On the timer",
-              "Copies a link with your lengths in it"
-            ]
-          },
-          {
-            "cells": [
-              "Dark theme, 24-hour clock, fullscreen",
-              "Settings",
-              "Change how the timer looks and shows the time"
+              "8",
+              "200",
+              "2"
             ]
           }
         ]

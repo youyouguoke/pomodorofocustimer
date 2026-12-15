@@ -19,7 +19,7 @@
     {
       "id": "start-pause-and-reset",
       "title": "The dial is already set: press Start",
-      "body": "This page opens on the online timer, already set. Press Start and it counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again."
+      "body": "This page opens on the online timer, already set. Press Start and it counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again. Because it is a focus timer and not a stopwatch, it ends on its own: you never stop it and read the time."
     },
     {
       "id": "how-to-run-one-session",
@@ -159,12 +159,12 @@
     },
     {
       "id": "what-the-page-remembers",
-      "body": "The length you set, the alarm you chose, your tasks and the day's finished sessions are kept in this browser's storage and nowhere else; an alarm file you upload is read on your device and never uploaded. No account, no ads, no tracking of a session.",
+      "body": "The length you set, the alarm you chose, your tasks and the day's finished sessions are kept in this browser's storage and nowhere else; an alarm file you upload is read on your device and never uploaded. No account, no ads, no tracking of a session. Clearing this site's browser data resets the focus timer to its first day, so note a streak before you clear.",
       "title": "What the page remembers"
     },
     {
       "id": "choosing-a-length",
-      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session.",
+      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session. The focus timer keeps the last length you ran, so a round you repeat daily needs no setting again.",
       "title": "Choosing a length"
     },
     {
@@ -232,7 +232,7 @@
     },
     {
       "id": "a-daily-goal",
-      "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score.",
+      "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score. A focus timer counts only sessions that reach zero: a round you reset early adds nothing to the day.",
       "title": "A daily goal",
       "table": {
         "caption": "What the counter tells you at the end of a day",
@@ -311,7 +311,7 @@
     },
     {
       "id": "back-to-the-timer",
-      "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start.",
+      "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start. The space bar starts and pauses there as well, so the mouse can stay where it is.",
       "title": "Back to the timer: start a round",
       "table": {
         "caption": "The controls for the next round",
@@ -510,5 +510,6 @@
       "answer": "No. The countdown runs in the tab, so keep it open while you work. Finished sessions stay in today's count when you come back."
     }
   ],
-  "faqTitle": "Questions about the online timer"
+  "faqTitle": "Questions about the online timer",
+  "updatedAt": "2026-12-13"
 }

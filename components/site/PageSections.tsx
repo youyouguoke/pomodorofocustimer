@@ -9,6 +9,7 @@ export function PageSections({ content, t, toolHref = "/", closingId }: { conten
   const faqAliases = aliases.filter((al) => al.sectionId === "faq");
   return (
     <>
+      {(content as Partial<{ updatedAt: string }>).updatedAt ? <p className="table-checked page-updated"><time dateTime={(content as Partial<{ updatedAt: string }>).updatedAt}>{formatMessage(t.pageUpdated, { date: new Date((content as Partial<{ updatedAt: string }>).updatedAt as string).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) })}</time></p> : null}
       {(content.sections ?? []).map((s) => (
         <KitSection key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
           {aliases.filter((al) => al.sectionId === s.id).map((al) => <span key={al.id} id={al.id} className="alias-anchor" />)}
