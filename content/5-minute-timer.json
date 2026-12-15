@@ -34,32 +34,9 @@
       ]
     },
     {
-      "id": "what-five-minutes-can-finish",
-      "title": "What five minutes can finish",
-      "body": "A 5 minute countdown is long enough for one whole small thing.",
-      "items": [
-        {
-          "title": "One small task",
-          "body": "A reply, a form, an order, a booking. Put the five minutes on it and it is done before the bell."
-        },
-        {
-          "title": "The start you were putting off",
-          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the 5 min timer makes it cheap."
-        },
-        {
-          "title": "A tidy-up",
-          "body": "Inbox to zero, desk cleared, notes filed."
-        },
-        {
-          "title": "A daily minimum",
-          "body": "Five minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
-        }
-      ]
-    },
-    {
       "id": "how-to-set-it-to-5-minutes",
       "title": "How to set this timer to 5 minutes",
-      "body": "It takes three steps.",
+      "body": "It takes two taps.",
       "items": [
         {
           "title": "Step 1: set the minutes to 5",
@@ -74,6 +51,11 @@
           "body": "When the 5 minutes are up, the alarm sounds and the timer is ready for the next round whenever you are."
         }
       ]
+    },
+    {
+      "id": "short-breaks-and-the-pomodoro-technique",
+      "title": "Five-minute breaks in the pomodoro technique",
+      "body": "A short break of about five minutes is built into the pomodoro technique itself: 25 minutes of focus, then a 5 minute break, with a longer break after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
     },
     {
       "id": "variants",
@@ -95,19 +77,9 @@
       ]
     },
     {
-      "id": "short-breaks-and-the-pomodoro-technique",
-      "title": "Five-minute breaks in the pomodoro technique",
-      "body": "A five-minute break is the short break of the [pomodoro technique](/pomodoro-technique/): 25 minutes of focus, then 5 minutes off."
-    },
-    {
-      "id": "focus-timer-or-this-page",
-      "title": "This page or the general focus timer",
-      "body": "This page is for five minutes only. For any other length, from 1 to 120 minutes, the [focus timer](/focus-timer/) counts down one session and adds a break when you ask for one."
-    },
-    {
       "id": "start-now",
       "title": "Start your 5 minutes",
-      "body": "The timer above is already set. This five minute timer needs nothing else: press Start, let the alarm decide when the five minutes are over, and come back to the next task rested."
+      "body": "The timer above is already set. Press Start, let the alarm decide when the five minutes are over, and come back to the next task rested."
     }
   ],
   "faq": [
@@ -122,14 +94,6 @@
     {
       "question": "Does the timer work with the screen off?",
       "answer": "The countdown and the alarm are designed to keep running when your phone's screen is off or another tab is in front, so you can put the device down during the break."
-    },
-    {
-      "question": "Is there a 5 minute timer?",
-      "answer": "Yes: the one at the top of this page. It opens set to five minutes; press Start and the countdown runs with an alarm at the end. For other lengths use the [online focus timer](/focus-timer/)."
-    },
-    {
-      "question": "Can I change the length?",
-      "answer": "Yes. Type another number into Focus minutes under the dial and the timer for 5 minutes becomes a timer for that length instead; the ready-made 5 min timer comes back when you set it to 5 again."
     }
   ]
 }

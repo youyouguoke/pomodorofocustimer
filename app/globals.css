@@ -516,6 +516,8 @@ summary:focus-visible {
 
 /* Answer figure: a drawn day of sessions */
 .figure { margin: 0; }
+.figure img { width: 100%; max-width: 24rem; height: auto; display: block; border-radius: var(--radius); }
+.page-updated { margin: 0 0 var(--space-4, 1rem); }
 .figure svg { width: 100%; height: auto; display: block; border-radius: var(--radius); background: var(--surface); }
 .figure figcaption { color: var(--muted); font-size: 0.9rem; margin-top: 10px; }
 .figure-day rect.session { fill: var(--accent); }

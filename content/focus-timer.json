@@ -19,7 +19,7 @@
     {
       "id": "start-pause-and-reset",
       "title": "The dial is already set: press Start",
-      "body": "This page opens on the online timer, already set. Press Start and the countdown timer counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again."
+      "body": "This page opens on the online timer, already set. Press Start and it counts down at once; nothing has to be chosen first. For a timer online with another length, type the minutes and start again. Because it is a focus timer and not a stopwatch, it ends on its own: you never stop it and read the time."
     },
     {
       "id": "how-to-run-one-session",
@@ -88,9 +88,32 @@
       "title": "Difference from the pomodoro cycle"
     },
     {
+      "id": "what-five-minutes-finishes",
+      "title": "What five minutes can finish",
+      "body": "A 5 minute countdown is long enough for one whole small thing.",
+      "items": [
+        {
+          "title": "One small task",
+          "body": "A reply, a form, an order, a booking. Put the five minutes on it and it is done before the bell."
+        },
+        {
+          "title": "The start you were putting off",
+          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the 5 min timer makes it cheap."
+        },
+        {
+          "title": "A tidy-up",
+          "body": "Inbox to zero, desk cleared, notes filed."
+        },
+        {
+          "title": "A daily minimum",
+          "body": "Five minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
+        }
+      ]
+    },
+    {
       "id": "break-or-not",
       "title": "Break or not",
-      "body": "For a session under 15 minutes, usually not: start the next one. After 25 minutes or more, take one. The rule that keeps the count honest is simple: a session counts as focus only if you would not mind a break at the end of it. If you would, the session is long enough to earn one."
+      "body": "After a 5 minute timer, usually not: start the next five. After 25 minutes or more, take one. The rule that keeps the count honest is simple: a session counts as focus only if you would not mind a break at the end of it. If you would, the session is long enough to earn one."
     },
     {
       "id": "how-long-a-break",
@@ -105,9 +128,9 @@
         "rows": [
           {
             "cells": [
-              "15 minutes",
-              "2 to 3 minutes, if any",
-              "Stand up and take a sip"
+              "5 minutes",
+              "1 to 5 minutes, if any",
+              "A stretch and a sip"
             ]
           },
           {
@@ -136,12 +159,12 @@
     },
     {
       "id": "what-the-page-remembers",
-      "body": "The length you set, the alarm you chose, your tasks and the day's finished sessions are kept in this browser's storage and nowhere else; an alarm file you upload is read on your device and never uploaded. No account, no ads, no tracking of a session.",
+      "body": "The length you set, the alarm you chose, your tasks and the day's finished sessions are kept in this browser's storage and nowhere else; an alarm file you upload is read on your device and never uploaded. No account, no ads, no tracking of a session. Clearing this site's browser data resets the focus timer to its first day, so note a streak before you clear.",
       "title": "What the page remembers"
     },
     {
       "id": "choosing-a-length",
-      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session. For a 5 minute timer there is a ready-made page: the [5 minute countdown](/5-minute-timer/).",
+      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session. The focus timer keeps the last length you ran, so a round you repeat daily needs no setting again.",
       "title": "Choosing a length"
     },
     {
@@ -159,7 +182,7 @@
           {
             "cells": [
               "Clearing email and admin",
-              "15",
+              "5",
               "None",
               "Digital beep"
             ]
@@ -209,7 +232,7 @@
     },
     {
       "id": "a-daily-goal",
-      "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score.",
+      "body": "The counter under the dial adds today's sessions and minutes and keeps a streak of days with at least one session. Four sessions is a workday's worth of focus for most people; the page keeps the score. A focus timer counts only sessions that reach zero: a round you reset early adds nothing to the day.",
       "title": "A daily goal",
       "table": {
         "caption": "What the counter tells you at the end of a day",
@@ -244,8 +267,51 @@
       }
     },
     {
+      "id": "five-minute-timer",
+      "title": "The 5 minute timer",
+      "body": "For a 5 minute timer, type 5 into Focus minutes, or open the ready-made [5 minute countdown](/focus-timer/?focus=5&short=5#timer). The dial loads with five minutes on it and the 5 min timer starts when you press Start. Nothing else needs setting.",
+      "items": [
+        {
+          "title": "A 5 minute timer to begin",
+          "body": "Five minutes is short enough that starting costs nothing. Give the job you were avoiding five minutes; most of the time you keep going."
+        },
+        {
+          "title": "A 5 min timer between tasks",
+          "body": "Use it as a bridge: five minutes to clear the desk, close the old tabs and open the next file before a long session."
+        },
+        {
+          "title": "A five minute timer as a break",
+          "body": "After a 25-minute session a 5-minute break is the classic length. Start it by hand here, or let Start breaks automatically do it."
+        }
+      ],
+      "table": {
+        "caption": "Two ways to set it",
+        "columns": [
+          "Where",
+          "What you do",
+          "What you get"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Focus minutes",
+              "Type 5",
+              "The dial loads with that length and starts when you press Start"
+            ]
+          },
+          {
+            "cells": [
+              "The ready-made link",
+              "Open the [5 minute countdown](/focus-timer/?focus=5&short=5#timer)",
+              "The same length, already set"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "back-to-the-timer",
-      "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start.",
+      "body": "Full screen keeps only the dial on the display, so the clock reads from across a room. Set the minutes and press Start. The space bar starts and pauses there as well, so the mouse can stay where it is.",
       "title": "Back to the timer: start a round",
       "table": {
         "caption": "The controls for the next round",
@@ -351,10 +417,10 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use this as a 15 or 90 minute timer?",
+            "name": "Is there a 5 minute timer?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Any whole number of minutes from 1 to 120 works the same way: type it into Focus minutes and press Start."
+              "text": "Yes. Type 5 into Focus minutes or open the ready-made 5 minute timer; any whole number from 1 to 120 works the same way."
             }
           },
           {
@@ -428,8 +494,8 @@
       "answer": "No. It measures time and rings; it does not block anything."
     },
     {
-      "question": "Can I use this as a 15 or 90 minute timer?",
-      "answer": "Yes. Any whole number of minutes from 1 to 120 works the same way: type it into Focus minutes and press Start."
+      "question": "Is there a 5 minute timer?",
+      "answer": "Yes. Type 5 into Focus minutes or open the ready-made [5 minute timer](/focus-timer/?focus=5&short=5#timer); any whole number from 1 to 120 works the same way."
     },
     {
       "question": "Do I need to install anything to use the online timer?",
@@ -444,5 +510,6 @@
       "answer": "No. The countdown runs in the tab, so keep it open while you work. Finished sessions stay in today's count when you come back."
     }
   ],
-  "faqTitle": "Questions about the online timer"
+  "faqTitle": "Questions about the online timer",
+  "updatedAt": "2026-12-13"
 }

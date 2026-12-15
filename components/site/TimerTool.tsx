@@ -59,6 +59,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   tasksRef.current = tasks;
   const activeTaskRef = useRef(activeTask);
   activeTaskRef.current = activeTask;
+  const [justFinished, setJustFinished] = useState(false);
   const statusRef = useRef(status);
   statusRef.current = status;
   const fileBuffer = useRef<AudioBuffer | null>(null);
@@ -160,6 +161,9 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
     notify(next.phase === "focus" ? t.modeFocus : next.phase === "short" ? t.modeShort : t.modeLong, body);
     if (auto) { endAt.current = Date.now() + minutesFor(current, next.phase) * 60_000; setStatus("running"); }
     else setStatus("idle");
+    // The instrument reads "done" for a moment after a session ends, so the visit record holds the completed session.
+    setJustFinished(true);
+    window.setTimeout(() => setJustFinished(false), 1500);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -258,6 +262,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const base = phase === "focus" ? (single ? "" : formatMessage(t.sessionOf, { n: session, total: settings.longEvery })) : formatMessage(t.breakAfter, { n: phase === "long" ? settings.longEvery : session });
   const under = [base, endPart ? formatMessage(t.endsAt, { time: endPart }) : ""].filter(Boolean).join(" · ");
   const running = status === "running";
+  const frameState = justFinished && !running ? "done" : error && status === "idle" ? "error" : running ? "running" : status === "paused" ? "paused" : "idle";
   const primaryLabel = running ? t.pause : status === "paused" ? t.resume : t.start;
 
   const ticks = Array.from({ length: TOTAL_TICKS }, (_, i) => {
@@ -269,8 +274,8 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   return (
     <>
     {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it. */}
-    <div className="timer-stack" data-instrument="" data-timer="" data-capability="focus-countdown" data-operation="tool-spec" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase} data-tool-output="">
-    <div className="timer timer-head" data-state={error && status === "idle" ? "error" : status === "running" ? "running" : status === "paused" ? "paused" : "idle"} data-phase={phase}>
+    <div className="timer-stack" data-instrument="" data-timer="" data-capability="focus-countdown" data-operation="tool-spec" data-state={frameState} data-phase={phase} data-tool-output="">
+    <div className="timer timer-head" data-state={frameState} data-phase={phase}>
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
         <svg id="ticks" viewBox={`0 0 ${DIAL} ${DIAL}`} aria-hidden="true">
