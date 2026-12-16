@@ -311,6 +311,16 @@
       ]
     },
     {
+      "id": "study-sessions",
+      "title": "Pomodoro timer for studying",
+      "body": "Set the timer to 25 minutes of focus and 5 minutes of break, then study one subject until it rings. Write down what you will cover before you start, and stop when the break begins. The rules behind this rhythm are spelled out in the [pomodoro technique guide](/pomodoro-technique/).",
+      "items": [
+        { "title": "Start with a 25/5 session", "body": "and one chapter or problem set." },
+        { "title": "Review your notes", "body": "during each 5 minute break." },
+        { "title": "After four sessions", "body": "take a longer break before the next topic." }
+      ]
+    },
+    {
       "id": "how-long-to-study",
       "title": "Reciting, problem sets and papers: how long a session",
       "body": "The study preset keeps the classic session length. Change Focus minutes in Settings when the subject needs another length; the break follows it. The pomodoro timer applies the new pair from the next session, never in the middle of the one running.",

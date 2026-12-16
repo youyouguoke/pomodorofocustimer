@@ -474,6 +474,10 @@
             }
           ]
         },
+          {
+            "type": "prose",
+            "source": "study-sessions"
+          },
         {
           "type": "actions",
           "variant": "安静的收尾，只有一个回到表盘的动作 Start my session",
@@ -1506,6 +1510,7 @@
     }
   ],
   "footerNote": "Pomodoro Timer is an independent site run by its owner, not affiliated with Pomofocus, Forest or the authors of the Pomodoro Technique. Your sessions are counted in your own browser; nothing here is medical advice.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1514,7 +1519,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-2K103361EZ",
     "clarity": "zs8ljy1ihh",
