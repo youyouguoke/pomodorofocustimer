@@ -976,8 +976,8 @@
           "id": "one-session-lands-on-today",
           "given": {
             "pfocus": "1",
-            "pshort": "1",
-            "plong": "2"
+            "plong": "2",
+            "pshort": "1"
           },
           "expect": [],
           "actions": [
@@ -987,22 +987,31 @@
             },
             {
               "do": "wait",
-              "ms": 10000
+              "ms": 5000
             },
             {
               "do": "assert-text",
-              "target": "[data-phase-label]",
-              "contains": "Short break"
+              "contains": "FOCUS",
+              "target": "[data-phase-label]"
+            },
+            {
+              "do": "wait",
+              "ms": 60000
             },
             {
               "do": "assert-text",
-              "target": "[data-today-sessions]",
-              "contains": "1"
+              "contains": "Short break",
+              "target": "[data-phase-label]"
             },
             {
               "do": "assert-text",
-              "target": "[data-today-minutes]",
-              "contains": "1"
+              "contains": "1",
+              "target": "[data-today-sessions]"
+            },
+            {
+              "do": "assert-text",
+              "contains": "1",
+              "target": "[data-today-minutes]"
             }
           ]
         }
@@ -1505,6 +1514,7 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-2K103361EZ",
     "clarity": "zs8ljy1ihh",
