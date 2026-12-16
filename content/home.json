@@ -634,5 +634,11 @@
         ]
       }
     ]
-  }
+  },
+  "aliases": [
+    {
+      "id": "take-a-real-break",
+      "sectionId": "pomodoro-timer-for-studying"
+    }
+  ]
 }
