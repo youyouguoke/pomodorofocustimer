@@ -294,36 +294,33 @@
     {
       "id": "pomodoro-timer-for-studying",
       "title": "A pomodoro timer for studying",
-      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset with its short break. In the task bar above the dial, write the questions or the chapter this session has to get through and press Enter, then mark it as the task you are on. One session, one named piece of work: that is what makes a pomodoro for students different from an hour of sitting with a book.",
+      "body": "Open the [study timer](/?focus=25&short=5&long=15&every=4#timer): it loads the study preset with its short break. One session covers one named piece of work, a chapter or a problem set, and the counter under the dial keeps the count for you. The presets below set the lengths; the table says which length each subject needs. The rules behind this rhythm are spelled out in the [pomodoro technique guide](/pomodoro-technique/).",
       "items": [
         {
-          "title": "Minutes 0 to 2: settle",
-          "body": "Phone away, book open, the task written in the task bar. Recall what the last session covered; two minutes is enough to bring it back."
+          "title": "Study preset: 25/5",
+          "body": "The default for reading, problem sets and essays: focus 25, a 5-minute break after each session, a 15-minute long break after four."
         },
         {
-          "title": "Minutes 2 to 22: work",
-          "body": "Only the named task: the ten questions, the four pages, the one proof. A thought that is not the task gets a note in the margin, for the break."
+          "title": "Short sessions: 15/5",
+          "body": "[Recall and lists](/?focus=15&short=5&long=15&every=4#timer): vocabulary, formulas and flash cards fit one 15-minute focus."
         },
         {
-          "title": "Minutes 22 to 25: recap",
-          "body": "Close the book and write down what the session established. Those three lines are what the next session starts from."
+          "title": "Long sessions: 50/10",
+          "body": "[Proofs and chapters](/?focus=50&short=10&long=20&every=2#timer): 50 minutes of focus with a 10-minute break, a long break after two."
+        },
+        {
+          "title": "In the short break",
+          "body": "Stand up and leave the desk for the 5 minutes: water, a stretch, a look out of the window. On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
+        },
+        {
+          "title": "In the long break",
+          "body": "Eat something and see daylight; after four sessions the timer gives a 15-minute break. Write the next task in the task bar before you press Start, so the next subject is waiting."
+        },
+        {
+          "title": "When the session ends",
+          "body": "Four sessions done is 2 hours of real study: the counter under the dial has them, so take the long break, then come back for the next subject."
         }
-      ]
-    },
-    {
-      "id": "study-sessions",
-      "title": "Pomodoro timer for studying",
-      "body": "Set the timer to 25 minutes of focus and 5 minutes of break, then study one subject until it rings. Write down what you will cover before you start, and stop when the break begins. The rules behind this rhythm are spelled out in the [pomodoro technique guide](/pomodoro-technique/).",
-      "items": [
-        { "title": "Start with a 25/5 session", "body": "and one chapter or problem set." },
-        { "title": "Review your notes", "body": "during each 5 minute break." },
-        { "title": "After four sessions", "body": "take a longer break before the next topic." }
-      ]
-    },
-    {
-      "id": "how-long-to-study",
-      "title": "Reciting, problem sets and papers: how long a session",
-      "body": "The study preset keeps the classic session length. Change Focus minutes in Settings when the subject needs another length; the break follows it. The pomodoro timer applies the new pair from the next session, never in the middle of the one running.",
+      ],
       "table": {
         "columns": [
           "Work",
@@ -372,75 +369,21 @@
               "One list, one dialogue, then a gap before the next"
             ]
           }
-        ]
-      }
-    },
-    {
-      "id": "what-to-do-in-a-study-break",
-      "title": "What to do in a study break",
-      "body": "A study timer only helps if the break is a break. Leave the desk, and leave the phone where it was.",
-      "items": [
-        {
-          "title": "Move",
-          "body": "Stand, walk to the water fountain, look out of a window. Five minutes of that resets attention better than any feed."
-        },
-        {
-          "title": "Recall without the book",
-          "body": "On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
-        },
-        {
-          "title": "Eat on the long break",
-          "body": "After four sessions the timer gives a 15-minute break. Food and a stretch, not another screen."
-        },
-        {
-          "title": "Change books in the break",
-          "body": "The break is the moment to switch subjects. Write the next task in the task bar before you press Start."
-        }
-      ],
-      "table": {
-        "columns": [
-          "Break length",
-          "What fits"
         ],
-        "rows": [
-          {
-            "cells": [
-              "5 minutes",
-              "Stand, water, a look out of a window"
-            ]
-          },
-          {
-            "cells": [
-              "15 to 30 minutes",
-              "A walk, food, saying the last session aloud"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "take-a-real-break",
-      "title": "Take a real break",
-      "body": "A break works when it is not more of the same screen. The timer plays its alarm at the end of the session, so you do not have to watch for the moment to get up.",
-      "items": [
-        {
-          "title": "Stand and look away",
-          "body": "Walk to a window, pour water, or stretch. Five minutes passes faster than you expect."
-        },
-        {
-          "title": "Leave the task noted",
-          "body": "Write the next step into the task list before the break, so the next session starts with a sentence and not a search."
-        },
-        {
-          "title": "Keep the long break long",
-          "body": "The fifteen minutes after four sessions is for food and daylight. Leave the desk for it."
-        }
-      ],
+        "caption": "How long to study per subject: pick the row, then change Focus minutes in Settings to match it; the break follows the length you choose."
+      },
       "image": {
         "src": "/images/real-break-window.png",
         "alt": "A window with daylight coming through",
         "caption": "The long break is for food and daylight: stand at a window, not another screen."
-      }
+      },
+      "steps": [
+        "Before 19:00: open the study timer, write the chapter or problem set in the task bar and press Enter.",
+        "Minutes 0 to 2: phone away, book open, recall what the last session covered.",
+        "Minutes 2 to 22: only the named task; a thought that is not the task gets a note in the margin.",
+        "Minutes 22 to 25: close the book and write down what the session established.",
+        "19:25: the alarm rings, one session is on the counter; leave the desk until 19:30."
+      ]
     },
     {
       "id": "ambient-sound-or-silence",

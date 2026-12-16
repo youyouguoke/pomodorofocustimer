@@ -21,31 +21,84 @@
       "body": "The pomodoro technique is a way of turning a big or unpleasant task into small, timed units you can start without hesitating. Francesco Cirillo devised the pomodoro method as a student in the late 1980s, naming it after the tomato-shaped kitchen timer on his desk. Each unit is one pomodoro: 25 minutes of work on a single task, ended by the alarm and never by your feeling of being finished. A short break separates the units, and after four of them comes a longer break. That is the whole method; the sections below take it through a real working day, from an interruption at 10:40 to the question of whether 50/10 would suit you better."
     },
     {
-      "id": "pomodoro-technique-rules",
-      "title": "How the pomodoro technique works: the rules",
-      "body": "The classic timing is 25 minutes of focus, a 5-minute break, and a pomodoro technique long break of 15 to 30 minutes after every four sessions. The method is easy to start and just as easy to bend until it stops working. These pomodoro technique rules are what keep it honest.",
-      "steps": [
-        "**Choose one task** before you press Start. If two tasks share a session, neither got a pomodoro.",
-        "**Work for 25 minutes** on that task and nothing else. The timer decides when a pomodoro ends: finishing early is not a reason to stop, so review, tidy or start the next piece of the same task until the alarm.",
-        "**Take a 5-minute break.** Stand up, drink water, look away from the screen. The break is part of the cycle, not a reward you may skip to get more done.",
-        "**After four pomodoros, take a long break** of 15 to 30 minutes: walk, eat, check messages properly. Then start again."
-      ],
+      "id": "how-long-is-one-pomodoro",
+      "title": "How long is one pomodoro?",
+      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the counter under the dial adds one session, whatever got done. Those 25 minutes are the unit, so a pomodoro is never split: it counts as one or it does not count.",
       "items": [
         {
-          "title": "A pomodoro is the unit, not the task",
+          "title": "The unit is time, not the task",
           "body": "A task takes as many pomodoros as it takes. You are never trying to finish inside 25 minutes, only to work on one thing for 25 minutes."
         },
         {
-          "title": "A pomodoro cannot be split",
+          "title": "One pomodoro, one task",
           "body": "If you leave the task for something else, the session is void. Note where you stopped, and start a fresh pomodoro when you return."
         },
         {
           "title": "Record what you finished",
-          "body": "Each completed session is ticked off on the timer, so at the end of the day you can count pomodoros instead of guessing."
+          "body": "Each finished session lands on the counter under the dial and on today in the session log, so at the end of the evening you count what you did, not what you meant to do."
+        }
+      ],
+      "steps": [
+        "19:00: write the one task in the task bar and press Start.",
+        "19:25: the alarm ends the pomodoro; the counter adds one session and a 5-minute break begins.",
+        "19:30: back at the desk for the second pomodoro on the same task or the next one.",
+        "21:00: after 4 pomodoros the long break arrives (the sums are in the next sections)."
+      ]
+    },
+    {
+      "id": "pomodoro-breaks",
+      "title": "Pomodoro breaks: the short break",
+      "body": "Take a 5-minute break after every pomodoro: stand up, drink water and look away from the screen. Worked evening: the first pomodoro ends at 19:25, the break runs to 19:30 and the next one starts then, so four pomodoros cost 25 + 5 four times, which is 2 hours. The break belongs to the method, not to the result: a session that went badly still gets its 5 minutes.",
+      "items": [
+        {
+          "title": "Leave the desk",
+          "body": "Take a 5-minute break. Stand up, drink water, look away from the screen. The break is part of the cycle, not a reward you may skip to get more done."
         },
         {
-          "title": "Changing the lengths",
+          "title": "Notes, not feeds",
+          "body": "One glance at a feed costs the whole break. Leave the phone where it is, and put the stray thoughts from the session on paper: that is the two-minute review done."
+        },
+        {
+          "title": "A skipped break is a skipped unit",
+          "body": "If you skip the breaks the fourth session starts tired, and that is the one that gets abandoned. The long break after four sessions is long on purpose: it is the one that carries food and daylight."
+        }
+      ]
+    },
+    {
+      "id": "how-many-pomodoros-before-a-long-break",
+      "title": "How many pomodoros before a long break?",
+      "body": "Take a long break of 15 to 30 minutes after 4 pomodoros. Worked evening: start at 19:00 and each round of 25 minutes focus plus 5 minutes break takes 30, so 4 rounds is 4 x 30 = 120 minutes and the long break starts at 21:00 (19:00 to 19:25, 19:30 to 19:55, 20:00 to 20:25, 20:30 to 20:55). With a 15-minute long break the fifth pomodoro starts at 21:15, with 30 minutes at 21:30.",
+      "items": [
+        {
+          "title": "Count sessions, not tasks",
+          "body": "The counter under the dial counts finished sessions; the fourth one brings the long break, whatever four tasks they were."
+        },
+        {
+          "title": "The long break is the reward",
           "body": "Some people work better with the long break after two sessions, some after six. Under More options on the timer, set Focus, Short break, Long break and Long break every to the numbers that suit you. If you only need the short break by itself, the [5 minute timer](/5-minute-timer/) runs it on its own."
+        },
+        {
+          "title": "Put them where you need them",
+          "body": "Draft the first two paragraphs, not Work on the report. A vague task is the one you will avoid when the timer is running."
+        }
+      ]
+    },
+    {
+      "id": "which-pomodoro-interval-is-best",
+      "title": "Which pomodoro interval is best?",
+      "body": "The classic 25/5 is the default; longer intervals like 50/10 suit deep work such as code, drafts and chapters. Worked evening with 50/10: start at 19:00, the alarm rings at 19:50, a 10-minute break runs to 20:00, the second session ends at 20:50 and you are back at 21:00, so two rounds are 2 x 60 = 120 minutes, exactly as long as the 25/5 evening above, with 100 minutes of focus in both. The difference is warm-ups: four on 25/5, two on 50/10.",
+      "items": [
+        {
+          "title": "Stay on 25/5 when",
+          "body": "Tasks are short and mixed: mail, admin, exercises, chores, reading you have to get through."
+        },
+        {
+          "title": "Move to 50/10 when",
+          "body": "A task takes 10 minutes to re-enter; then the longer interval saves more time than the shorter breaks cost."
+        },
+        {
+          "title": "Change the lengths",
+          "body": "Both rhythms run on the [pomodoro timer](/) with its Settings, and the [50/10 timer](/50-10-timer/) starts on the long one; when only the break is missing, the [5 minute timer](/5-minute-timer/) runs it alone."
         }
       ]
     },
@@ -113,11 +166,6 @@
           "body": "Two hours at the desk is not four pomodoros. Only completed sessions count, and that is what makes the number useful."
         }
       ]
-    },
-    {
-      "id": "25-5-or-50-10",
-      "title": "25/5 or 50/10: which to choose",
-      "body": "If 25 minutes feels too short for your work, the alternative is a 50-minute focus session with a 10-minute break: fewer, longer rounds that suit code, drafts and chapters, where the first minutes are a warm-up you do not want to repeat six times a morning. The rules above do not change with the lengths. The 50/10 timer, with its own timing tables and the work it suits, has its own page: the [50/10 timer](/50-10-timer/)."
     }
   ],
   "faq": [
@@ -144,28 +192,28 @@
   ],
   "aliases": [
     {
-      "id": "why-25-minutes",
-      "sectionId": "pomodoro-technique-rules"
-    },
-    {
-      "id": "breaks-and-long-breaks",
-      "sectionId": "pomodoro-technique-rules"
-    },
-    {
-      "id": "adjust-durations",
-      "sectionId": "pomodoro-technique-rules"
+      "id": "who-it-suits",
+      "sectionId": "faq"
     },
     {
       "id": "the-five-pomodoro-steps",
-      "sectionId": "pomodoro-technique-rules"
+      "sectionId": "how-long-is-one-pomodoro"
+    },
+    {
+      "id": "why-25-minutes",
+      "sectionId": "how-long-is-one-pomodoro"
+    },
+    {
+      "id": "breaks-and-long-breaks",
+      "sectionId": "pomodoro-breaks"
+    },
+    {
+      "id": "adjust-durations",
+      "sectionId": "which-pomodoro-interval-is-best"
     },
     {
       "id": "longer-variations",
-      "sectionId": "25-5-or-50-10"
-    },
-    {
-      "id": "who-it-suits",
-      "sectionId": "faq"
+      "sectionId": "which-pomodoro-interval-is-best"
     }
   ],
   "faqTitle": "Pomodoro technique questions",

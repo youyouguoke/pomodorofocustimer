@@ -468,7 +468,7 @@
               "children": [
                 {
                   "type": "media",
-                  "source": "take-a-real-break"
+                  "source": "pomodoro-timer-for-studying"
                 }
               ]
             }
@@ -476,7 +476,7 @@
         },
           {
             "type": "prose",
-            "source": "study-sessions"
+            "source": "pomodoro-timer-for-studying"
           },
         {
           "type": "actions",
@@ -771,7 +771,7 @@
                 "children": [
                   {
                     "type": "media",
-                    "source": "take-a-real-break"
+                    "source": "pomodoro-timer-for-studying"
                   }
                 ]
               }
@@ -1004,7 +1004,7 @@
             },
             {
               "do": "assert-text",
-              "contains": "Short break",
+              "contains": "SHORT BREAK",
               "target": "[data-phase-label]"
             },
             {
@@ -1146,7 +1146,7 @@
       "kind": "decorative",
       "role": "section-media",
       "route": "/",
-      "sectionId": "take-a-real-break",
+      "sectionId": "pomodoro-timer-for-studying",
       "recordKey": null,
       "generatedSvg": null,
       "generationPrompt": null,
