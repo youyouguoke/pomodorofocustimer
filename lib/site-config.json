@@ -1004,7 +1004,7 @@
             },
             {
               "do": "assert-text",
-              "contains": "Short break",
+              "contains": "SHORT BREAK",
               "target": "[data-phase-label]"
             },
             {

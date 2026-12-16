@@ -17,6 +17,7 @@ An owner decision that relays your words reads `- date · intent — owner's wor
 - 2026-12-11 · 番茄钟站点的首屏是一枚代码绘制的刻度表盘（深青绿底、番茄红刻度、奶油色主按钮），不请求任何图片或绘图密钥；手机上 Start 必须在首屏上半部，表盘 280px。 — why: 本工作区没有绘图密钥也没有官方媒体；首屏渲染实测手机上表盘过大把 Start 压到中线以下。 (from run_3813362f-4df-design)
 
 ## Open issues
+- 2026-12-16 · Acceptance sample one-session-lands-on-today (cycle-and-stats): [data-phase-label] renders through text-transform uppercase, so its expected values are "FOCUS" and "SHORT BREAK", with waits of 5000 ms then 60000 ms (a 1- — why: QA's sample read the rendered upper-case label and waited only 10 s, so the release check failed twice on a correct timer (run_3813362f memory entry, repaired 2026-12-13). (from run_dead2677-b09)
 - 2026-12-11 · Acceptance sample "one-session-lands-on-today" (pfocus=1, waits 10 s) expects a break after 10 s; a 1-minute focus needs 60 s, so the tool is correct and that ruler line is answered in self_review, not fixed. — why: Measured on the built site: Start with 1 min focus reads SHORT BREAK at 60.4 s with the session on today. (from run_f7fa8494-5f2)
 
 ## Lessons
