@@ -53,7 +53,7 @@
     {
       "id": "installed-app-or-browser-tab",
       "title": "When the installed app beats a tab, and when a tab is enough",
-      "body": "The installed app earns its icon in two situations. It is not an offline app: it runs on the live timer on this site, so it still needs a connection, and a plain browser tab does exactly the same job when that suits you.",
+      "body": "The installed app earns its icon in two situations. Outside them a plain browser tab does exactly the same job.",
       "items": [
         {
           "title": "Install it when",
