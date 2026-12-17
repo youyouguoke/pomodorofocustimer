@@ -317,12 +317,27 @@
       "navLabel": "5 minute timer",
       "lastModified": "2026-12-14",
       "canonical": "/5-minute-timer/"
+    },
+    {
+      "path": "/pomodoro-timer-app/",
+      "contentKey": "pomodoro-timer-app",
+      "role": "tool_adjacent",
+      "title": "Pomodoro Timer App – Install It on Your Phone or Computer",
+      "description": "Install the free pomodoro timer app on your phone or computer from the browser: no app store, no account, no ads. Steps for iPhone, Android and desktop.",
+      "index": true,
+      "navLabel": "App",
+      "lastModified": "2026-12-17",
+      "canonical": "/pomodoro-timer-app/"
     }
   ],
   "nav": [
     {
       "label": "Timer",
       "href": "/"
+    },
+    {
+      "label": "App",
+      "href": "/pomodoro-timer-app/"
     },
     {
       "label": "Pricing",
@@ -474,10 +489,10 @@
             }
           ]
         },
-          {
-            "type": "prose",
-            "source": "pomodoro-timer-for-studying"
-          },
+        {
+          "type": "prose",
+          "source": "pomodoro-timer-for-studying"
+        },
         {
           "type": "actions",
           "variant": "安静的收尾，只有一个回到表盘的动作 Start my session",
@@ -1476,6 +1491,10 @@
         {
           "label": "Pricing",
           "href": "/pricing/"
+        },
+        {
+          "label": "Timer App",
+          "href": "/pomodoro-timer-app/"
         },
         {
           "label": "Updates",
