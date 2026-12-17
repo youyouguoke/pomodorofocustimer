@@ -94,11 +94,11 @@
       "items": [
         {
           "title": "One small task",
-          "body": "A reply, a form, an order, a booking. Put the five minutes on it and it is done before the bell."
+          "body": "A reply, a form, an order, a booking. Start the clock and it is done before the bell."
         },
         {
           "title": "The start you were putting off",
-          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the 5 min timer makes it cheap."
+          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the countdown makes it cheap."
         },
         {
           "title": "A tidy-up",
@@ -106,14 +106,14 @@
         },
         {
           "title": "A daily minimum",
-          "body": "Five minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
+          "body": "A few minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
         }
       ]
     },
     {
       "id": "break-or-not",
       "title": "Break or not",
-      "body": "After a 5 minute timer, usually not: start the next five. After 25 minutes or more, take one. The rule that keeps the count honest is simple: a session counts as focus only if you would not mind a break at the end of it. If you would, the session is long enough to earn one."
+      "body": "After a short round, usually not: start the next one. After a long session, take one. The rule that keeps the count honest is simple: a session counts as focus only if you would not mind a break at the end of it. If you would, the session is long enough to earn one."
     },
     {
       "id": "how-long-a-break",

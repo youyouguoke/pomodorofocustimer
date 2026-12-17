@@ -18,7 +18,7 @@
     {
       "id": "what-is-the-pomodoro-technique",
       "title": "What is the pomodoro technique?",
-      "body": "The pomodoro technique is a way of turning a big or unpleasant task into small, timed units you can start without hesitating. Francesco Cirillo devised the pomodoro method as a student in the late 1980s, naming it after the tomato-shaped kitchen timer on his desk. Each unit is one pomodoro: 25 minutes of work on a single task, ended by the alarm and never by your feeling of being finished. A short break separates the units, and after four of them comes a longer break. That is the whole method; the sections below take it through a real working day, from an interruption at 10:40 to the question of whether 50/10 would suit you better."
+      "body": "The pomodoro technique is a way of turning a big or unpleasant task into small, timed units you can start without hesitating. Francesco Cirillo devised the pomodoro method as a student in the late 1980s, naming it after the tomato-shaped kitchen timer on his desk. Each unit is one pomodoro, a timed stretch of work on a single task. A short break separates the units, and after four of them comes a longer break. That is the whole method; the sections below take it through a real working day, from an interruption at 10:40 to the question of whether 50/10 would suit you better."
     },
     {
       "id": "how-long-is-one-pomodoro",
@@ -48,11 +48,11 @@
     {
       "id": "pomodoro-breaks",
       "title": "Pomodoro breaks: the short break",
-      "body": "Take a 5-minute break after every pomodoro: stand up, drink water and look away from the screen. Worked evening: the first pomodoro ends at 19:25, the break runs to 19:30 and the next one starts then, so four pomodoros cost 25 + 5 four times, which is 2 hours. The break belongs to the method, not to the result: a session that went badly still gets its 5 minutes.",
+      "body": "The short break comes after every pomodoro. Worked evening: the first pomodoro ends at 19:25, the break runs to 19:30 and the next one starts then, so four pomodoros cost 25 + 5 four times, which is 2 hours. The break belongs to the method, not to the result: a session that went badly still gets its 5 minutes.",
       "items": [
         {
           "title": "Leave the desk",
-          "body": "Take a 5-minute break. Stand up, drink water, look away from the screen. The break is part of the cycle, not a reward you may skip to get more done."
+          "body": "Stand up, drink water, look away from the screen. The break is part of the cycle, not a reward you may skip to get more done."
         },
         {
           "title": "Notes, not feeds",
@@ -79,7 +79,7 @@
         },
         {
           "title": "Put them where you need them",
-          "body": "Draft the first two paragraphs, not Work on the report. A vague task is the one you will avoid when the timer is running."
+          "body": "A plan you keep beats one that looks impressive, so put the long break before the part of the day you dread and use it for the messages and chores you noted during the sessions."
         }
       ]
     },
@@ -187,7 +187,7 @@
     },
     {
       "question": "Can I change the session length?",
-      "answer": "Yes, the focus, break and long-break durations are adjustable under More options on the timer, though the method itself is trained on 25 minutes. For a different rhythm altogether, see the [50/10 timer](/50-10-timer/)."
+      "answer": "Yes, the focus, break and long-break durations are adjustable under More options on the timer, though the method itself is trained on the classic length. For a different rhythm altogether, see the [50/10 timer](/50-10-timer/)."
     }
   ],
   "aliases": [
@@ -218,5 +218,5 @@
   ],
   "faqTitle": "Pomodoro technique questions",
   "closingTitle": "Try the pomodoro technique now",
-  "closingText": "The timer on the homepage starts at 25 minutes of focus, a 5-minute break and a long break every four rounds, exactly as the method prescribes. Pick one task and press Start."
+  "closingText": "The timer on the homepage starts with the classic lengths the sections above set out, exactly as the method prescribes. Pick one task and press Start."
 }

@@ -35,7 +35,7 @@
         },
         {
           "title": "Take the break",
-          "body": "Five minutes after a session, fifteen after every fourth one. Tick the task as done and it counts as one finished session."
+          "body": "The short break follows each session, a longer one after every fourth. Tick the task as done and it counts as one finished session."
         }
       ]
     },
@@ -279,11 +279,11 @@
         },
         {
           "title": "Deep work",
-          "body": "Set focus to 50 or 90 minutes and the break to 10, turn the automatic starts on, and leave the tab alone until the alarm."
+          "body": "Set one of the longer focus lengths from the table above, turn the automatic starts on, and leave the tab alone until the alarm."
         },
         {
           "title": "Chores",
-          "body": "A 15-minute session is enough to clear a desk or a sink. The alarm is the permission to stop."
+          "body": "The shortest session is enough to clear a desk or a sink. The alarm is the permission to stop."
         },
         {
           "title": "A 50/10 day",
@@ -298,23 +298,23 @@
       "items": [
         {
           "title": "Study preset: 25/5",
-          "body": "The default for reading, problem sets and essays: focus 25, a 5-minute break after each session, a 15-minute long break after four."
+          "body": "The default for reading, problem sets and essays, with a long break after four."
         },
         {
           "title": "Short sessions: 15/5",
-          "body": "[Recall and lists](/?focus=15&short=5&long=15&every=4#timer): vocabulary, formulas and flash cards fit one 15-minute focus."
+          "body": "[Recall and lists](/?focus=15&short=5&long=15&every=4#timer): vocabulary, formulas and flash cards fit one short focus session."
         },
         {
           "title": "Long sessions: 50/10",
-          "body": "[Proofs and chapters](/?focus=50&short=10&long=20&every=2#timer): 50 minutes of focus with a 10-minute break, a long break after two."
+          "body": "[Proofs and chapters](/?focus=50&short=10&long=20&every=2#timer): the longest session here, with a long break after two."
         },
         {
           "title": "In the short break",
-          "body": "Stand up and leave the desk for the 5 minutes: water, a stretch, a look out of the window. On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
+          "body": "Stand up and leave the desk for the whole break: water, a stretch, a look out of the window. On a longer break, say aloud what the last session covered. It is rest for the eyes and the best revision there is."
         },
         {
           "title": "In the long break",
-          "body": "Eat something and see daylight; after four sessions the timer gives a 15-minute break. Write the next task in the task bar before you press Start, so the next subject is waiting."
+          "body": "Eat something and see daylight; after four sessions the timer gives it. Write the next task in the task bar before you press Start, so the next subject is waiting."
         },
         {
           "title": "When the session ends",
