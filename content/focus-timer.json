@@ -70,7 +70,7 @@
         },
         {
           "title": "Break length",
-          "body": "Short break minutes, from 1 to 30, sets it. The usual pairing is a 5-minute break after up to 25 minutes of focus and a 10-minute break after 50."
+          "body": "Short break minutes, from 1 to 30, sets it. Choose a pairing from the break-length table below, or let the [50/10 timer](/50-10-timer/) set a long session's break for you."
         },
         {
           "title": "Longer breaks",
@@ -90,7 +90,7 @@
     {
       "id": "what-five-minutes-finishes",
       "title": "What five minutes can finish",
-      "body": "A 5 minute countdown is long enough for one whole small thing.",
+      "body": "A short countdown is long enough for one whole small thing.",
       "items": [
         {
           "title": "One small task",
