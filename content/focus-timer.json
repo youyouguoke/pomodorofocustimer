@@ -84,7 +84,7 @@
     },
     {
       "id": "difference-from-pomodoro",
-      "body": "The home page timer runs focus, short break and long break in turn and switches by itself. This page runs one countdown and adds a break only when you ask for one. Use it when the breaks are already in your calendar, when the session length changes every time, or when you want the simplest dial possible. The [50/10 page](/50-10-timer/) sets a 50-minute focus with a 10-minute break for you.",
+      "body": "The home page timer runs focus, short break and long break in turn and switches by itself. This page runs one countdown and adds a break only when you ask for one. Use it when the breaks are already in your calendar, when the session length changes every time, or when you want the simplest dial possible. The [50/10 page](/50-10-timer/) sets a 50-minute focus with a 10-minute break for you. The fixed 25-and-5 rounds this dial leaves optional come from Francesco Cirillo's official [Pomodoro Technique](https://www.pomodorotechnique.com/), which the home page timer runs for you.",
       "title": "Difference from the pomodoro cycle"
     },
     {

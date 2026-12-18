@@ -118,5 +118,39 @@
       "question": "Is installing the app free?",
       "answer": "Yes. Installing costs nothing, needs no account and shows no ads, the same as the timer in the browser."
     }
+  ],
+  "aliases": [
+    {
+      "id": "what-is-the-pomodoro-timer-app",
+      "sectionId": "what-changes-when-installed"
+    },
+    {
+      "id": "installed-app-or-browser-tab",
+      "sectionId": "what-changes-when-installed"
+    },
+    {
+      "id": "install-on-a-phone",
+      "sectionId": "install-iphone-safari"
+    },
+    {
+      "id": "install-on-a-computer",
+      "sectionId": "install-computer-window"
+    },
+    {
+      "id": "after-installing",
+      "sectionId": "first-minute-check"
+    },
+    {
+      "id": "start-now",
+      "sectionId": "first-minute-check"
+    },
+    {
+      "id": "what-runs-inside",
+      "sectionId": "notifications-and-alarm"
+    },
+    {
+      "id": "versus-paid-pomodoro-apps",
+      "sectionId": "app-questions"
+    }
   ]
 }
