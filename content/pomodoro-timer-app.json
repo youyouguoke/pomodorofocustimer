@@ -2,7 +2,7 @@
   "title": "Pomodoro Timer App – Install It on Your Phone or Computer",
   "description": "Install the free pomodoro timer app on your phone or computer from the browser: no app store, no account, no ads. Steps for iPhone, Android and desktop.",
   "h1": "Pomodoro Timer App: Install It on Your Phone or Computer",
-  "heroText": "The pomodoro timer app on this site is the online timer installed to your home screen straight from the browser. There is nothing to download from an app store: open the timer, add it to your home screen, and it opens like an app, with the dial and Start ready at 25/5.",
+  "heroText": "This page's tool is the online pomodoro timer itself: a 25/5 preset, ringtone and notifications, task list and a day-streak count. Add the pomodoro timer to your home screen from the browser, or run a session right here.",
   "ctas": [
     {
       "label": "Read how the method works",
@@ -11,88 +11,102 @@
   ],
   "sections": [
     {
-      "id": "what-is-the-pomodoro-timer-app",
-      "title": "What the pomodoro timer app is",
-      "body": "It is the [pomodoro timer](/) itself, installed to your phone or computer from the browser. The site serves a web app manifest with standalone display and icons, so the browser can place the timer on your home screen as its own app. No store account, no download queue, no update prompts: what runs is the same timer the [home page](/) invites you to add to your home screen.",
+      "id": "what-changes-when-installed",
+      "title": "What changes once it is installed: its own window, a home-screen icon, opening straight at 25/5",
+      "body": "Installed, the pomodoro timer app stops being one tab among many. The icon opens it in its own window with no address bar and no other tabs, the way a store app opens, and it opens on the dial itself: focus set to 25 minutes, break to 5, Start one tap away. Your focus and break lengths, task list and today's minutes are kept on your device, so what you closed is what reopens.",
       "items": [
         {
-          "title": "Installed from the browser, not a store",
-          "body": "You skip the app store entirely. The browser reads the site's web app manifest and adds an icon that opens the timer on its own."
+          "title": "A standalone window",
+          "body": "On a computer the icon lives in the taskbar or dock and opens the timer without the browser chrome around it."
         },
         {
-          "title": "The same engine as the page",
-          "body": "Nothing is re-downloaded or rebuilt: the icon opens the live timer this site already runs."
+          "title": "A home-screen icon",
+          "body": "On a phone the icon sits with your other apps and opens the timer full-screen."
+        },
+        {
+          "title": "Open, and 25/5 is ready",
+          "body": "No hunting for the tab: the dial is on screen with the default 25/5 lengths, or the lengths you last set."
         }
       ]
     },
     {
-      "id": "install-on-a-phone",
-      "title": "Install it on a phone",
-      "body": "Two taps' worth of menu, on either platform.",
+      "id": "install-iphone-safari",
+      "title": "iPhone (Safari): install it in three steps",
+      "body": "To add the pomodoro timer to your home screen on an iPhone or iPad, Safari does it in three steps.",
+      "steps": [
+        "Open this page in Safari (Safari is the browser that can add home-screen icons on iOS).",
+        "Tap the Share button — the square with an arrow pointing up.",
+        "Scroll to Add to Home Screen, check the name, and tap Add."
+      ]
+    },
+    {
+      "id": "install-android-chrome",
+      "title": "Android (Chrome): install it in three steps",
+      "body": "To add the pomodoro timer to your home screen on an Android phone, Chrome does it in three steps.",
+      "steps": [
+        "Open this page in Chrome.",
+        "Tap the three-dot menu at the top right.",
+        "Tap Add to Home screen, check the name, and tap Add (or Install)."
+      ]
+    },
+    {
+      "id": "install-computer-window",
+      "title": "Install it as a standalone window on your computer",
+      "body": "A pomodoro timer for Windows or macOS does not have to come from a store. In Chrome or Edge on this page, open the browser menu and choose Install (or Cast, save and share, then Create shortcut with Open as window ticked). The timer gets its own entry in the taskbar or dock and opens in a window of its own, with no tabs or address bar, exactly like a program you installed. Closing the window ends the app; your settings stay on the machine for next time."
+    },
+    {
+      "id": "first-minute-check",
+      "title": "Your first minute with it: run one 25/5 check",
+      "body": "One quick run from the icon tells you everything is in place: Start, 25 minutes of focus, then the alarm and a 5-minute break — the same [5 minute timer](/5-minute-timer/) short break this site runs on its own page. The timer is right here for the check; afterwards the icon takes you to the same dial.",
+      "steps": [
+        "Tap the icon. The dial opens showing 25:00 on focus and 5:00 on break.",
+        "Press Start. The count falls second by second, and the tab or window title keeps the minutes left.",
+        "Add a task under the dial so today's finished sessions and focus minutes are counted against something.",
+        "Press Pause or Reset to stop the check — nothing is saved against today until a session finishes."
+      ]
+    },
+    {
+      "id": "notifications-and-alarm",
+      "title": "Notifications and the alarm after installing: off by default, and how to turn them on",
+      "body": "Out of the box the pomodoro app asks for nothing: notifications are off until you turn them on, and the alarm is heard only where the timer is open. To be told when a focus or break ends while you work elsewhere, open More options under the dial and press Enable notifications. From then on a notification and the alarm you chose mark the end of every focus and every break; the tab or window title also keeps counting down from any other tab. If the system blocks or cannot show notifications, nothing is lost: the alarm still plays in the timer and the title still shows the time left.",
       "items": [
         {
-          "title": "On iPhone (Safari)",
-          "body": "Open the timer in Safari, tap Share, then Add to Home Screen, and confirm. The icon appears with your other apps."
+          "title": "Default: off",
+          "body": "No permission is requested on install or on load; the timer runs the alarm in its own window until you enable notifications."
         },
         {
-          "title": "On Android (Chrome)",
-          "body": "Open the timer in Chrome, tap the three-dot menu, then Add to Home screen, and confirm."
+          "title": "Turning them on",
+          "body": "More options, then Enable notifications — one press, and the browser asks you to allow them."
+        },
+        {
+          "title": "Turning them off again",
+          "body": "Withdraw the permission in the browser's site settings for this site, and the timer is back to alarm-only."
         }
       ]
     },
     {
-      "id": "install-on-a-computer",
-      "title": "Install it on a computer",
-      "body": "On a desktop browser, open the timer and choose Install or Install app: it appears in the address bar or in the browser's menu. The timer then opens in its own window from your taskbar or dock, like any other app on the machine."
+      "id": "remove-and-reinstall",
+      "title": "Remove the icon and install it again",
+      "body": "The icon is only a pointer to this page, so removing it costs nothing: no uninstaller, no leftover data in the app store's sense. On iPhone and iPad, touch and hold the icon, then tap Delete Bookmark (or Remove App, then Delete Bookmark). On Android, touch and hold the icon and drag it to Remove, or choose Uninstall for the installed app. On a computer, right-click the app in the taskbar or dock, or open the browser's extensions and apps page, and choose Uninstall. To install it again, open this page in the same browser and repeat the three steps for your device; your lengths and task list are kept on the device, so a reinstall picks up where you left off."
     },
     {
-      "id": "after-installing",
-      "title": "What it is like after installing",
-      "body": "The icon on your home screen opens the timer in its own window: no tabs, no address bar, no bookmarks bar. The dial is there and Start is ready at 25/5, so a session begins the moment you tap the icon, not after you have found the tab again."
-    },
-    {
-      "id": "installed-app-or-browser-tab",
-      "title": "When the installed app beats a tab, and when a tab is enough",
-      "body": "The installed app earns its icon in two situations. Outside them a plain browser tab does exactly the same job.",
+      "id": "app-questions",
+      "title": "Common questions: do you need an account, are there ads, how does it differ from store apps",
+      "body": "The short answers, for anyone comparing this pomodoro app with a store download.",
       "items": [
         {
-          "title": "Install it when",
-          "body": "You mean to return every day and want the timer one tap away, without opening the browser and digging through tabs first. The standalone window also removes the other tabs from view while you focus."
+          "title": "Do you need an account?",
+          "body": "No. The pomodoro timer app is free with no sign-up: open the page or the icon and start a session. Your settings, tasks and day counts stay on your own device."
         },
         {
-          "title": "A tab is enough when",
-          "body": "You are at your desk with the timer already open, or you only need an occasional session. The tab runs the identical timer; the icon saves steps, it does not add features."
+          "title": "Are there ads?",
+          "body": "No ads in the timer. The dial, the settings and the counts are the whole app; nothing interrupts a running session."
+        },
+        {
+          "title": "How does it differ from store apps?",
+          "body": "A store app is a download per device, often with an account and ads in the free tier, and updated through the store. This one installs from the browser in three steps, runs the same current version on every device you add it to, and updates by itself — there is never a new version to install."
         }
       ]
-    },
-    {
-      "id": "versus-paid-pomodoro-apps",
-      "title": "How it differs from paid pomodoro apps",
-      "body": "Store-bought pomodoro apps usually want money, an account, or both, and the free ones carry ads. This one is free, needs no account, and shows no ads: the timing itself is complete without signing up. If you ever pay for anything on this site, the [refund page](/refund/) explains how refunds work; the timer itself never asks."
-    },
-    {
-      "id": "what-runs-inside",
-      "title": "Every session runs on the live timer",
-      "body": "Installed or in a tab, every session runs on the live timer on this site: start and pause the dial, set focus and break lengths to the rhythm you want, and count today's sessions and focus minutes as they land. When a break is all you need, the [5 minute timer](/5-minute-timer/) runs it on its own.",
-      "items": [
-        {
-          "title": "Start and pause",
-          "body": "One press starts the session; the alarm ends it and moves you into the break."
-        },
-        {
-          "title": "Set the lengths",
-          "body": "Adjust focus and break lengths before you start, and the installed app keeps the settings."
-        },
-        {
-          "title": "See today's count",
-          "body": "Finished sessions and focus minutes add up under the dial, so the day's record is the same wherever you open the timer."
-        }
-      ]
-    },
-    {
-      "id": "start-now",
-      "title": "Start a session in the app",
-      "body": "Tap the icon, press Start on the dial, and the first pomodoro is running at 25/5."
     }
   ],
   "faq": [

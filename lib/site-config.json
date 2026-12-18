@@ -323,10 +323,10 @@
       "contentKey": "pomodoro-timer-app",
       "role": "tool_adjacent",
       "title": "Pomodoro Timer App – Install It on Your Phone or Computer",
-      "description": "Install the free pomodoro timer app on your phone or computer from the browser: no app store, no account, no ads. Steps for iPhone, Android and desktop.",
+      "description": "Add the pomodoro timer to your home screen or install it as a standalone window: a free pomodoro timer app for iPhone, Android, Windows and macOS. No app store, no account, no ads.",
       "index": true,
       "navLabel": "App",
-      "lastModified": "2026-12-17",
+      "lastModified": "2026-12-18",
       "canonical": "/pomodoro-timer-app/"
     }
   ],
