@@ -2,7 +2,7 @@
   "title": "Pomodoro Technique: Rules, Long Breaks, Interruptions and Daily Count",
   "description": "How the pomodoro technique works: its rules, how short and long breaks are arranged, what to do when interrupted, how many pomodoros to plan a day and the mistakes beginners make.",
   "h1": "The Pomodoro Technique, Rule by Rule",
-  "heroText": "The pomodoro method is one task, a 25-minute focus session, a short break, and a long break after four rounds. This page explains how the pomodoro technique works, rule by rule, and ends at a timer that already starts at 25/5.",
+  "heroText": "The pomodoro method is one task, one timed focus session, a short break, and a long break after four rounds. This page explains how the pomodoro technique works, rule by rule, and ends at a timer that already starts at 25/5.",
   "ctas": [
     {
       "label": "Start a 25/5 session",
@@ -23,11 +23,11 @@
     {
       "id": "how-long-is-one-pomodoro",
       "title": "How long is one pomodoro?",
-      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the counter under the dial adds one session, whatever got done. Those 25 minutes are the unit, so a pomodoro is never split: it counts as one or it does not count.",
+      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the counter under the dial adds one session, whatever got done. Those timed stretches are the unit, so a pomodoro is never split: it counts as one or it does not count.",
       "items": [
         {
           "title": "The unit is time, not the task",
-          "body": "A task takes as many pomodoros as it takes. You are never trying to finish inside 25 minutes, only to work on one thing for 25 minutes."
+          "body": "A task takes as many pomodoros as it takes. You are never trying to finish inside the session, only to stay on one thing until the alarm rings."
         },
         {
           "title": "One pomodoro, one task",
@@ -67,7 +67,7 @@
     {
       "id": "how-many-pomodoros-before-a-long-break",
       "title": "How many pomodoros before a long break?",
-      "body": "Take a long break of 15 to 30 minutes after 4 pomodoros. Worked evening: start at 19:00 and each round of 25 minutes focus plus 5 minutes break takes 30, so 4 rounds is 4 x 30 = 120 minutes and the long break starts at 21:00 (19:00 to 19:25, 19:30 to 19:55, 20:00 to 20:25, 20:30 to 20:55). With a 15-minute long break the fifth pomodoro starts at 21:15, with 30 minutes at 21:30.",
+      "body": "Take a long break of 15 to 30 minutes after 4 pomodoros. Worked evening: start at 19:00 and each round — one pomodoro plus its 5-minute break — takes 30, so 4 rounds is 4 x 30 = 120 minutes and the long break starts at 21:00 (19:00 to 19:25, 19:30 to 19:55, 20:00 to 20:25, 20:30 to 20:55). With a 15-minute long break the fifth pomodoro starts at 21:15, with 30 minutes at 21:30.",
       "items": [
         {
           "title": "Count sessions, not tasks",
