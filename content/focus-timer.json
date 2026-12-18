@@ -88,29 +88,6 @@
       "title": "Difference from the pomodoro cycle"
     },
     {
-      "id": "what-five-minutes-finishes",
-      "title": "What five minutes can finish",
-      "body": "A short countdown is long enough for one whole small thing.",
-      "items": [
-        {
-          "title": "One small task",
-          "body": "A reply, a form, an order, a booking. Start the clock and it is done before the bell."
-        },
-        {
-          "title": "The start you were putting off",
-          "body": "Open the file, write one sentence, do the first question. Starting is the hard half; the countdown makes it cheap."
-        },
-        {
-          "title": "A tidy-up",
-          "body": "Inbox to zero, desk cleared, notes filed."
-        },
-        {
-          "title": "A daily minimum",
-          "body": "A few minutes of vocabulary, scales or stretching every day adds up when a long session never happens."
-        }
-      ]
-    },
-    {
       "id": "break-or-not",
       "title": "Break or not",
       "body": "After a short round, usually not: start the next one. After a long session, take one. The rule that keeps the count honest is simple: a session counts as focus only if you would not mind a break at the end of it. If you would, the session is long enough to earn one."
@@ -164,7 +141,7 @@
     },
     {
       "id": "choosing-a-length",
-      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session. The focus timer keeps the last length you ran, so a round you repeat daily needs no setting again.",
+      "body": "One to 120 minutes. Use the length of the job: 45 minutes for a practice run, 20 for a tidy-up, 90 for a writing block. If you cannot decide, start with 25 and change it after the first session. Five minutes is long enough to finish one whole small thing: a reply or a form, the start you were putting off, or the day's few minutes of vocabulary or stretching — the [5 minute timer](/5-minute-timer/) has that length ready-made. The focus timer keeps the last length you ran, so a round you repeat daily needs no setting again.",
       "title": "Choosing a length"
     },
     {
@@ -261,49 +238,6 @@
               "No session",
               "0 sessions",
               "The streak is not kept"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "five-minute-timer",
-      "title": "The 5 minute timer",
-      "body": "For a 5 minute timer, type 5 into Focus minutes, or open the ready-made [5 minute countdown](/focus-timer/?focus=5&short=5#timer). The dial loads with five minutes on it and the 5 min timer starts when you press Start. Nothing else needs setting.",
-      "items": [
-        {
-          "title": "A 5 minute timer to begin",
-          "body": "Five minutes is short enough that starting costs nothing. Give the job you were avoiding five minutes; most of the time you keep going."
-        },
-        {
-          "title": "A 5 min timer between tasks",
-          "body": "Use it as a bridge: five minutes to clear the desk, close the old tabs and open the next file before a long session."
-        },
-        {
-          "title": "A five minute timer as a break",
-          "body": "After a 25-minute session a 5-minute break is the classic length. Start it by hand here, or let Start breaks automatically do it."
-        }
-      ],
-      "table": {
-        "caption": "Two ways to set it",
-        "columns": [
-          "Where",
-          "What you do",
-          "What you get"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Focus minutes",
-              "Type 5",
-              "The dial loads with that length and starts when you press Start"
-            ]
-          },
-          {
-            "cells": [
-              "The ready-made link",
-              "Open the [5 minute countdown](/focus-timer/?focus=5&short=5#timer)",
-              "The same length, already set"
             ]
           }
         ]
