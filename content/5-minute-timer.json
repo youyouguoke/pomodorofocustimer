@@ -2,7 +2,7 @@
   "title": "5 Minute Timer – Free Countdown for Breaks and Quick Tasks",
   "description": "Set a free 5 minute countdown for pomodoro short breaks, quick task sprints or a breather. Runs in your browser on phone and desktop, no download or account.",
   "h1": "5 Minute Timer",
-  "heroText": "The timer at the top of this page is set to 5 minutes. Press Start and the countdown runs right here in your browser, on phone or desktop, with an alarm when it ends. No download, no account.",
+  "heroText": "The timer below is already set to 5 minutes — press Start, and the alarm rings when it ends. No download, no account.",
   "ctas": [
     {
       "label": "Read how the pomodoro technique fits around short breaks",
@@ -11,89 +11,45 @@
   ],
   "sections": [
     {
-      "id": "what-a-5-minute-timer-is-for",
-      "title": "What a 5 minute timer is for",
-      "body": "Five minutes is the smallest useful unit of a working day: long enough to rest or finish something small, short enough that you will actually start it.",
+      "id": "one-small-thing",
+      "title": "One small thing 5 minutes is good for",
+      "body": "Five minutes is the smallest useful unit of a working day: long enough to finish or reset something small, short enough that you will actually start it.",
       "items": [
         {
-          "title": "A short break between focus sessions",
-          "body": "Stand up, stretch, refill your glass and look away from the screen before the next pomodoro begins."
+          "title": "Steep the tea properly",
+          "body": "Green tea wants three to five minutes. Start the countdown, put the kettle work down and do something else; the alarm says the tea is ready, not your memory."
         },
         {
-          "title": "A quick task sprint",
-          "body": "Clear the inbox to zero, draft one reply, or tidy the desk: many small jobs fit inside five minutes if a clock is running."
+          "title": "Clear one small backlog",
+          "body": "Reply to the two messages you keep postponing, or file the papers on the corner of the desk. A running clock turns a chore you dodge into a sprint with an end."
         },
         {
-          "title": "A tea steep or a tidy-up",
-          "body": "Set the timer and forget about watching the clock; the alarm tells you the tea is ready or the tidying is done."
+          "title": "Reset your body between calls",
+          "body": "Stand up, roll your shoulders, look out of the window and drink some water. Five minutes of that before the next meeting, and you arrive without carrying the last one with you."
         },
         {
-          "title": "A breather before the next meeting",
-          "body": "Five quiet minutes before a call is enough to close the last task and arrive without carrying it with you."
+          "title": "Close the last task cleanly",
+          "body": "Spend the five minutes writing down where you stopped and the one next step. The next session then starts in seconds instead of ten minutes of re-reading."
         }
       ]
     },
     {
-      "id": "how-to-set-it-to-5-minutes",
-      "title": "How to set this timer to 5 minutes",
-      "body": "It takes two taps.",
-      "items": [
-        {
-          "title": "Step 1: set the minutes to 5",
-          "body": "On the timer above, set Focus or Short break minutes to 5. This page already opens with the countdown at 5 minutes."
-        },
-        {
-          "title": "Step 2: press Start",
-          "body": "The countdown begins immediately. It runs in your browser, so it works the same on phone and desktop with no download or account. To reach it in one tap, the [pomodoro timer app](/pomodoro-timer-app/) is this timer added to your home screen."
-        },
-        {
-          "title": "Step 3: hear the alarm",
-          "body": "When the 5 minutes are up, the alarm sounds and the timer is ready for the next round whenever you are."
-        }
-      ]
-    },
-    {
-      "id": "short-breaks-and-the-pomodoro-technique",
-      "title": "Five-minute breaks in the pomodoro technique",
-      "body": "A short break of about five minutes is built into the pomodoro technique itself: 25 minutes of focus, then a 5 minute break, with a longer break after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
-    },
-    {
-      "id": "variants",
-      "title": "Three ways to run 5 minutes",
-      "body": "The same countdown covers a few different needs.",
-      "items": [
-        {
-          "title": "5 minute countdown for breaks",
-          "body": "Leave Focus at 25 minutes and Short break at 5, and the timer gives you the break automatically after each focus session."
-        },
-        {
-          "title": "5 minute countdown for a quick task",
-          "body": "Set Focus to 5 and use a single round as a sprint for one small job you keep postponing."
-        },
-        {
-          "title": "Repeating 5 minute intervals",
-          "body": "With Short break at 5 and a long break every few rounds, the timer keeps cycling break and focus until you stop it. For a slower rhythm, the [50/10 timer](/50-10-timer/) pairs 50-minute focus with a 10-minute break."
-        }
-      ]
-    },
-    {
-      "id": "start-now",
-      "title": "Start your 5 minutes",
-      "body": "The timer above is already set. Press Start, let the alarm decide when the five minutes are over, and come back to the next task rested."
+      "id": "five-minutes-and-25-5",
+      "title": "5 minutes and the 25/5 short break",
+      "body": "In the pomodoro technique, 5 minutes is the short break that follows every 25-minute focus session — you can read how the rounds are arranged in the [pomodoro technique guide](/pomodoro-technique/), or run the rhythm yourself on the site's [pomodoro timer](/), which switches to this same 5-minute countdown after each focus session."
     }
   ],
   "faq": [
     {
-      "question": "Is 5 minutes enough for a break?",
-      "answer": "For a short break between focus sessions, yes: it is enough to stand up, move and look away from the screen, and short enough that the task is still fresh when you return. Deeper tiredness is what the longer break after several rounds is for."
+      "question": "Can I use 5 minutes as the focus session instead of a break?",
+      "answer": "Yes. Set Focus to 5 in Settings and the timer runs it as a real session: it is logged on the counter like any other, which makes it a good sprint for one small job you keep postponing."
     },
     {
-      "question": "Should the break be on a timer too?",
-      "answer": "Yes. An untimed break tends to stretch, and one filled with feeds or messages does not end on its own. A timed break ends on schedule and hands you back to the next session."
-    },
-    {
-      "question": "Does the timer work with the screen off?",
-      "answer": "The countdown and the alarm are designed to keep running when your phone's screen is off or another tab is in front, so you can put the device down during the break."
+      "question": "Can I run 5 minute intervals back to back?",
+      "answer": "You can. Leave Short break at 5 and the timer cycles focus and 5-minute breaks for as long as you keep it running, or simply press Start again after each alarm for a single countdown at a time."
     }
-  ]
+  ],
+  "faqTitle": "Only on this page: questions about the 5 minute timer",
+  "closingTitle": "Back to the timer for another round",
+  "closingText": "Nothing to set up: the timer at the top of this page is already preset to 5 minutes. Press Start, and the alarm rings by itself when the five minutes are over. For full 25/5 rounds with long breaks and a session log, open the [pomodoro timer app](/pomodoro-timer-app/)."
 }

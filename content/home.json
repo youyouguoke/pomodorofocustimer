@@ -2,11 +2,11 @@
   "title": "Pomodoro Timer App – Free, No Download, No Account",
   "description": "A free pomodoro timer app that runs in your browser: nothing to download, no account, no ads. Set focus and break lengths, get a reminder when each ends, and see today's focus minutes on any phone or desktop.",
   "h1": "Free Pomodoro Timer App",
-  "heroText": "This pomodoro timer app opens in the tab you already have. Set focus and breaks from 1 to 120 minutes, press Start, and get a reminder when each ends. No download, no account, no ads.",
+  "heroText": "Press Start for a 25/5 round: 25 minutes of focus, then a 5 minute break. No download, no account.",
   "ctas": [
     {
-      "label": "Start my session",
-      "href": "/",
+      "label": "Press Start",
+      "href": "#timer",
       "primary": true
     },
     {
@@ -16,6 +16,39 @@
     }
   ],
   "sections": [
+    {
+      "id": "what-is-pomodoro-timer",
+      "title": "What is a pomodoro timer?",
+      "body": "A pomodoro timer alternates a 25-minute focus session with a 5-minute break, and adds a longer break after every fourth round. The pattern comes from Francesco Cirillo's study method from the late 1980s, named after his tomato-shaped kitchen timer. You pick one task, start the timer, work until the alarm, and rest until the break ends — this page's timer above is set to 25/5 already."
+    },
+    {
+      "id": "a-real-day",
+      "title": "A real working day in four rounds",
+      "body": "Four 25/5 rounds, on the clock, in one morning. The long break lands after the fourth session, before the deep work of the afternoon.",
+      "table": {
+        "caption": "Four 25/5 rounds in one working day",
+        "columns": [
+          "Round",
+          "Clock time",
+          "What happens"
+        ],
+        "rows": [
+          { "cells": ["Session 1", "09:00–09:25", "25 minutes of focus: draft the report outline."] },
+          { "cells": ["Short break", "09:25–09:30", "5 minutes away from the desk."] },
+          { "cells": ["Session 2", "09:30–09:55", "25 minutes: fill in section one."] },
+          { "cells": ["Short break", "09:55–10:00", "5 minutes: water, window, no screen."] },
+          { "cells": ["Session 3", "10:00–10:25", "25 minutes: section two."] },
+          { "cells": ["Short break", "10:25–10:30", "5 minutes."] },
+          { "cells": ["Session 4", "10:30–10:55", "25 minutes: review and send."] },
+          { "cells": ["Long break", "10:55–11:15", "20 minutes off before the next block."] }
+        ]
+      }
+    },
+    {
+      "id": "why-25-5",
+      "title": "Why 25/5 and not some other length?",
+      "body": "Twenty-five minutes is short enough that starting feels easy and long enough to make real progress, and the fixed alarm takes the decision to stop off your shoulders. The rules behind the rhythm — how short and long breaks are arranged, what counts as a finished pomodoro, when to move to 50/10 — are spelled out in the [pomodoro technique guide](/pomodoro-technique/)."
+    },
     {
       "id": "how-it-works",
       "title": "The timer is right here: start a 25-minute session",
@@ -196,11 +229,6 @@
           }
         ]
       }
-    },
-    {
-      "id": "what-is-the-pomodoro-technique",
-      "title": "What the Pomodoro Technique is",
-      "body": "The Pomodoro Technique is a way of working that Francesco Cirillo worked out as a student in the late 1980s, when he committed to short stretches of study with a tomato-shaped kitchen timer ([Francesco Cirillo](https://www.pomodorotechnique.com/)). Pomodoro is the Italian word for tomato, so a tomato timer is the same thing by another name. If you want every rule spelled out, read our guide to the [pomodoro technique](/pomodoro-technique/)."
     },
     {
       "id": "why-it-helps-you-start",
@@ -456,18 +484,12 @@
           }
         ]
       }
-    },
-    {
-      "id": "start-now",
-      "title": "Start a focus session now",
-      "body": "Your lengths, task list and today's minutes stay in this browser, so the next session starts where this one ended. The [single focus timer](/focus-timer/) counts one session without breaks."
     }
   ],
+  "faqTitle": "Home-page questions the technique page does not answer",
+  "closingTitle": "Back to the timer for round one",
+  "closingText": "Read the answer above, then press Start in the first screen: a 25/5 round runs with no sign-up, and the alarm tells you when the session and the break end.",
   "faq": [
-    {
-      "question": "Why is one pomodoro 25 minutes long?",
-      "answer": "Cirillo's kitchen timer set the length, and it has lasted because it is a compromise. It is long enough to make real progress on a task and short enough that committing to it feels easy. The fixed end also gives the work a small deadline, which keeps you from drifting off."
-    },
     {
       "question": "Does the timer keep running when I switch tabs or lock my phone?",
       "answer": "Yes. The countdown follows your device's clock, so the alarm and the notification still arrive on time while the tab is in the background. Sessions already on your record stay there either way."
@@ -475,18 +497,6 @@
     {
       "question": "Will I hear the alarm if my phone is on silent?",
       "answer": "No. A muted phone or laptop stays muted, and no web page can override that. If you rely on sound, turn the ringer on before you start, or allow notifications so the end of the session still shows on screen."
-    },
-    {
-      "question": "How many sessions should I do in a day?",
-      "answer": "There is no required number. People who work this way for a whole day often reach about eight sessions, which fills a working day once breaks are taken out. Set a goal you can keep for a week, then adjust it."
-    },
-    {
-      "question": "Do I have to stop when the alarm rings if I am in flow?",
-      "answer": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
-    },
-    {
-      "question": "Is 25 minutes too short for hard study?",
-      "answer": "No, if one session has one named task. Write the five questions or the four pages in the task bar and work only on them. A subject that needs a longer run, such as one hard proof, takes 45 or 50 minutes in Settings."
     },
     {
       "question": "Can I use the study timer on my phone?",
@@ -577,14 +587,6 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Why is one pomodoro 25 minutes long?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Cirillo's kitchen timer set the length, and it has lasted because it is a compromise. It is long enough to make real progress on a task and short enough that committing to it feels easy. The fixed end also gives the work a small deadline, which keeps you from drifting off."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Does the timer keep running when I switch tabs or lock my phone?",
             "acceptedAnswer": {
               "@type": "Answer",
@@ -601,26 +603,26 @@
           },
           {
             "@type": "Question",
-            "name": "How many sessions should I do in a day?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "There is no required number. People who work this way for a whole day often reach about eight sessions, which fills a working day once breaks are taken out. Set a goal you can keep for a week, then adjust it."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Do I have to stop when the alarm rings if I am in flow?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
-            }
-          },
-          {
-            "@type": "Question",
             "name": "Is there a pomodoro timer app to install?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "No, and that is the point. This pomodoro app runs in the browser, so there is nothing to download. To open it like an app, use Add to Home Screen on a phone or Install in the browser menu on a computer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the study timer on my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The same timer works in the phone's browser: press Start, lock the screen if you like, and the alarm still rings when the 25 minutes are up, because the countdown follows the device's clock."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I keep count of what I have studied?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Tick the task as done when a session ends: the counter under the dial and today's record add one finished session and its focus minutes, kept on your device."
             }
           },
           {
