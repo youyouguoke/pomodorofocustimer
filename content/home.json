@@ -1,12 +1,12 @@
 {
-  "title": "Pomodoro Timer App – Free, No Download, No Account",
-  "description": "A free pomodoro timer app that runs in your browser: nothing to download, no account, no ads. Set focus and break lengths, get a reminder when each ends, and see today's focus minutes on any phone or desktop.",
-  "h1": "Free Pomodoro Timer App",
-  "heroText": "This pomodoro timer app opens in the tab you already have. Set focus and breaks from 1 to 120 minutes, press Start, and get a reminder when each ends. No download, no account, no ads.",
+  "title": "Pomodoro Timer – Free Online Pomodoro Timer",
+  "description": "A free online pomodoro timer that runs in your browser: nothing to download, no account, no ads. Start a 25/5 round, set focus and break lengths, get a reminder when each ends, and see today's focus minutes on any phone or desktop.",
+  "h1": "Free Online Pomodoro Timer",
+  "heroText": "This site's web pomodoro timer: start 25/5 in one screen, with custom lengths from 1 to 120 minutes, reminder sound and notifications, a task list, ambient sound, and add to your phone's home screen.",
   "ctas": [
     {
-      "label": "Start my session",
-      "href": "/",
+      "label": "Start a 25-minute round",
+      "href": "#timer",
       "primary": true
     },
     {
@@ -41,22 +41,8 @@
     },
     {
       "id": "add-to-home-screen",
-      "title": "Add it to your phone's home screen and open it like an app",
-      "body": "This pomodoro app is a web page, so it installs the way a bookmark does and takes no storage worth counting. Once the icon is on your home screen, the focus timer app opens on the timer by itself, with your lengths, task list and today's minutes as you left them.",
-      "items": [
-        {
-          "title": "On iPhone and iPad",
-          "body": "Open the page in Safari, tap Share, then Add to Home Screen."
-        },
-        {
-          "title": "On Android",
-          "body": "Open the page in Chrome, tap the three-dot menu, then Add to Home screen."
-        },
-        {
-          "title": "On a computer",
-          "body": "In Chrome or Edge open the browser menu and choose Install or Cast, save and share, then Create shortcut, with Open as window ticked."
-        }
-      ]
+      "title": "Add it to your phone's home screen",
+      "body": "One sentence is all it takes: the timer is a web page, so your browser's Add to Home Screen (iPhone: Safari, Share; Android: Chrome, three-dot menu) puts an icon on your home screen that opens straight on the dial. The [pomodoro timer app](/pomodoro-timer-app/) page has every step for iPhone, Android and desktop."
     },
     {
       "id": "turn-on-reminders",
@@ -106,52 +92,8 @@
     },
     {
       "id": "versus-app-store-timers",
-      "title": "Compared with the pomodoro apps in the app stores: no account, no ads",
-      "body": "A store download is not the only way to get a pomodoro timer application. This one runs where you already are, on whatever device you hold, and asks for nothing first. A browser pomodoro timer also updates by itself: there is no new version to install when a setting is added.",
-      "table": {
-        "columns": [
-          "",
-          "This browser timer",
-          "A store app"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Account",
-              "None",
-              "Often required"
-            ]
-          },
-          {
-            "cells": [
-              "Ads",
-              "None",
-              "Common in free apps"
-            ]
-          },
-          {
-            "cells": [
-              "Install",
-              "None: it opens in the tab",
-              "A download for each device"
-            ]
-          },
-          {
-            "cells": [
-              "Works on",
-              "Any phone, tablet or computer",
-              "The systems it was built for"
-            ]
-          },
-          {
-            "cells": [
-              "Updates",
-              "Always the current page",
-              "Through the store"
-            ]
-          }
-        ]
-      }
+      "title": "Compared with the pomodoro apps in the app stores",
+      "body": "The one-line conclusion: against a store app, this browser timer needs no download and no account, shows no ads and always runs the current version — the [point-by-point comparison](/pomodoro-timer-app/) with store apps is on the app page."
     },
     {
       "id": "settings-and-limits",
@@ -495,14 +437,6 @@
     {
       "question": "How do I keep count of what I have studied?",
       "answer": "Type each piece of work in the task bar above the dial. Each finished session is added to that task, and the page shows today's sessions and minutes on your device."
-    },
-    {
-      "question": "Is there a pomodoro timer app to install?",
-      "answer": "No, and that is the point. This pomodoro app runs in the browser, so there is nothing to download. To open it like an app, use Add to Home Screen on a phone or Install in the browser menu on a computer."
-    },
-    {
-      "question": "Does the pomodoro timer application work offline?",
-      "answer": "Once the page is open the countdown, the alarm and the session counts run on your device. Reopening it later needs a connection, as any web page does."
     }
   ],
   "schema": {
@@ -613,22 +547,6 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "The method says stop, and the break counts as part of the work. If you are in the middle of a sentence, finish that thought, but still step away. If longer stretches genuinely suit the task, run longer sessions instead of skipping breaks."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is there a pomodoro timer app to install?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No, and that is the point. This pomodoro app runs in the browser, so there is nothing to download. To open it like an app, use Add to Home Screen on a phone or Install in the browser menu on a computer."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does the pomodoro timer application work offline?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Once the page is open the countdown, the alarm and the session counts run on your device. Reopening it later needs a connection, as any web page does."
             }
           }
         ]

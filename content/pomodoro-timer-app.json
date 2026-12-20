@@ -117,6 +117,10 @@
     {
       "question": "Is installing the app free?",
       "answer": "Yes. Installing costs nothing, needs no account and shows no ads, the same as the timer in the browser."
+    },
+    {
+      "question": "How do I install it without an app store?",
+      "answer": "There is no store download: the app installs straight from the browser. iPhone: Safari, Share, Add to Home Screen. Android: Chrome, three-dot menu, Add to Home screen. Computer: the install icon in the address bar. The steps above walk through each one."
     }
   ],
   "aliases": [
