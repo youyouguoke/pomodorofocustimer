@@ -47,48 +47,7 @@
     {
       "id": "turn-on-reminders",
       "title": "Turn on reminders and catch the end of every focus and break",
-      "body": "A timer you have to watch is not doing its job. Press Enable notifications under More options and this pomodoro timer application tells you when the session ends and when the break is over, even while you work in another window. The tab title keeps counting down from any other tab, and the alarm plays either way.",
-      "items": [
-        {
-          "title": "Focus over. Take a break.",
-          "body": "A notification and the alarm you chose end every session."
-        },
-        {
-          "title": "Break over. Back to focus.",
-          "body": "The same notification brings you back when the break runs out."
-        },
-        {
-          "title": "Blocked or unavailable",
-          "body": "The alarm still plays in the tab, and the tab title still shows the time left."
-        }
-      ],
-      "table": {
-        "caption": "Where each reminder appears",
-        "columns": [
-          "Moment",
-          "What the timer does"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Focus over. Take a break.",
-              "A notification and the alarm you chose end every session."
-            ]
-          },
-          {
-            "cells": [
-              "Break over. Back to focus.",
-              "The same notification brings you back when the break runs out."
-            ]
-          },
-          {
-            "cells": [
-              "Blocked or unavailable",
-              "The alarm still plays in the tab, and the tab title still shows the time left."
-            ]
-          }
-        ]
-      }
+      "body": "One press turns them on: under More options press Enable notifications and the timer tells you when focus and break end even in another window — the [reminders after installing](/pomodoro-timer-app/) are explained step by step on the app page."
     },
     {
       "id": "versus-app-store-timers",
