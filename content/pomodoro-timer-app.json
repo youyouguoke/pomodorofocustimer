@@ -42,7 +42,7 @@
     {
       "id": "install-android-chrome",
       "title": "Android (Chrome): install it in three steps",
-      "body": "To add the pomodoro timer to your home screen on an Android phone, Chrome does it in three steps.",
+      "body": "If the menu shows Install rather than Add to Home screen, the timer is already on your phone — pick Install to turn it into a standalone app window with its own task-switcher entry. The option sits at the same spot in Chrome, Edge and other Chromium browsers on Android, but Firefox hides it behind Share instead.",
       "steps": [
         "Open this page in Chrome.",
         "Tap the three-dot menu at the top right.",
