@@ -35,7 +35,7 @@
         },
         {
           "title": "Record what you finished",
-          "body": "Each finished session lands on today in the session log, so at the end of the evening you count what you did, not what you meant to do."
+          "body": "At the end of the evening you count what you did, not what you meant to do."
         }
       ],
       "steps": [
@@ -67,7 +67,7 @@
     {
       "id": "how-many-pomodoros-before-a-long-break",
       "title": "How many pomodoros before a long break?",
-      "body": "Take a long break of 15 to 30 minutes after 4 pomodoros. Worked evening: start at 19:00 and each round — one pomodoro plus its 5-minute break — takes 30, so 4 rounds is 4 x 30 = 120 minutes and the long break starts at 21:00 (19:00 to 19:25, 19:30 to 19:55, 20:00 to 20:25, 20:30 to 20:55). With a 15-minute long break the fifth pomodoro starts at 21:15, with 30 minutes at 21:30.",
+      "body": "Take a long break of 15 to 30 minutes after 4 pomodoros. Worked evening: start at 19:00 and each round — one pomodoro plus its short break — takes 30, so 4 rounds is 4 x 30 = 120 minutes and the long break starts at 21:00 (19:00 to 19:25, 19:30 to 19:55, 20:00 to 20:25, 20:30 to 20:55). With a 15-minute long break the fifth pomodoro starts at 21:15, with 30 minutes at 21:30.",
       "items": [
         {
           "title": "Count sessions, not tasks",
@@ -75,7 +75,7 @@
         },
         {
           "title": "The long break is the reward",
-          "body": "Some people work better with the long break after two sessions, some after six. Under More options on the timer, set Focus, Short break, Long break and Long break every to the numbers that suit you. If you only need the short break by itself, the [5 minute timer](/5-minute-timer/) runs it on its own."
+          "body": "Some people work better with the long break after two sessions, some after six. Under More options on the timer, set Focus, Short break, Long break and Long break every to the numbers that suit you. If you only need the short break by itself, the [short-break timer](/5-minute-timer/) runs it on its own."
         },
         {
           "title": "Put them where you need them",
