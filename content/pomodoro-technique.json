@@ -23,7 +23,7 @@
     {
       "id": "how-long-is-one-pomodoro",
       "title": "How long is one pomodoro?",
-      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the counter under the dial adds one session, whatever got done. Those timed stretches are the unit, so a pomodoro is never split: it counts as one or it does not count.",
+      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the session is banked, whatever got done. Those timed stretches are the unit, so a pomodoro is never split: it counts as one or it does not count.",
       "items": [
         {
           "title": "The unit is time, not the task",
@@ -35,12 +35,12 @@
         },
         {
           "title": "Record what you finished",
-          "body": "Each finished session lands on the counter under the dial and on today in the session log, so at the end of the evening you count what you did, not what you meant to do."
+          "body": "Each finished session lands on today in the session log, so at the end of the evening you count what you did, not what you meant to do."
         }
       ],
       "steps": [
         "19:00: write the one task in the task bar and press Start.",
-        "19:25: the alarm ends the pomodoro; the counter adds one session and a 5-minute break begins.",
+        "19:25: the alarm ends the pomodoro; one session is banked and the short break begins.",
         "19:30: back at the desk for the second pomodoro on the same task or the next one.",
         "21:00: after 4 pomodoros the long break arrives (the sums are in the next sections)."
       ]
@@ -48,7 +48,7 @@
     {
       "id": "pomodoro-breaks",
       "title": "Pomodoro breaks: the short break",
-      "body": "The short break comes after every pomodoro. Worked evening: the first pomodoro ends at 19:25, the break runs to 19:30 and the next one starts then, so four pomodoros cost 25 + 5 four times, which is 2 hours. The break belongs to the method, not to the result: a session that went badly still gets its 5 minutes.",
+      "body": "The short break comes after every pomodoro. Worked evening: the first pomodoro ends at 19:25, the break runs to 19:30 and the next one starts then, so four pomodoros cost 25 + 5 four times, which is 2 hours. The break belongs to the method, not to the result: a session that went badly still gets its full short break.",
       "items": [
         {
           "title": "Leave the desk",
@@ -98,7 +98,7 @@
         },
         {
           "title": "Change the lengths",
-          "body": "Both rhythms run on the [pomodoro timer](/) with its Settings, and the [50/10 timer](/50-10-timer/) starts on the long one; when only the break is missing, the [5 minute timer](/5-minute-timer/) runs it alone."
+          "body": "Both rhythms run on the [pomodoro timer](/) with its Settings, and the [50/10 timer](/50-10-timer/) starts on the long one."
         }
       ]
     },
