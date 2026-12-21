@@ -52,6 +52,10 @@ const primary = {
   statSessions: "sessions",
   statMinutes: "focus minutes",
   statStreak: "day streak",
+  statGoal: "{done}/{goal} goal",
+  statGoalMet: "Goal met",
+  optGoal: "Daily focus goal",
+  optGoalUnit: "sessions",
   // options
   moreOptions: "More options",
   optFocus: "Focus minutes",

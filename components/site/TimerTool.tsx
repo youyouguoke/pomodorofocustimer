@@ -8,6 +8,7 @@ import {
   DEFAULTS, SETTINGS_KEY, TOTAL_TICKS, dayKey, formatClock, formatRemaining, loadLocal, loadStats, minutesFor, nextPhase,
   recordSession, saveLocal, saveStats, settingsFromParams, settingsToParams, spentTicks, statsForToday,
   type DayStats, type Phase, type Settings, type Task, type TimerStatus,
+  clampGoal,
 } from "@/lib/pomodoro-engine";
 import { audioCtx, playAlarm, startAmbient, type AlarmKind, type AmbientKind } from "@/lib/timer-sound";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
@@ -42,7 +43,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const [remaining, setRemaining] = useState(minutesFor(settings, phase) * 60_000);
   const [tasks, setTasks] = useState<Task[]>(() => (typeof window === "undefined" ? [] : loadLocal().tasks));
   const [activeTask, setActiveTask] = useState("");
-  const [stats, setStats] = useState<DayStats>(() => (typeof window === "undefined" ? { day: "", sessions: 0, minutes: 0, streak: 0 } : loadStats()));
+  const [stats, setStats] = useState<DayStats>(() => (typeof window === "undefined" ? { day: "", sessions: 0, minutes: 0, streak: 0, goal: 4 } : loadStats()));
   const [ambient, setAmbient] = useState<AmbientKind[]>([]);
   const [error, setError] = useState("");
   const [notifyStatus, setNotifyStatus] = useState("");
@@ -318,6 +319,16 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
+          <div>
+            <span data-today-goal="">
+              {stats.sessions >= stats.goal ? (
+                <>
+                  {t.statGoalMet}
+                  <span className="goal-count">{formatMessage(t.statGoal, { done: stats.sessions, goal: stats.goal })}</span>
+                </>
+              ) : formatMessage(t.statGoal, { done: stats.sessions, goal: stats.goal })}
+            </span>
+          </div>
         </div>
 
       </div>
@@ -329,6 +340,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
       <TimerOptions
         open={foldOpen} onOpen={setFoldOpen}
         t={t} settings={settings} onChange={patch} single={single}
+        goal={stats.goal} onGoal={(goal) => { const next = { ...statsRef.current, goal: clampGoal(goal) }; statsRef.current = next; setStats(next); saveStats(next); }}
         onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
         notifyStatus={notifyStatus} onRequestNotify={requestNotify}
         onTestAlarm={testAlarm} testing={testing}

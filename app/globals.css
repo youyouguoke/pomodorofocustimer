@@ -336,7 +336,9 @@ summary:focus-visible {
 }
 .timer .record { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 36px; }
 .timer .record div { display: grid; justify-items: center; min-width: 72px; }
+.timer .record div:has([data-today-goal]) { min-width: 7.5rem; }
 .timer .record span { font-family: var(--font-display, sans-serif); font-weight: 800; font-size: 1.8rem; color: var(--cream); font-variant-numeric: tabular-nums; line-height: 1.1; }
+.timer .record .goal-count { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); font-size: 1rem; }
 .timer .record small { color: var(--teal-text); font-size: 0.85rem; }
 .timer .prohint {
   width: 100%;
