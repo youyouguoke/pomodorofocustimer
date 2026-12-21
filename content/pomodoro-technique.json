@@ -1,17 +1,13 @@
 {
   "title": "Pomodoro Technique: Rules, Long Breaks, Interruptions and Daily Count",
-  "description": "How the pomodoro technique works: its rules, how short and long breaks are arranged, what to do when interrupted, how many pomodoros to plan a day and the mistakes beginners make.",
+  "description": "The pomodoro technique in one page: how long a pomodoro is, how short and long breaks are arranged, what to do when interrupted at 10:40, and a worked weekday schedule.",
   "h1": "The Pomodoro Technique, Rule by Rule",
-  "heroText": "The pomodoro method is one task, one timed focus session, a short break, and a long break after four rounds. This page explains how the pomodoro technique works, rule by rule, and ends at a timer that already starts at 25/5.",
+  "heroText": "One task, one timed focus session, a short break, and a long break after four rounds. This page explains the pomodoro technique with worked times, an interruption example and a weekday schedule — and ends at a timer preset to 25/5.",
   "ctas": [
     {
-      "label": "Start a 25/5 session",
       "href": "#timer",
+      "label": "Start a 25/5 session",
       "primary": true
-    },
-    {
-      "label": "Run one focus session",
-      "href": "/focus-timer/"
     }
   ],
   "sections": [
@@ -170,16 +166,8 @@
   ],
   "faq": [
     {
-      "question": "Who does the pomodoro technique suit, and who does it not?",
-      "answer": "The technique fits some kinds of work better than others. It makes no medical or treatment claims; it is simply a way of structuring time. It suits you if you struggle to start things you don't feel like doing, you get interrupted by notifications, or you are a student or remote worker whose time is your own to structure. It fits less well if your day is cut into meetings and calls, your work needs long unbroken stretches, or a ringing alarm mid-task costs you more than the break gives back."
-    },
-    {
-      "question": "What are the pomodoro steps?",
-      "answer": "Pick one task, start a focus session, work until the alarm, take a short break, and take a longer break after four sessions."
-    },
-    {
       "question": "Does a pomodoro count if I stop early?",
-      "answer": "No. A pomodoro is never split — it counts as one or it does not count. Use the remaining minutes to review the work or begin the next piece of the same task."
+      "answer": "No. A pomodoro is never split — it counts as one or it does not count. Use the remaining minutes to review the work or begin the next piece of the same task, and start a fresh session when you return."
     },
     {
       "question": "Can I skip a break if I am in flow?",
@@ -187,7 +175,11 @@
     },
     {
       "question": "Can I change the session length?",
-      "answer": "Yes, the focus, break and long-break durations are adjustable under More options on the timer, though the method itself is trained on the classic length. For a different rhythm altogether, see the [50/10 timer](/50-10-timer/)."
+      "answer": "Yes, the focus, break and long-break durations are adjustable under More options on this page's timer, though the method itself is trained on the classic length."
+    },
+    {
+      "question": "Who does the pomodoro technique suit, and who does it not?",
+      "answer": "The technique fits work you can structure yourself: starting things you don't feel like doing, quiet study, remote work. It fits less well if your day is cut into meetings and calls or the work needs long unbroken stretches. It makes no medical claims; it is simply a way of structuring time."
     }
   ],
   "aliases": [
@@ -217,6 +209,6 @@
     }
   ],
   "faqTitle": "Pomodoro technique questions",
-  "closingTitle": "Try the pomodoro technique now",
-  "closingText": "The timer on the homepage starts with the classic lengths the sections above set out, exactly as the method prescribes. Pick one task and press Start."
+  "closingTitle": "Start a round: the timer on this page",
+  "closingText": "The timer on this page is already preset to 25/5 with a long break every 4 sessions — exactly the rules set out above. Pick one task and press Start; you can change the durations, the alarm and the task list under More options."
 }
