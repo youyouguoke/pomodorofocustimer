@@ -12,7 +12,7 @@
   "sections": [
     {
       "id": "what-a-5-minute-timer-is-for",
-      "title": "What a 5 minute timer is for",
+      "title": "What it is for",
       "body": "Five minutes is the smallest useful unit of a working day: long enough to rest or finish something small, short enough that you will actually start it.",
       "items": [
         {
@@ -54,7 +54,7 @@
     },
     {
       "id": "short-breaks-and-the-pomodoro-technique",
-      "title": "Five-minute breaks in the pomodoro technique",
+      "title": "Short breaks in the pomodoro technique",
       "body": "A short break of a set length is built into the pomodoro technique itself: 25 minutes of focus, then a short break, with a longer one after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
     },
     {
@@ -84,7 +84,7 @@
   ],
   "faq": [
     {
-      "question": "Is 5 minutes enough for a break?",
+      "question": "Is a break this short really enough?",
       "answer": "For a short break between focus sessions, yes: it is enough to stand up, move and look away from the screen, and short enough that the task is still fresh when you return. Deeper tiredness is what the longer break after several rounds is for."
     },
     {
