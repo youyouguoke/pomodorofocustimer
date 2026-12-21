@@ -42,7 +42,7 @@
     {
       "id": "rounds-in-a-day",
       "title": "How many 50/10 rounds in a day",
-      "body": "Four rounds is a full day of demanding mental work for most people. Stop when you notice you are re-reading the same paragraph; an extra session then adds little.",
+      "body": "Four rounds is a full day of demanding mental work for most people. Stop when you notice you are re-reading the same paragraph; an extra session then adds little. A 50/10 timer run at that honest pace still puts all four rounds inside one working day.",
       "table": {
         "columns": [
           "Rounds",
@@ -183,7 +183,7 @@
     {
       "id": "difference-from-pomodoro",
       "title": "25/5 or 50/10: which to choose",
-      "body": "The 50 10 pomodoro halves the number of stops in a morning and doubles the length of each pause. Pick the one that fits the task in front of you. If you only want the short pause by itself, the [5 minute timer](/5-minute-timer/) runs it on its own. The rules are the same in both, and they are explained on the [Pomodoro technique](/pomodoro-technique/) page.",
+      "body": "The 50 10 pomodoro halves the number of stops in a morning and doubles the length of each pause. A 50/10 timer is not a stricter rule, only the same method scaled to work that is slow to enter, so pick the one that fits the task in front of you. If you only want the short pause by itself, the [5 minute timer](/5-minute-timer/) runs it on its own. The rules are the same in both, and they are explained on the [Pomodoro technique](/pomodoro-technique/) page.",
       "table": {
         "caption": "The two rhythms side by side",
         "columns": [
@@ -218,7 +218,7 @@
     {
       "id": "who-50-10-suits",
       "title": "Work that suits the 50/10 timer",
-      "body": "The longer block pays off when a task takes a while to get into.",
+      "body": "The longer block pays off when a task takes a while to get into, which is the reason people reach for a 50/10 timer for this kind of work: it is long enough to get past the warm-up and still leave most of the session for real progress.",
       "items": [
         {
           "title": "Deep, single-track work",
@@ -238,7 +238,7 @@
   "faq": [
     {
       "question": "Is the 50/10 timer still the pomodoro technique?",
-      "answer": "It is the same method with longer lengths: one task per timed session, a real break after it, a longer break after four rounds, and finished sessions counted. Whether it suits you better than 25/5 is decided by the kind of work, see the section above."
+      "answer": "It is the same method with longer lengths: one task per timed session, a real break after it, a longer break after four rounds, and finished sessions counted. On a 50/10 timer each block is one whole task, which is what keeps the session count honest; whether it suits you better than 25/5 is decided by the kind of work, see the section above."
     },
     {
       "question": "Why is the break longer after the fourth session?",

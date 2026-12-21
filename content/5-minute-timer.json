@@ -2,7 +2,7 @@
   "title": "5 Minute Timer – Free Countdown for Breaks and Quick Tasks",
   "description": "Set a free 5 minute countdown for pomodoro short breaks, quick task sprints or a breather. Runs in your browser on phone and desktop, no download or account.",
   "h1": "5 Minute Timer",
-  "heroText": "The timer at the top of this page is set to 5 minutes. Press Start and the countdown runs right here in your browser, on phone or desktop, with an alarm when it ends. No download, no account.",
+  "heroText": "The countdown above is set and ready: press Start and it runs right here in your browser, on phone or desktop, with an alarm when it ends. No download, no account.",
   "ctas": [
     {
       "label": "Read how the pomodoro technique fits around short breaks",
@@ -21,7 +21,7 @@
         },
         {
           "title": "A quick task sprint",
-          "body": "Clear the inbox to zero, draft one reply, or tidy the desk: many small jobs fit inside five minutes if a clock is running."
+          "body": "Clear the inbox to zero, draft one reply, or tidy the desk: many small jobs fit inside one sprint when a clock is running."
         },
         {
           "title": "A tea steep or a tidy-up",
@@ -29,18 +29,18 @@
         },
         {
           "title": "A breather before the next meeting",
-          "body": "Five quiet minutes before a call is enough to close the last task and arrive without carrying it with you."
+          "body": "A few quiet minutes before a call are enough to close the last task and arrive without carrying it with you."
         }
       ]
     },
     {
       "id": "how-to-set-it-to-5-minutes",
-      "title": "How to set this timer to 5 minutes",
+      "title": "How to set it",
       "body": "It takes two taps.",
       "items": [
         {
           "title": "Step 1: set the minutes to 5",
-          "body": "On the timer above, set Focus or Short break minutes to 5. This page already opens with the countdown at 5 minutes."
+          "body": "On the timer above, set Focus or Short break minutes to 5. It opens that way already."
         },
         {
           "title": "Step 2: press Start",
@@ -48,38 +48,38 @@
         },
         {
           "title": "Step 3: hear the alarm",
-          "body": "When the 5 minutes are up, the alarm sounds and the timer is ready for the next round whenever you are."
+          "body": "When the countdown ends, the alarm sounds and the timer is ready for the next round whenever you are."
         }
       ]
     },
     {
       "id": "short-breaks-and-the-pomodoro-technique",
       "title": "Five-minute breaks in the pomodoro technique",
-      "body": "A short break of about five minutes is built into the pomodoro technique itself: 25 minutes of focus, then a 5 minute break, with a longer break after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
+      "body": "A short break of a set length is built into the pomodoro technique itself: 25 minutes of focus, then a short break, with a longer one after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
     },
     {
       "id": "variants",
-      "title": "Three ways to run 5 minutes",
+      "title": "Three ways to run it",
       "body": "The same countdown covers a few different needs.",
       "items": [
         {
-          "title": "5 minute countdown for breaks",
+          "title": "A countdown for breaks",
           "body": "Leave Focus at 25 minutes and Short break at 5, and the timer gives you the break automatically after each focus session."
         },
         {
-          "title": "5 minute countdown for a quick task",
+          "title": "A countdown for one quick task",
           "body": "Set Focus to 5 and use a single round as a sprint for one small job you keep postponing."
         },
         {
-          "title": "Repeating 5 minute intervals",
+          "title": "Repeating intervals",
           "body": "With Short break at 5 and a long break every few rounds, the timer keeps cycling break and focus until you stop it. For a slower rhythm, the [50/10 timer](/50-10-timer/) pairs 50-minute focus with a 10-minute break."
         }
       ]
     },
     {
       "id": "start-now",
-      "title": "Start your 5 minutes",
-      "body": "The timer above is already set. Press Start, let the alarm decide when the five minutes are over, and come back to the next task rested."
+      "title": "Start it now",
+      "body": "The timer above is already set. Press Start, let the alarm decide when the countdown is over, and come back to the next task rested."
     }
   ],
   "faq": [
