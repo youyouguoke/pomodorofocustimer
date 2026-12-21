@@ -3,7 +3,7 @@
 // The timer's fold of settings: durations, alarm, ambient sound, notifications, tasks, share and display.
 
 import { useState } from "react";
-import { TASKS_KEY, MINUTES_MAX, type Settings, type Task } from "@/lib/pomodoro-engine";
+import { TASKS_KEY, MINUTES_MAX, GOAL_MAX, GOAL_MIN, type Settings, type Task } from "@/lib/pomodoro-engine";
 import type { AlarmKind, AmbientKind } from "@/lib/timer-sound";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
 
@@ -11,6 +11,8 @@ type Props = {
   t: UiStrings;
   settings: Settings;
   onChange: (patch: Partial<Settings>) => void;
+  goal: number;
+  onGoal: (goal: number) => void;
   single: boolean;
   onFile: (buffer: ArrayBuffer | null) => void;
   notifyStatus: string;
@@ -68,6 +70,11 @@ export function TimerOptions(props: Props) {
               <small>{t.optEveryUnit}</small>
             </label>
           )}
+          <label className="field">
+            <span>{t.optGoal}</span>
+            <input name="pgoal" id="pgoal" data-tool-input="pgoal" type="number" inputMode="numeric" min={GOAL_MIN} max={GOAL_MAX} step={1} value={props.goal} onChange={(e) => props.onGoal(Number(e.target.value))} />
+            <small>{t.optGoalUnit}</small>
+          </label>
         </div>
         <div className="opt-group">
           <label className="field">

@@ -1530,6 +1530,13 @@
   ],
   "footerNote": "Pomodoro Timer is an independent site run by its owner, not affiliated with Pomofocus, Forest or the authors of the Pomodoro Technique. Your sessions are counted in your own browser; nothing here is medical advice.",
   "attribution": false,
+  "freeFirstLaunch": {
+    "reason": "accounts_missing",
+    "deferred": [
+      "google_sign_in",
+      "payment_platform"
+    ]
+  },
   "analyticsTags": {
     "ga4": "G-2K103361EZ",
     "clarity": "zs8ljy1ihh",
@@ -1540,12 +1547,5 @@
       "domain": "pomodorofocustimer.app"
     }
   },
-  "googleSiteVerification": "dsvNRy-q5z4BSSHNVsjI4G8WHzU6HXlNrN_i_VO1qOw",
-  "freeFirstLaunch": {
-    "reason": "accounts_missing",
-    "deferred": [
-      "google_sign_in",
-      "payment_platform"
-    ]
-  }
+  "googleSiteVerification": "dsvNRy-q5z4BSSHNVsjI4G8WHzU6HXlNrN_i_VO1qOw"
 }

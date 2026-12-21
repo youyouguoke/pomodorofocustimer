@@ -140,9 +140,12 @@ export function dayKey(date = new Date()): string {
   return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, "0")}-${String(date.getDate()).padStart(2, "0")}`;
 }
 
-export type DayStats = { day: string; sessions: number; minutes: number; streak: number };
+export type DayStats = { day: string; sessions: number; minutes: number; streak: number; goal: number };
 
-export const EMPTY_STATS: DayStats = { day: "", sessions: 0, minutes: 0, streak: 0 };
+export const DEFAULT_GOAL = 4;
+export const GOAL_MIN = 1;
+export const GOAL_MAX = 12;
+export const EMPTY_STATS: DayStats = { day: "", sessions: 0, minutes: 0, streak: 0, goal: DEFAULT_GOAL };
 export const STATS_KEY = "pomodoro.stats";
 
 export function dateFromKey(key: string): Date | null {
@@ -162,7 +165,16 @@ export function readStats(raw?: unknown): DayStats {
   if (!raw || typeof raw !== "object") return { ...EMPTY_STATS };
   const record = raw as Partial<DayStats>;
   const num = (value: unknown) => (Number.isFinite(Number(value)) && Number(value) >= 0 ? Math.floor(Number(value)) : 0);
-  return { day: typeof record.day === "string" && dateFromKey(record.day) ? record.day : "", sessions: num(record.sessions), minutes: num(record.minutes), streak: num(record.streak) };
+  const goalRaw = Number(record.goal);
+  const goal = Number.isFinite(goalRaw) && goalRaw >= GOAL_MIN ? Math.min(GOAL_MAX, Math.floor(goalRaw)) : DEFAULT_GOAL;
+  return { day: typeof record.day === "string" && dateFromKey(record.day) ? record.day : "", sessions: num(record.sessions), minutes: num(record.minutes), streak: num(record.streak), goal };
+}
+
+/** A daily focus goal of 1 to 12 sessions; missing or junk stays at the default of 4. */
+export function clampGoal(raw: unknown): number {
+  const value = Number(raw);
+  if (!Number.isFinite(value)) return DEFAULT_GOAL;
+  return Math.min(GOAL_MAX, Math.max(GOAL_MIN, Math.round(value)));
 }
 
 /** Add one finished focus session: a record from an earlier day rolls over, the streak continuing when that day was yesterday. */
@@ -174,13 +186,14 @@ export function recordSession(previous: DayStats, focusMinutes: number, today = 
     sessions: (sameDay ? previous.sessions : 0) + 1,
     minutes: (sameDay ? previous.minutes : 0) + Math.max(1, Math.round(focusMinutes)),
     streak: sameDay ? Math.max(1, previous.streak) : gap === 1 ? previous.streak + 1 : 1,
+    goal: clampGoal(previous.goal),
   };
 }
 
 /** The stored stats brought to today: a stale day shows zero sessions and minutes, and the streak as it stands today. */
 export function statsForToday(previous: DayStats, today = dayKey()): DayStats {
-  if (previous.day === today || !previous.day) return { ...previous, day: today };
-  return { day: today, sessions: 0, minutes: 0, streak: daysBetween(previous.day, today) === 1 ? previous.streak : 0 };
+  if (previous.day === today || !previous.day) return { ...previous, day: today, goal: clampGoal(previous.goal) };
+  return { day: today, sessions: 0, minutes: 0, streak: daysBetween(previous.day, today) === 1 ? previous.streak : 0, goal: clampGoal(previous.goal) };
 }
 
 /** Read today's stats from the browser's storage; with no storage and no record the day is empty. */
