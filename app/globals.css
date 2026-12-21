@@ -217,6 +217,11 @@ summary:focus-visible {
   display: grid;
   place-items: center;
   transition: background 600ms var(--ease);
+  /* Cream inner ring plus a soft outer shadow: the face reads as a clock, not a flat disc. */
+  box-shadow:
+    inset 0 0 0 10px var(--cream),
+    0 14px 28px rgba(6, 28, 24, 0.38),
+    0 2px 6px rgba(6, 28, 24, 0.22);
 }
 .timer[data-phase="short"] .dialwrap { background: #2a7a6e; }
 .timer[data-phase="long"] .dialwrap { background: #1f5d7a; }
@@ -278,14 +283,20 @@ summary:focus-visible {
   font-weight: 800;
   font-size: 1.25rem;
   cursor: pointer;
-  transition: transform 350ms var(--ease), background var(--transition), color var(--transition);
+  box-shadow: 0 6px 16px rgba(6, 28, 24, 0.32);
+  transition: transform 350ms var(--ease), background var(--transition), color var(--transition), box-shadow var(--transition);
 }
-.timer .primary:hover { background: #fff; }
+.timer .primary:hover {
+  background: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(6, 28, 24, 0.4);
+}
   .timer .actions .secondary { min-height: 64px; }
 .timer .primary:active { transform: scale(0.94); }
 .timer[data-state="running"] .primary { background: var(--accent); color: var(--on-accent); }
 .timer[data-state="running"] .primary:hover { background: var(--accent-deep); color: #fff; }
-.timer[data-state="paused"] .primary { background: var(--mint); color: #0b2a25; }
+.timer[data-state="paused"] .primary,
+.timer[data-state="paused"] .primary:hover { background: var(--mint); color: #0b2a25; }
 .timer .actions .secondary { flex: 0 0 auto; align-self: center; }
 .timer .upload { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 0 4px 0 4px; border-radius: var(--radius-sm); border: 2px dashed rgba(246, 239, 227, 0.5); background: var(--teal-2); }
 .timer .upload input[type="file"] { width: auto; max-width: 60%; padding: 8px; border: 2px solid var(--cream); border-radius: var(--radius-sm); background: var(--teal-2); color: var(--cream); font-size: 0.85rem; }
@@ -564,8 +575,8 @@ table.ss-table, .ss-section table { width: 100%; border-collapse: collapse; font
 .prose p { margin: 0 0 1em; }
 .prose ul { padding-left: 22px; }
 .lede { font-size: 1.15rem; color: var(--muted); max-width: 70ch; }
-.skip { position: absolute; left: -999px; top: 8px; background: var(--accent); color: var(--on-accent); padding: 10px 16px; border-radius: var(--radius-sm); z-index: 100; }
-.skip:focus { left: 8px; }
+.skip { position: absolute; left: 8px; top: -100px; background: var(--accent); color: var(--on-accent); padding: 10px 16px; border-radius: var(--radius-sm); z-index: 100; }
+.skip:focus { top: 8px; }
 
 /* ---------- Phone ---------- */
 @media (max-width: 720px) {
