@@ -2,7 +2,7 @@
   "title": "5 Minute Timer – Free Countdown for Breaks and Quick Tasks",
   "description": "Set a free 5 minute countdown for pomodoro short breaks, quick task sprints or a breather. Runs in your browser on phone and desktop, no download or account.",
   "h1": "5 Minute Timer",
-  "heroText": "The timer at the top of this page is set to 5 minutes. Press Start and the countdown runs right here in your browser, on phone or desktop, with an alarm when it ends. No download, no account.",
+  "heroText": "The countdown above is set and ready: press Start and it runs right here in your browser, on phone or desktop, with an alarm when it ends. No download, no account.",
   "ctas": [
     {
       "label": "Read how the pomodoro technique fits around short breaks",
@@ -55,7 +55,7 @@
     {
       "id": "short-breaks-and-the-pomodoro-technique",
       "title": "Five-minute breaks in the pomodoro technique",
-      "body": "A short break of about five minutes is built into the pomodoro technique itself: 25 minutes of focus, then a 5 minute break, with a longer break after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
+      "body": "A short break of a set length is built into the pomodoro technique itself: 25 minutes of focus, then a short break, with a longer one after four rounds. The point of keeping the break short is to rest without losing the thread of the task. If you want the full set of rules and how the breaks are arranged, the [pomodoro technique guide](/pomodoro-technique/) walks through it."
     },
     {
       "id": "variants",
