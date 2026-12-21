@@ -35,7 +35,7 @@
     },
     {
       "id": "how-to-set-it-to-5-minutes",
-      "title": "How to set this timer to 5 minutes",
+      "title": "How to set it",
       "body": "It takes two taps.",
       "items": [
         {
@@ -59,26 +59,26 @@
     },
     {
       "id": "variants",
-      "title": "Three ways to run 5 minutes",
+      "title": "Three ways to run it",
       "body": "The same countdown covers a few different needs.",
       "items": [
         {
-          "title": "5 minute countdown for breaks",
+          "title": "A countdown for breaks",
           "body": "Leave Focus at 25 minutes and Short break at 5, and the timer gives you the break automatically after each focus session."
         },
         {
-          "title": "5 minute countdown for a quick task",
+          "title": "A countdown for one quick task",
           "body": "Set Focus to 5 and use a single round as a sprint for one small job you keep postponing."
         },
         {
-          "title": "Repeating 5 minute intervals",
+          "title": "Repeating intervals",
           "body": "With Short break at 5 and a long break every few rounds, the timer keeps cycling break and focus until you stop it. For a slower rhythm, the [50/10 timer](/50-10-timer/) pairs 50-minute focus with a 10-minute break."
         }
       ]
     },
     {
       "id": "start-now",
-      "title": "Start your 5 minutes",
+      "title": "Start it now",
       "body": "The timer above is already set. Press Start, let the alarm decide when the countdown is over, and come back to the next task rested."
     }
   ],
