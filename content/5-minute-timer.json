@@ -21,7 +21,7 @@
         },
         {
           "title": "A quick task sprint",
-          "body": "Clear the inbox to zero, draft one reply, or tidy the desk: many small jobs fit inside five minutes if a clock is running."
+          "body": "Clear the inbox to zero, draft one reply, or tidy the desk: many small jobs fit inside one sprint when a clock is running."
         },
         {
           "title": "A tea steep or a tidy-up",
@@ -29,7 +29,7 @@
         },
         {
           "title": "A breather before the next meeting",
-          "body": "Five quiet minutes before a call is enough to close the last task and arrive without carrying it with you."
+          "body": "A few quiet minutes before a call are enough to close the last task and arrive without carrying it with you."
         }
       ]
     },
@@ -40,7 +40,7 @@
       "items": [
         {
           "title": "Step 1: set the minutes to 5",
-          "body": "On the timer above, set Focus or Short break minutes to 5. This page already opens with the countdown at 5 minutes."
+          "body": "On the timer above, set Focus or Short break minutes to 5. It opens that way already."
         },
         {
           "title": "Step 2: press Start",
@@ -48,7 +48,7 @@
         },
         {
           "title": "Step 3: hear the alarm",
-          "body": "When the 5 minutes are up, the alarm sounds and the timer is ready for the next round whenever you are."
+          "body": "When the countdown ends, the alarm sounds and the timer is ready for the next round whenever you are."
         }
       ]
     },
@@ -79,7 +79,7 @@
     {
       "id": "start-now",
       "title": "Start your 5 minutes",
-      "body": "The timer above is already set. Press Start, let the alarm decide when the five minutes are over, and come back to the next task rested."
+      "body": "The timer above is already set. Press Start, let the alarm decide when the countdown is over, and come back to the next task rested."
     }
   ],
   "faq": [
