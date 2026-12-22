@@ -4,7 +4,7 @@ import { formatMessage } from "@/lib/ui-strings";
 import { inline, Section as KitSection, Points, Faq, Closing } from "@/components/Layout";
 
 /** The page's approved sections in array order; each id gets its own markup. */
-export function PageSections({ content, t, toolHref = "/", closingId }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string }) {
+export function PageSections({ content, t, toolHref = "/", closingId, closingAction }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string; closingAction?: string }) {
   const aliases = (content as { aliases?: { id: string; sectionId: string }[] }).aliases ?? [];
   const faqAliases = aliases.filter((al) => al.sectionId === "faq");
   return (
@@ -25,7 +25,7 @@ export function PageSections({ content, t, toolHref = "/", closingId }: { conten
           <Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} />
         </KitSection>
       ) : null}
-      <Closing id={closingId} title={(content as { closingTitle?: string }).closingTitle ?? content.title ?? "Pomodoro Timer"} line={(content as { closingText?: string }).closingText ? inline((content as { closingText: string }).closingText) : undefined} action={<a className="primary" href={toolHref}>{t.closingAction}</a>} />
+      <Closing id={closingId} title={(content as { closingTitle?: string }).closingTitle ?? content.title ?? "Pomodoro Timer"} line={(content as { closingText?: string }).closingText ? inline((content as { closingText: string }).closingText) : undefined} action={<a className="primary" href={toolHref}>{closingAction ?? t.closingAction}</a>} />
     </>
   );
 }

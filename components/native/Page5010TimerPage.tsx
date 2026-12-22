@@ -15,7 +15,7 @@ export default function Page5010TimerPage(props: NativeRouteProps) {
         <HeroTool id="timer" title={content.h1} lead={content.heroText}>
           <TimerTool t={t} initial={{ focus: 50, short: 10, long: 25 }} />
         </HeroTool>
-        <PageSections content={content} t={t} toolHref="#timer" closingId="start-a-session" />
+        <PageSections content={content} t={t} toolHref="#timer" closingId="start-a-session" closingAction="Start the 50/10 timer" />
       </main>
       <SiteFooter config={config} />
     </>
