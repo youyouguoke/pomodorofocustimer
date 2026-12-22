@@ -31,7 +31,7 @@
         },
         {
           "title": "Record what you finished",
-          "body": "At the end of the evening you count what you did, not what you meant to do."
+          "body": "At the end of the evening you count what you did, not what you meant to do. For a pomodoro technique review, label each completed session with its task to see where your attention went."
         }
       ],
       "steps": [
@@ -120,7 +120,7 @@
     {
       "id": "pomodoros-in-a-day",
       "title": "How many pomodoros a day, and how to plan them",
-      "body": "Beginners often plan eight or more and give up by lunchtime. A more honest starting figure is eight to twelve pomodoros for a full-time day of self-directed work, and four to six for a day that also holds meetings, study hours or childcare. Start lower than you think: plan four pomodoros for your first day and complete them. A plan you keep beats a plan that looks impressive.",
+      "body": "Beginners often plan eight or more and give up by lunchtime. A more honest starting figure is eight to twelve pomodoros for a full-time day of self-directed work, and four to six for a day that also holds meetings, study hours or childcare. Start lower than you think: plan four pomodoros for your first day and complete them. A plan you keep beats a plan that looks impressive. A weekly pomodoro technique review can compare planned and completed sessions, revealing whether meetings or oversized tasks limited the day.",
       "items": [
         {
           "title": "Count the clock time first",
@@ -139,7 +139,7 @@
     {
       "id": "common-mistakes",
       "title": "Common pomodoro mistakes",
-      "body": "Most people who say the technique did not work for them changed one of the rules in the first week. These are the five to watch.",
+      "body": "Most people who say the technique did not work for them changed one of the rules in the first week. These are the five to watch. When adapting the pomodoro technique, change one timing rule for several days so you can judge that adjustment alone.",
       "items": [
         {
           "title": "Stopping when the task feels done",
