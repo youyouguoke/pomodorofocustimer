@@ -328,6 +328,17 @@
       "navLabel": "App",
       "lastModified": "2026-12-18",
       "canonical": "/pomodoro-timer-app/"
+    },
+    {
+      "path": "/pomodoro-timer-for-adhd/",
+      "contentKey": "pomodoro-timer-for-adhd",
+      "role": "landing_variant",
+      "title": "Pomodoro Timer for ADHD - Start a 25/5 Round",
+      "description": "Start one 25/5 round on a pomodoro timer for ADHD. Split a report into one step, pause for an interruption, and use the end alarm. Not a treatment.",
+      "index": true,
+      "navLabel": "ADHD timer",
+      "lastModified": "2026-12-23",
+      "canonical": "/pomodoro-timer-for-adhd/"
     }
   ],
   "nav": [
@@ -361,13 +372,22 @@
           "href": "/pomodoro-technique/"
         },
         {
+          "label": "ADHD timer",
+          "href": "/pomodoro-timer-for-adhd/"
+        },
+        {
           "label": "5 minute timer",
           "href": "/5-minute-timer/"
         }
       ]
     }
   ],
-  "navMore": [],
+  "navMore": [
+    {
+      "label": "ADHD timer",
+      "href": "/pomodoro-timer-for-adhd/"
+    }
+  ],
   "design": {
     "background": "#0f4f47",
     "surface": "#17675d",
@@ -1478,6 +1498,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "ADHD timer",
+          "href": "/pomodoro-timer-for-adhd/"
         },
         {
           "label": "5 minute timer",
