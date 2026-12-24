@@ -1,0 +1,113 @@
+{
+  "title": "Pomodoro Timer for ADHD - Start a 25/5 Round",
+  "description": "Start one 25/5 round on a pomodoro timer for ADHD. Split a report into one step, pause for an interruption, and use the end alarm. Not a treatment.",
+  "h1": "Pomodoro timer for ADHD",
+  "heroText": "Press Start on the dial to begin one round now. The notes under the timer cover the task line, a pause, and the alarm.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "one-round-one-task",
+      "title": "One round, one task",
+      "body": "The dial above is the [main timer](/), already set so the round can start on this page rather than on another one. A round is 25 minutes of focus and a 5-minute short break, with a longer break after every fourth focus. One task goes in the task list under the dial. That is the whole rule, not a project manager: there is no board, no assignee, and no stage list for the rest of the work. You are not building a plan for the afternoon. You are naming the single line this round will hold, then letting the dial run. How those breaks sit inside a full day is the [pomodoro technique](/pomodoro-technique/). If you want a single countdown and no break after it, use the [focus timer](/focus-timer/).",
+      "items": [
+        {
+          "title": "One line in the list",
+          "body": "Type one task under the dial before you press Start. A second line is a later round, not a plan you manage while this one runs."
+        },
+        {
+          "title": "The file stays outside the rule",
+          "body": "The list does not split a document, assign the leftover pages, or decide that the work is finished. It only holds the line you typed for this round."
+        }
+      ]
+    },
+    {
+      "id": "free-use-and-its-limit",
+      "title": "Free use, and what the paid tier adds",
+      "body": "The round is free and online, with no sign-up. You do not create an account to press Start, and nothing on this page stands in front of the dial. A paid tier adds cross-device sync of focus records, advanced statistics, projects and templates, and export. Those additions are the limit of what the free page keeps for you. They are optional. You can pause, finish, and begin again here without them. This page is an adhd focus timer for getting into one step, not a record you must subscribe to before the dial will move.",
+      "items": [
+        {
+          "title": "Beside the dial, not in front of it",
+          "body": "Read the paid additions as what this free page does not store or carry to another device. They are not a step you complete before the round will run."
+        },
+        {
+          "title": "The task line is still one line",
+          "body": "Projects and templates belong to that paid tier. On this page the list under the dial stays a single task for the round you are in."
+        }
+      ]
+    },
+    {
+      "id": "the-report-is-not-the-round",
+      "title": "The report is not the round",
+      "body": "Worked example, not someone else's story. You are writing a report, and the document is the thing you keep not opening. The file has a title, a due feeling, and more sections than you want to look at. None of that is the round. The report is not the round. The next step is one concrete action, such as writing the first heading, typed as the single task. The line under the dial reads that action. It does not read the report's title, the course or client name, the length you still owe, or \"finish the draft.\" Those names point at the file. A round can hold a heading. It cannot hold the file, and treating the file as the task is why the cursor sits in an empty document until you leave the desk. Before you press Start, close the rest of the outline. If a later section comes to mind, write that section's name on paper, not in the task list. The list has one line, and that line is the heading you are about to write. During the focus you write the heading. If the heading is already a clean line and the round is still going, stay with it: fix the wording. Do not scroll into the next part of the report just to feel busy. When the focus ends, most of the report is still unwritten. That is the example working. You banked one heading. The file remains for later rounds, each with its own single step, each typed again as one action rather than as the document.",
+      "items": [
+        {
+          "title": "What you type",
+          "body": "Write the first heading. The words should name an action your hands can do. A bare label such as \"Introduction\" is the file talking. An action tells you where to type."
+        },
+        {
+          "title": "What stays off the list",
+          "body": "Sources, the conclusion, the formatting, and the message that will send the file are real work. They are not this task line. They wait on the paper, not in the round."
+        },
+        {
+          "title": "What this step can finish",
+          "body": "A heading on the page is enough for the example. The report does not have to exist as a finished document for the line you typed to have been the right size."
+        }
+      ]
+    },
+    {
+      "id": "pause-the-same-round",
+      "title": "Pause the same round",
+      "body": "When an interruption appears, Space pauses and resumes the same round. A message about the report, a question at the door, or a sudden memory of a citation is not a reason to clear the dial and open the file from the title again. Press Space once. The same round pauses. Deal with what cannot wait, or write the stray thought on the paper beside the one task. Press Space again. The same round resumes, and the task line is still the heading you were writing. You did not trade the round for a new one, and you did not rename the task as the whole report. If the interruption took the rest of the focus, the line still does not become the document. After the alarm, take the short break, then start the next single step instead of restarting the whole report. The next line might be the first sentence under that heading, or the next heading, still one concrete action. Type that new line. Leave the report's title out of the list again. The short break is for standing up and looking away, not for rereading the whole file \"just to see.\" If you spend it inside the document, you sit back down with the same too-big task.",
+      "items": [
+        {
+          "title": "Space pauses and resumes",
+          "body": "One key, the same round. It does not skip to the end, and it does not open a second timer beside this one."
+        },
+        {
+          "title": "A stray thought waits",
+          "body": "If you remember a source or a later section, note it on paper while the round is paused. It can become a later single step. It does not replace the line already on the dial."
+        },
+        {
+          "title": "Come back to one action",
+          "body": "After the short break, the new line is still one step. Do not return to a blank first page and begin the report again from its title."
+        }
+      ]
+    },
+    {
+      "id": "the-alarm-marks-the-end",
+      "title": "The alarm marks the end",
+      "body": "The alarm marks the end. Stop the step when it sounds, even in the middle of a word you meant to finish. The end is the alarm, not the feeling that the report is finally in good shape, and not the hope that one more minute would complete the file.",
+      "items": [
+        {
+          "title": "Enable notifications",
+          "body": "Under More options, Enable notifications reports when focus and break end in another window. Use that if the report is open somewhere else. The dial on this page is still the round you started."
+        },
+        {
+          "title": "Finished minutes",
+          "body": "The counter under the dial adds finished minutes. It shows time already run. It is not a target the report has to meet."
+        },
+        {
+          "title": "One finished session",
+          "body": "Ticking the task done counts one finished session. Tick the line when that step is done. Do not tick it to stand in for the whole report."
+        }
+      ]
+    },
+    {
+      "id": "start-the-round",
+      "title": "Start the round",
+      "body": "Type the next single step in the task list under the dial. [Start](#timer) that round on this page.",
+      "items": [
+        {
+          "title": "The verb is on the dial",
+          "body": "Start is the control on the dial above. It begins the round already set here. It does not open another page and it does not offer a different product."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is an adhd pomodoro timer a treatment, a diagnosis, or a fix for attention?",
+      "answer": "No. It is none of those. This page does not treat, diagnose, or repair attention. It only runs the round you start on the dial."
+    }
+  ]
+}
