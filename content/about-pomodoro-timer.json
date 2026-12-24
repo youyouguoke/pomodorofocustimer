@@ -1,0 +1,173 @@
+{
+  "title": "What Is a Pomodoro Timer? Meaning, and Timer vs. Technique",
+  "description": "A pomodoro timer explained: what it counts, how it differs from the Pomodoro Technique and a plain countdown — and one real 25/5 round you can start right here.",
+  "h1": "What Is a Pomodoro Timer? The Timer vs. the Technique",
+  "heroText": "A pomodoro timer is a countdown tool that times one 25-minute focus session, reminds you when it ends, and sends you into a short break before the next one — repeating through the day. This page explains the pomodoro timer meaning, separates the tool from the Pomodoro Technique, and walks you through one real 25/5 round you can run right here.",
+  "ctas": [
+    {
+      "label": "Open the full timer",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-is-a-pomodoro-timer",
+      "title": "What is a pomodoro timer?",
+      "body": "A pomodoro timer is a countdown tool built around one rhythm: 25 minutes of focus on a single task, then a short break of about 5 minutes, then the next session. That is the pomodoro timer meaning in one sentence — it is not a general clock with extra dials, it is a timer whose whole job is this cycle. How does a pomodoro timer work in practice? You type your task, press Start, and forget about time. At 25 minutes the timer reminds you the session is over, banks it in a session count, and switches you into the break. After a set number of sessions it switches you into a longer break instead. You never set the durations by hand each time; the tool carries the rhythm so you only carry the task.",
+      "items": [
+        {
+          "title": "It counts down, not up",
+          "body": "A pomodoro timer always shows time remaining, never time elapsed. The fixed end point is what makes the session easy to start: you are committing to 25 minutes, not to an open stretch of work."
+        },
+        {
+          "title": "It repeats through the day",
+          "body": "One round is focus plus break; the day is however many rounds you need. The timer keeps the cycle going until you stop it, so you never have to decide when to take a break — the break arrives on schedule."
+        },
+        {
+          "title": "It carries the rhythm for you",
+          "body": "Because the lengths and the switching are built in, your only decision at any moment is whether to press Start. That is the whole point: a pomodoro timer lowers the cost of beginning."
+        }
+      ]
+    },
+    {
+      "id": "timer-vs-technique",
+      "title": "The timer vs. the technique",
+      "body": "People often use 'pomodoro timer' and 'Pomodoro Technique' as if they were the same thing. They are not, and the difference matters when you are deciding what to adopt. The timer is the tool: a piece of software or a kitchen clock that runs the 25/5 cycle. The technique is Francesco Cirillo's method — a way of working that uses that tool among other rules: one task per session, never splitting a session in half, recording what you finished, handling interruptions in a specific way. You can run a pomodoro timer without following the technique, and you can follow the technique with a tomato-shaped kitchen timer. In practice the tool is what you click and the method is what you do.",
+      "items": [
+        {
+          "title": "The tool enforces the timing",
+          "body": "The timer's contribution is mechanical: correct lengths, a reminder at each end, automatic switching between focus and break. It removes the need to watch the clock yourself."
+        },
+        {
+          "title": "The technique governs the work",
+          "body": "The technique's contribution is behavioral: choosing one task, staying on it for the whole session, planning a realistic number of sessions per day. The tool cannot do these for you."
+        },
+        {
+          "title": "Where to learn the method",
+          "body": "If you want the rules that surround the timer — breaks, interruptions, planning, the daily count — the [Pomodoro Technique page](/pomodoro-technique/) walks through the method step by step with worked times. This page stays with the tool."
+        }
+      ]
+    },
+    {
+      "id": "what-it-counts",
+      "title": "What it counts and what it doesn't",
+      "body": "A pomodoro timer is precise about what it measures, and clear-eyed sites are honest about what it does not. What it counts: focus minutes, in units of finished 25-minute sessions; and the break rhythm — short breaks after each session, a long break after a set number of them. Together those give you a session count for the day, which is the most useful number the tool produces: not how long you sat, but how many complete rounds of focus you finished.",
+      "items": [
+        {
+          "title": "It counts focus minutes and finished sessions",
+          "body": "Every completed 25-minute session is one unit in the count. A session you abandoned mid-way is not half a unit; it is simply not counted, which keeps the day's number honest."
+        },
+        {
+          "title": "It counts the break rhythm",
+          "body": "Short break after every session, long break after the fourth — the tool tracks where you are in the cycle so you do not have to. The rhythm is as much a part of the record as the focus time."
+        },
+        {
+          "title": "It does not manage your projects",
+          "body": "A pomodoro timer is not a to-do app or a project manager. You can label sessions with a task name, but the tool does not break projects down, assign deadlines or track deliverables. That is a different product."
+        },
+        {
+          "title": "It does not block notifications or guarantee outcomes",
+          "body": "The timer reminds you when a session ends; it does not silence your phone or hide your inbox, and no timer can guarantee that 25 minutes produce good work. It makes the structure easy to keep. What you put into the structure is yours."
+        }
+      ]
+    },
+    {
+      "id": "vs-plain-countdown",
+      "title": "A pomodoro timer beside a plain countdown",
+      "body": "Your phone's clock app can run a 25-minute countdown, so why use a pomodoro timer at all? The difference is everything that happens around the countdown. A bare countdown ends and goes silent; then you must remember to take a break, decide how long it was, reset the timer, and start again — four small decisions per round, each one a chance to drift. A pomodoro timer removes them.",
+      "items": [
+        {
+          "title": "Automatic focus/break switching",
+          "body": "When a session ends, the timer switches itself into the break, and when the break ends it is ready for the next session. You never reset anything; the cycle is continuous by default."
+        },
+        {
+          "title": "Reminders at each boundary",
+          "body": "A sound or notification tells you the session is over and the break has begun. You can work with your eyes off the clock, which is the state the method is trying to produce."
+        },
+        {
+          "title": "A session count for the day",
+          "body": "Finished sessions accumulate into a visible number. A plain countdown keeps no record; a pomodoro timer shows you at 17:00 how many rounds you actually completed."
+        },
+        {
+          "title": "When you only want a bare countdown",
+          "body": "There are honest cases for it: a single fixed stretch with no cycle, no count and no break — boiling an egg, a one-off 25-minute call. If that is what you want, the focus timer runs a bare countdown and nothing else."
+        }
+      ]
+    },
+    {
+      "id": "worked-round",
+      "title": "One round, from typing the task to the checked-off session",
+      "body": "Here is a complete round so you can see the tool's whole behavior before you try it. Say the task is 'read chapter 4'. Input: you type 'read chapter 4' into the task bar and press Start at 14:00. What the timer does: it counts down from 25:00; at 14:25 it reminds you, banks the session into the count, and switches into a 5-minute break. Checked output: at 14:30 the break ends, the day's session count reads 1, and the timer is sitting at 25:00 again, ready for the next round — with 'read chapter 4' or a new task in the bar. That is one pomodoro, start to finish: input a task, get a finished session and a break, and a count that went up by one.",
+      "items": [
+        {
+          "title": "Input: one task, one press",
+          "body": "The task label is optional but worth typing. When the session is over, seeing what you spent it on is half the value of the count."
+        },
+        {
+          "title": "During: nothing to watch",
+          "body": "Once started, the round runs itself. If a stray thought arrives, note it and return to the task; the timer will tell you when the 25 minutes are up."
+        },
+        {
+          "title": "Output: a banked session and a break",
+          "body": "The round ends with two things: a session added to the day's count and a break you are meant to actually take. Take it. The rhythm only works if the breaks do."
+        }
+      ]
+    },
+    {
+      "id": "try-it",
+      "title": "Try it: one 25/5 round here",
+      "body": "The timer below is the site's full tool — task list, reminders and the automatic 25/5 cycle — embedded so you can run the round above without leaving this page. Type a task, press Start, and come back to this page at the sound. If you want the wider view with the day's statistics, the same tool lives on the [home page](/).",
+      "items": [
+        {
+          "title": "What to do first",
+          "body": "Type one concrete task in the task bar — 'read chapter 4', not 'study' — and press Start. Concrete is easier to start than vague."
+        },
+        {
+          "title": "What happens at 25:00",
+          "body": "A reminder sounds, the session is banked, and the timer moves into the short break. Let the break run its full 5 minutes before the next round."
+        },
+        {
+          "title": "If the round goes wrong",
+          "body": "If you are interrupted partway through, the session does not count as half — stop it, note where you were, and start a fresh one when you return. One broken round is not a failed day."
+        }
+      ]
+    },
+    {
+      "id": "longer-rhythms",
+      "title": "When a longer rhythm fits",
+      "body": "The 25/5 cycle is the default, not a law. Some work re-enters slowly: a hard chapter, a piece of code, a draft. If 25 minutes ends just as you get going, a longer interval costs you fewer warm-ups per hour of focus. The same tool runs other lengths; [the 50/10 timer](/50-10-timer/) is preset to a 50-minute focus and a 10-minute break, a rhythm many developers and writers settle into once the 25/5 habit is established.",
+      "items": [
+        {
+          "title": "Stay on 25/5 when tasks are short and mixed",
+          "body": "Mail, exercises, admin, reading you would rather avoid — short, varied work suits the shorter session, because the frequent breaks keep each round light to start."
+        },
+        {
+          "title": "Move to a longer rhythm when re-entry is expensive",
+          "body": "If it takes ten minutes to get back into the task after every break, four short sessions waste more warm-up time than two long ones. That is when 50/10 pays."
+        },
+        {
+          "title": "The meaning stays the same",
+          "body": "Whatever the lengths, a pomodoro timer is still the same tool: a countdown for focus, a reminder, a break, a count of finished sessions. Only the numbers change."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What does 'pomodoro' actually mean?",
+      "answer": "Pomodoro is Italian for tomato. Francesco Cirillo named the method after the tomato-shaped kitchen timer he used as a student, and the name stuck to both the method and the timers that run it."
+    },
+    {
+      "question": "Do I have to follow 25/5 exactly?",
+      "answer": "No. The timer's lengths are adjustable, and 25/5 is simply the classic starting point. Keep the structure — a fixed focus session, a reminder, a break, a count — and set the numbers that fit your work. The 50/10 timer is one common alternative."
+    },
+    {
+      "question": "Is a pomodoro timer the same as the Pomodoro Technique?",
+      "answer": "No. The timer is the tool that runs the timed cycle; the technique is Cirillo's method of working, which uses the timer plus rules about tasks, breaks, interruptions and daily planning. You can use one without the other."
+    },
+    {
+      "question": "Can I just use my phone's countdown instead?",
+      "answer": "You can, and for a single one-off stretch the focus timer is exactly that. What a bare countdown lacks is the automatic switching into breaks, the reminders at each boundary and the day's session count — the parts that save you four small decisions per round."
+    }
+  ]
+}

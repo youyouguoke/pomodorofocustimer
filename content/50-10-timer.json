@@ -109,7 +109,7 @@
     {
       "id": "difference-from-pomodoro",
       "title": "When to use 50/10 instead of 25/5",
-      "body": "The [original Pomodoro Technique](https://www.pomodorotechnique.com/) uses 25 minutes of focus and a 5-minute break. Choose 50/10 when re-entering the task takes a while and you can protect a full hour; choose 25/5 when a smaller start or more frequent stop would help.",
+      "body": "The [original Pomodoro Technique](https://www.pomodorotechnique.com/) uses 25 minutes of focus and a 5-minute break. Choose 50/10 when re-entering the task takes a while and you can protect a full hour; choose 25/5 when a smaller start or more frequent stop would help. New to the timer itself? The [pomodoro timer guide](/about-pomodoro-timer/) defines what it is and how it differs from the technique.",
       "table": {
         "caption": "Choose the rhythm from the task and the time you actually have.",
         "columns": [

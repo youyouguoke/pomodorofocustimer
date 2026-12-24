@@ -339,6 +339,17 @@
       "navLabel": "ADHD timer",
       "lastModified": "2026-12-23",
       "canonical": "/pomodoro-timer-for-adhd/"
+    },
+    {
+      "path": "/about-pomodoro-timer/",
+      "contentKey": "about-pomodoro-timer",
+      "role": "guide",
+      "title": "What Is a Pomodoro Timer? Meaning, and Timer vs. Technique",
+      "description": "A pomodoro timer explained: what it counts, how it differs from the Pomodoro Technique and a plain countdown — and one real 25/5 round you can start right here.",
+      "index": true,
+      "navLabel": "About Pomodoro Timer",
+      "lastModified": "2026-12-24",
+      "canonical": "/about-pomodoro-timer/"
     }
   ],
   "nav": [
@@ -370,6 +381,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "About Pomodoro Timer",
+          "href": "/about-pomodoro-timer/"
         },
         {
           "label": "ADHD timer",
@@ -1498,6 +1513,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "About Pomodoro Timer",
+          "href": "/about-pomodoro-timer/"
         },
         {
           "label": "ADHD timer",
