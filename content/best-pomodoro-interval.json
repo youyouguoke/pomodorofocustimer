@@ -1,0 +1,128 @@
+{
+  "title": "What Is the Best Pomodoro Interval? (25/5 vs 50/10)",
+  "description": "The classic 25/5 is the best starting pomodoro interval, with a longer break after four rounds. Test 25/5, 50/10 and 90/15 for a week and start a round on the page.",
+  "h1": "What Is the Best Pomodoro Interval?",
+  "heroText": "25/5 — 25 minutes of focus, a 5-minute short break, and a longer 15–30 minute break after every four rounds — is the classic and best starting interval: short enough to start when starting is hard, long enough to finish real work. This page shows when to change it, and gives you a one-week test to find your own interval. Start a round right here, or read on.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-short-answer",
+      "title": "The short answer: start with 25/5",
+      "body": "The best pomodoro interval to start with is 25 minutes of focus followed by a 5-minute short break, with a long break of 15 to 30 minutes after every four rounds. Francesco Cirillo, who devised the pomodoro technique as a student in the late 1980s, settled on 25 minutes, and most practical guides keep focus sessions somewhere in the 25-to-52-minute range — but the number you begin with matters less than being able to begin at all. 25 minutes is short enough that the task in front of you stops looking like a mountain, and long enough that something real gets finished inside one round. That is why the timer on our [focus timer](/focus-timer/) page opens at 25/5 by default: it is the interval that gives the most people their first completed round.",
+      "items": [
+        {
+          "title": "Why 25 works as a default",
+          "body": "Twenty-five minutes asks less of you than an hour does. When the hardest part of a task is starting, a commitment you can see the end of from where you stand is the one you will actually press start on."
+        },
+        {
+          "title": "Why the breaks are not optional",
+          "body": "The 5-minute break and the longer fourth-round break are part of the interval, not extras. Skip them and the third or fourth round starts tired — tired rounds are the ones that get abandoned."
+        }
+      ]
+    },
+    {
+      "id": "start-a-round-here",
+      "title": "Start a 25/5 round right here",
+      "body": "The timer below is preset to exactly the interval recommended above: 25 minutes of focus, a 5-minute short break, and a long break after every four rounds. Press start and the round begins immediately in your browser — no download, no account. If 25/5 turns out not to be your interval, the focus and break lengths are editable in the timer's settings, so the same timer runs 50/10, 90/15 or any other rhythm you settle on. If you want the fuller method around the timer — how to handle interruptions, how to count your rounds — the [pomodoro technique explainer](/pomodoro-technique/) takes it rule by rule.",
+      "items": [
+        {
+          "title": "What the timer does",
+          "body": "It counts down the 25 minutes, alerts you, moves you into the short break automatically, and counts completed rounds for the day."
+        },
+        {
+          "title": "What you can change",
+          "body": "Focus, short break, long break, and how many rounds come before the long break — all editable, so the timer follows your tested interval rather than the other way round."
+        }
+      ]
+    },
+    {
+      "id": "does-length-depend-on-the-task",
+      "title": "Does the interval depend on the task?",
+      "body": "Yes — partly. The interval is a match between two things: how long you can hold attention on this task, and how much the task costs you to re-enter after a break. Tasks that are short and mixed — mail, admin, problem sets, chores, reading you have to get through — fit 25/5 well, because 25 minutes is a natural chunk for them and re-entry is cheap. Tasks that are deep and single — code, drafts, chapters, anything where the whole shape of the problem lives in your head — pay a heavy re-entry cost, and every 5-minute break makes you pay it again. The task tells you the direction; the one-week test in a later section tells you the number.",
+      "items": [
+        {
+          "title": "Short, mixed work",
+          "body": "Stay near 25/5. The frequent breaks help you switch between items, and a round is roughly the size of the items themselves."
+        },
+        {
+          "title": "Deep, single work",
+          "body": "Lean longer. If you spend the first ten minutes of every round just getting back into the problem, shorter intervals are charging you a tax you do not owe."
+        }
+      ]
+    },
+    {
+      "id": "when-to-use-50-10",
+      "title": "When to use 50/10 instead",
+      "body": "Move to 50/10 — 50 minutes of focus, a 10-minute break — when 25 minutes keeps interrupting deep work. The tell is specific: you notice that around minute 20 or 25 you have just gotten into the task, and the alarm arrives at the worst moment, and restarting after the break takes another ten minutes of re-reading your own code or prose. At that point 25/5 is not protecting your attention; it is slicing it. 50/10 halves the number of restarts in an hour and doubles the runway per round. The [50/10 timer](/50-10-timer/) opens already set to that rhythm if you want to try it without editing anything. The reverse also holds: if 50 minutes feels like a wall you never start climbing, that is your sign to come back to 25.",
+      "items": [
+        {
+          "title": "The re-entry test",
+          "body": "Ask one question: how long does it take to re-enter the task after a break? If the honest answer is ten minutes or more, prefer 50/10 over 25/5."
+        },
+        {
+          "title": "The start test",
+          "body": "If the longer interval makes you postpone starting at all, it is too long for you right now, whatever the task. Startability beats depth-friendliness."
+        }
+      ]
+    },
+    {
+      "id": "long-break-rhythm",
+      "title": "How many pomodoros before a long break?",
+      "body": "Take a long break of 15 to 30 minutes after every four rounds. The count matters more than the exact lengths: four rounds is roughly two hours of work at 25/5, which is about as long as most people can hold concentration without a real stop. Treat the long break as a genuine break — food, daylight, a walk — not a longer version of scrolling. If four rounds is more than your day usually allows, three works too; what matters is that the long break comes at a fixed round count, so the rhythm is something you can rely on rather than something you decide when you are already tired.",
+      "items": [
+        {
+          "title": "Set it, don't feel it",
+          "body": "Choose the round count in the timer's settings and let the long break arrive on schedule. Deciding mid-fatigue is how long breaks get skipped."
+        },
+        {
+          "title": "Make it a real stop",
+          "body": "Leave the desk. The long break is the one that carries lunch and daylight; a long break spent on a feed restores nothing."
+        }
+      ]
+    },
+    {
+      "id": "one-week-self-test",
+      "title": "The one-week self-test: find your own interval",
+      "body": "There is no lab result that names your interval, so test it on yourself and let completed rounds — not how a rhythm feels in the abstract — make the decision. For one week, try the three candidate intervals across your working days: 25/5, 50/10, and 90/15 (90 minutes of focus, a 15-minute break). At the end of each day, write down one number: how many focus rounds you completed. No other metrics needed. At the end of the week, pick the interval with the most completed rounds and keep it as your default. Completed rounds are the honest measure because they count what you actually did — an interval that feels productive but that you abandon by round two has told you something too.",
+      "items": [
+        {
+          "title": "The worked week",
+          "body": "Monday and Tuesday on 25/5, Wednesday and Thursday on 50/10, Friday on 90/15. Suppose the tallies come out as 5, 6, 4, 3, and 2 completed rounds: 25/5 wins with eleven rounds over two days, and that is your default going forward — not because it should win, but because on your days, with your tasks, it did."
+        },
+        {
+          "title": "One variable at a time",
+          "body": "Keep everything else constant during the test week: same tasks where possible, same start time, same place. If Wednesday goes badly for reasons that have nothing to do with the interval, note that next to the tally so the bad day does not quietly condemn 50/10."
+        },
+        {
+          "title": "Re-run it when your work changes",
+          "body": "An interval that fits exam season may not fit a project season. The test costs one week; rerun it whenever your kind of work changes shape."
+        }
+      ]
+    },
+    {
+      "id": "set-your-interval",
+      "title": "Set your interval and keep it",
+      "body": "Once the test week names your interval, set it once and stop renegotiating with yourself. On the [focus timer](/focus-timer/), the default opens at 25 minutes of focus with a 5-minute short break; in the timer's settings you can edit the focus, short break, and long break lengths, and the number of rounds before the long break, so whichever interval won your week becomes one press of start. That is the practical answer to what is the best pomodoro interval: 25/5 to begin, tested against 50/10 and 90/15 for one week, and the winner kept. If you are still building the habit itself, the [pomodoro technique explainer](/pomodoro-technique/) covers the rules that sit around the interval — one task per round, counting completed rounds, handling interruptions — and this page's timer is ready when you are.",
+      "items": [
+        {
+          "title": "Fix the common mistakes",
+          "body": "Skipping breaks (they are part of the interval), changing lengths mid-week during the test (it ruins the comparison), and judging an interval by how a single round felt instead of by completed rounds across the week."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I change the timer's default lengths to something other than 25/5?",
+      "answer": "Yes. The timer opens at 25/5, but focus, short break, and long break lengths — and the rounds before the long break — are all editable in the timer's settings, so any interval from your test week runs on the same timer."
+    },
+    {
+      "question": "Is 90/15 too long to try?",
+      "answer": "Try it for the test week's day anyway. Many people find 90 minutes too long to start on, and that result is useful data: it rules out the longest interval and usually points you back to 25/5 or 50/10."
+    },
+    {
+      "question": "What if my days are too short for even four rounds?",
+      "answer": "Two or three rounds with a long break after them is a better day than an untested plan you abandon. Set the long break to arrive after the round count your days actually allow."
+    }
+  ]
+}

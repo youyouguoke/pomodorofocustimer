@@ -350,6 +350,17 @@
       "navLabel": "About Pomodoro Timer",
       "lastModified": "2026-12-24",
       "canonical": "/about-pomodoro-timer/"
+    },
+    {
+      "path": "/best-pomodoro-interval/",
+      "contentKey": "best-pomodoro-interval",
+      "role": "guide",
+      "title": "What Is the Best Pomodoro Interval? (25/5 vs 50/10)",
+      "description": "The classic 25/5 is the best starting pomodoro interval, with a longer break after four rounds. Test 25/5, 50/10 and 90/15 for a week and start a round on the page.",
+      "index": true,
+      "navLabel": "Best Interval",
+      "lastModified": "2026-12-25",
+      "canonical": "/best-pomodoro-interval/"
     }
   ],
   "nav": [
@@ -381,6 +392,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "Best Interval",
+          "href": "/best-pomodoro-interval/"
         },
         {
           "label": "About Pomodoro Timer",
@@ -1513,6 +1528,10 @@
         {
           "label": "Pomodoro Technique",
           "href": "/pomodoro-technique/"
+        },
+        {
+          "label": "Best Interval",
+          "href": "/best-pomodoro-interval/"
         },
         {
           "label": "About Pomodoro Timer",
