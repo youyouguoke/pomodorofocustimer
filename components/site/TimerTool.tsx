@@ -51,7 +51,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const [shareStatus, setShareStatus] = useState("");
   const [fullscreen, setFullscreen] = useState(false);
   const [proHint, setProHint] = useState(false);
-  const [foldOpen, setFoldOpen] = useState(true);
+  const [foldOpen, setFoldOpen] = useState(false);
 
   const endAt = useRef<number | null>(null);
   const settingsRef = useRef(settings);
@@ -275,7 +275,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   return (
     <>
     {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it. */}
-    <div className="timer-stack" data-instrument="" data-timer="" data-capability="focus-countdown" data-operation="tool-spec" data-state={frameState} data-phase={phase} data-tool-output="">
+    <div className="timer-stack" data-instrument="" data-timer="" data-state={frameState} data-phase={phase} data-tool-output="">
     <div className="timer timer-head" data-state={frameState} data-phase={phase}>
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
@@ -305,7 +305,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
           </div>
         )}
 
-        <div className="actions">
+        <div className="actions capability-actions">
           <button type="button" className="primary" data-primary="" data-tool-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
             {primaryLabel}
           </button>
