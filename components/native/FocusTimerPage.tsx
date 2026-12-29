@@ -15,12 +15,12 @@ export default function FocusTimerPage(props: NativeRouteProps) {
         <HeroTool id="timer" title={content.h1} lead={content.heroText}>
           <TimerTool t={t} single />
         </HeroTool>
-        <PageSections content={content} t={t} toolHref="#timer" />
         <Container className="ss-section-related">
           <p>
             Studying for an exam? The <a href="/study-timer/">Pomodoro Timer for Studying</a> runs the classic 25/5 round with study-specific guidance.
           </p>
         </Container>
+        <PageSections content={content} t={t} toolHref="#timer" />
         <Closing
           title="Start your 25/5 round"
           line="Set your lengths above, press Start, and the timer runs the classic round for you."
