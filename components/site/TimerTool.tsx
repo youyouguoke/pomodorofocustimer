@@ -263,7 +263,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const base = phase === "focus" ? (single ? "" : formatMessage(t.sessionOf, { n: session, total: settings.longEvery })) : formatMessage(t.breakAfter, { n: phase === "long" ? settings.longEvery : session });
   const under = [base, endPart ? formatMessage(t.endsAt, { time: endPart }) : ""].filter(Boolean).join(" · ");
   const running = status === "running";
-  const frameState = justFinished && !running ? "done" : error && status === "idle" ? "error" : running ? "running" : status === "paused" ? "paused" : "idle";
+  const frameState = justFinished && !running ? "success" : running ? "running" : "idle";
   const primaryLabel = running ? t.pause : status === "paused" ? t.resume : t.start;
 
   const ticks = Array.from({ length: TOTAL_TICKS }, (_, i) => {
