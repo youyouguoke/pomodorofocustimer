@@ -12,6 +12,7 @@ import FocusTimerPage from "./FocusTimerPage";
 import FiveMinuteTimerPage from "./FiveMinuteTimerPage";
 import PricingPage from "./PricingPage";
 import PomodoroTechniquePage from "./PomodoroTechniquePage";
+import StudyTimerPage from "./StudyTimerPage";
 import BestPomodoroIntervalPage from "./BestPomodoroIntervalPage";
 import AboutPomodoroTimerPage from "./AboutPomodoroTimerPage";
 import AdhdTimerPage from "./AdhdTimerPage";
@@ -39,6 +40,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/focus-timer/": FocusTimerPage,
   "/pricing/": PricingPage,
   "/pomodoro-technique/": PomodoroTechniquePage,
+  "/study-timer/": StudyTimerPage,
   "/best-pomodoro-interval/": BestPomodoroIntervalPage,
   "/about-pomodoro-timer/": AboutPomodoroTimerPage,
   "/pomodoro-timer-for-adhd/": AdhdTimerPage,

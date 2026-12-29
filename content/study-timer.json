@@ -1,0 +1,86 @@
+{
+  "title": "Pomodoro Timer for Studying – Start a 25/5 Study Round",
+  "description": "A study timer you can start right now: run a 25/5 pomodoro round for studying, learn why the method beats fatigue, and pick 50/10 or 5-minute variants.",
+  "h1": "Pomodoro Timer for Studying",
+  "heroText": "The timer below is already set to a 25/5 study round: one 25-minute focus session, one 5-minute break. Write your study task in the task bar, press Start, and the countdown runs in your browser — alarm and notification at the end, and it switches to the break by itself.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "timer",
+      "title": "Your study timer",
+      "body": "This is the site's timer, preset for studying. The countdown runs on a timestamp inside your browser, so it keeps counting even if the tab loses focus. When a session ends you get the alarm and a browser notification, and the dial switches to the break automatically. No sign-up, no install: the timer is the page."
+    },
+    {
+      "id": "how-to-use-for-study",
+      "title": "How to use it for a study session",
+      "body": "Start with one task, not the whole syllabus. Write it in the task bar above the dial — one chapter, one problem set, one set of flashcards — and press Start. Work on that task and nothing else until the alarm rings at 25 minutes. When it rings, stand up and take the full 5-minute break: water, a look out the window, no feeds. Then tick the task off as one finished session and press Start again for the next round. The counter under the dial adds up your completed sessions, so at the end of the evening you can see your real study time in finished pomodoros — not a guess about how long you sat at the desk. After four sessions the timer gives you a longer break, the way the full method arranges it.",
+      "items": [
+        {
+          "title": "One task per session",
+          "body": "If you drift to another subject mid-session, the session stops being one pomodoro. Note where you stopped and start a fresh round on the new task."
+        },
+        {
+          "title": "Tick what finished",
+          "body": "A session that felt messy still counts if you stayed on the task until the alarm. The counter is honest; use it that way."
+        }
+      ]
+    },
+    {
+      "id": "why-it-works-for-studying",
+      "title": "Why the pomodoro method fits studying",
+      "body": "The hard part of studying is usually starting, not the material. A 25-minute session is a small promise: you are not committing to the evening, only to the next quarter hour, and that is a promise easy enough to keep when the task looks dull. The short breaks do the second job — they split study time into stretches short enough that fatigue never fully builds, so the fourth round starts as fresh as the first. And the counter does the third: instead of ending the day unsure whether you studied enough, you can look at the finished sessions and see the study time you actually banked. The method asks nothing about how smart you are or how much you retained; it only makes the start small, the rests regular and the record visible."
+    },
+    {
+      "id": "study-variants",
+      "title": "Study variants: 25/5, 50/10 and 5-minute drills",
+      "body": "The 25/5 round on this page suits most study: revision, problem sets, reading with exercises, anything made of shortish units. For deep study blocks — a long proof, a thesis chapter, a code assignment that takes ten minutes to re-enter each time — the [50/10 timer](/50-10-timer/) runs longer sessions with fewer, longer breaks, so you spend less of the hour warming up. For short drills — vocabulary sprints, formula warm-ups, a quick review before a class — the [5-minute timer](/5-minute-timer/) runs a single short round. A simple way to choose: revision and mixed subjects stay on 25/5, one hard long task moves to 50/10, and warm-ups or drills take the 5-minute round. If you want a general-purpose preset rather than the study one, the [focus timer](/focus-timer/) starts on the classic setting too.",
+      "items": [
+        {
+          "title": "25/5 for revision and mixed subjects",
+          "body": "Short units, frequent breaks, and a counter that shows the day's total. The default for most study evenings."
+        },
+        {
+          "title": "50/10 for deep study blocks",
+          "body": "When one task takes real time to re-enter, longer sessions protect the momentum. The link above opens the timer already set to it."
+        },
+        {
+          "title": "5 minutes for drills and warm-ups",
+          "body": "A sprint you can always agree to. Good for getting started when even 25 minutes feels like too much."
+        }
+      ]
+    },
+    {
+      "id": "what-you-get",
+      "title": "What the timer gives you",
+      "body": "Everything on this page runs in your browser: the countdown, the alarm and browser notification when a session ends, the automatic switch to breaks. The task list holds your study tasks and the daily counter shows the sessions you finished today. There is nothing to sign up for and nothing to install to use the timer here."
+    },
+    {
+      "id": "learn-the-method",
+      "title": "Going deeper than one session",
+      "body": "This page gets you started; two others carry the background. [What a pomodoro timer is](/about-pomodoro-timer/) explains what the tool counts and how the timer differs from the technique. [The pomodoro technique itself](/pomodoro-technique/) takes the method rule by rule — Francesco Cirillo's original 25-minute timer, how short and long breaks are arranged, what to do when you are interrupted mid-session, and how many pomodoros to plan for a day."
+    },
+    {
+      "id": "start-now",
+      "title": "Start your first round",
+      "body": "Scroll back to the timer, write the one study task you have been putting off, and press Start. Twenty-five minutes from now the alarm rings, the break begins, and the counter shows the first session of your evening banked."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the timer keep running if I switch tabs or lock my phone?",
+      "answer": "The countdown is kept on a timestamp, not on the tab staying open, so it continues when you switch away. The alarm and browser notification sound when the session ends."
+    },
+    {
+      "question": "Can I change 25/5 to different lengths for studying?",
+      "answer": "Yes. The 50/10 timer link above opens the long study rhythm already set, and the 5-minute timer covers short drills; the timer on this page also takes custom lengths under its options."
+    },
+    {
+      "question": "Do I need an account to study with this timer?",
+      "answer": "No. The timer, the task list and the daily counter all work in the browser without signing in or installing anything."
+    },
+    {
+      "question": "How many study sessions should I plan in one evening?",
+      "answer": "Plan fewer than feels impressive — four finished 25/5 rounds is a real study evening, and the counter under the dial shows you what you actually completed so tomorrow's plan can be honest."
+    }
+  ]
+}
