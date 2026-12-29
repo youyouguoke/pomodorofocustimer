@@ -398,6 +398,7 @@ summary:focus-visible {
 .timer .more summary::before { content: ""; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(-45deg); transition: transform var(--transition); }
 .timer .more[open] summary::before { transform: rotate(45deg); }
 .timer .more summary:hover { color: var(--cream); }
+.timer .field-conditional[data-active="false"] { opacity: 0.55; }
 .timer .opts {
   background: rgba(0, 0, 0, 0.22);
   border-radius: var(--radius);

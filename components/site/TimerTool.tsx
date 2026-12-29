@@ -51,7 +51,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const [shareStatus, setShareStatus] = useState("");
   const [fullscreen, setFullscreen] = useState(false);
   const [proHint, setProHint] = useState(false);
-  const [foldOpen, setFoldOpen] = useState(false);
+  const [foldOpen, setFoldOpen] = useState(true);
 
   const endAt = useRef<number | null>(null);
   const settingsRef = useRef(settings);
@@ -306,7 +306,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         )}
 
         <div className="actions">
-          <button type="button" className="primary" data-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
+          <button type="button" className="primary" data-primary="" data-tool-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
             {primaryLabel}
           </button>
           <span className="key">Space</span>

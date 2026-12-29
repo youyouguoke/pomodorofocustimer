@@ -84,7 +84,7 @@ export function TimerOptions(props: Props) {
             </select>
           </label>
           <button type="button" className="secondary test-alarm" onClick={props.onTestAlarm} aria-busy={props.testing}>{t.testAlarm}</button>
-          <label className="field" hidden={settings.alarm !== "custom"}>
+          <label className="field field-conditional" data-active={settings.alarm === "custom"}>
             <span>{t.optAlarmFile}</span>
             <span className="upload">
               <input name="pfile" id="pfile" data-tool-input="pfile" type="file" accept="audio/*" onChange={(e) => {

@@ -2,7 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
-import { HeroTool } from "@/components/Layout";
+import { HeroTool, Container } from "@/components/Layout";
 import TimerTool from "@/components/site/TimerTool";
 
 export default function Page5010TimerPage(props: NativeRouteProps) {
@@ -16,6 +16,11 @@ export default function Page5010TimerPage(props: NativeRouteProps) {
           <TimerTool t={t} initial={{ focus: 50, short: 10, long: 25 }} />
         </HeroTool>
         <PageSections content={content} t={t} toolHref="#timer" closingId="start-a-session" closingAction="Start the 50/10 timer" />
+        <Container className="ss-section-related">
+          <p>
+            Prefer the classic rhythm for revision? The <a href="/study-timer/">Pomodoro Timer for Studying</a> runs 25/5 with study-specific guidance.
+          </p>
+        </Container>
       </main>
       <SiteFooter config={config} />
     </>

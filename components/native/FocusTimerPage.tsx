@@ -2,7 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
-import { HeroTool } from "@/components/Layout";
+import { HeroTool, Container } from "@/components/Layout";
 import TimerTool from "@/components/site/TimerTool";
 
 export default function FocusTimerPage(props: NativeRouteProps) {
@@ -16,6 +16,11 @@ export default function FocusTimerPage(props: NativeRouteProps) {
           <TimerTool t={t} single />
         </HeroTool>
         <PageSections content={content} t={t} toolHref="#timer" />
+        <Container className="ss-section-related">
+          <p>
+            Studying for an exam? The <a href="/study-timer/">Pomodoro Timer for Studying</a> runs the classic 25/5 round with study-specific guidance.
+          </p>
+        </Container>
       </main>
       <SiteFooter config={config} />
     </>

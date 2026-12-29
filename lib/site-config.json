@@ -361,6 +361,17 @@
       "navLabel": "Best Interval",
       "lastModified": "2026-12-25",
       "canonical": "/best-pomodoro-interval/"
+    },
+    {
+      "path": "/study-timer/",
+      "contentKey": "study-timer",
+      "role": "tool_variant",
+      "title": "Pomodoro Timer for Studying – Start a 25/5 Study Round",
+      "description": "A study timer you can start right now: run a 25/5 pomodoro round for studying, learn why the method beats fatigue, and pick 50/10 or 5-minute variants.",
+      "index": true,
+      "navLabel": "Study Timer",
+      "lastModified": "2026-12-29",
+      "canonical": "/study-timer/"
     }
   ],
   "nav": [
@@ -384,6 +395,10 @@
         {
           "label": "Focus Timer",
           "href": "/focus-timer/"
+        },
+        {
+          "label": "Study Timer",
+          "href": "/study-timer/"
         },
         {
           "label": "50/10 Timer",
@@ -1516,6 +1531,10 @@
         {
           "label": "Pomodoro Timer",
           "href": "/"
+        },
+        {
+          "label": "Study Timer",
+          "href": "/study-timer/"
         },
         {
           "label": "Focus Timer",
