@@ -263,7 +263,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const base = phase === "focus" ? (single ? "" : formatMessage(t.sessionOf, { n: session, total: settings.longEvery })) : formatMessage(t.breakAfter, { n: phase === "long" ? settings.longEvery : session });
   const under = [base, endPart ? formatMessage(t.endsAt, { time: endPart }) : ""].filter(Boolean).join(" · ");
   const running = status === "running";
-  const frameState = justFinished && !running ? "success" : running ? "running" : "idle";
+  const frameState = justFinished && !running ? "success" : running ? "running" : status === "paused" ? "paused" : error ? "error" : "idle";
   const primaryLabel = running ? t.pause : status === "paused" ? t.resume : t.start;
 
   const ticks = Array.from({ length: TOTAL_TICKS }, (_, i) => {
@@ -306,7 +306,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         )}
 
         <div className="actions">
-          <button type="button" className="primary" data-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
+          <button type="button" className="primary" data-primary="" data-tool-primary="true" onClick={start} aria-label={primaryLabel}>
             {primaryLabel}
           </button>
           <span className="key">Space</span>
@@ -315,7 +315,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         </div>
         {error && <p className="tool-error" role="alert">{error}</p>}
 
-        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-operation="tool-spec" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
+        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>

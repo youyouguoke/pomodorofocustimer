@@ -13,7 +13,7 @@ export default function PricingPage(props: NativeRouteProps) {
       <SiteHeader config={config} path={props.route.path} />
       <main id="main">
         <HeroTool id="plans" title={content.h1} lead={content.heroText}>{null}</HeroTool>
-        <PageSections content={content} t={t} toolHref="/" />
+        <PageSections content={content} t={t} toolHref="/" sectionIdMap={{ plans: "plans-list" }} faqId="pricing-questions" />
       </main>
       <SiteFooter config={config} />
     </>

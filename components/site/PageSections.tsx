@@ -4,14 +4,14 @@ import { formatMessage } from "@/lib/ui-strings";
 import { inline, Section as KitSection, Points, Faq, Closing } from "@/components/Layout";
 
 /** The page's approved sections in array order; each id gets its own markup. */
-export function PageSections({ content, t, toolHref = "/", closingId, closingAction }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string; closingAction?: string }) {
+export function PageSections({ content, t, toolHref = "/", closingId, closingAction, sectionIdMap, faqId }: { content: PageContent; t: UiStrings; toolHref?: string; closingId?: string; closingAction?: string; sectionIdMap?: Record<string, string>; faqId?: string }) {
   const aliases = (content as { aliases?: { id: string; sectionId: string }[] }).aliases ?? [];
   const faqAliases = aliases.filter((al) => al.sectionId === "faq");
   return (
     <>
       {(content as Partial<{ updatedAt: string }>).updatedAt ? <p className="table-checked page-updated"><time dateTime={(content as Partial<{ updatedAt: string }>).updatedAt}>{formatMessage(t.pageUpdated, { date: new Date((content as Partial<{ updatedAt: string }>).updatedAt as string).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" }) })}</time></p> : null}
       {(content.sections ?? []).map((s) => (
-        <KitSection key={s.id} id={s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
+        <KitSection key={s.id} id={(sectionIdMap?.[s.id] as string | undefined) ?? s.id} title={s.title} lead={s.body ? inline(s.body) : undefined}>
           {aliases.filter((al) => al.sectionId === s.id).map((al) => <span key={al.id} id={al.id} className="alias-anchor" />)}
           {s.steps?.length ? <ol className="steps">{s.steps.map((st, i) => <li key={i}>{inline(String(typeof st === "string" ? st : (st as any).text ?? (st as any).title ?? ""))}</li>)}</ol> : null}
           {s.items?.length ? <Points items={s.items.map((it: any) => ({ title: it.title, text: it.body ? inline(it.body) : undefined }))} /> : null}
@@ -20,7 +20,7 @@ export function PageSections({ content, t, toolHref = "/", closingId, closingAct
         </KitSection>
       ))}
       {content.faq?.length ? (
-        <KitSection id="faq" title={(content as { faqTitle?: string }).faqTitle ?? t.faqTitle}>
+        <KitSection id={faqId ?? "faq"} title={(content as { faqTitle?: string }).faqTitle ?? t.faqTitle}>
           {faqAliases.map((al) => <span key={al.id} id={al.id} className="alias-anchor" />)}
           <Faq items={content.faq.map((f) => ({ question: f.question, answer: inline(f.answer) }))} />
         </KitSection>
