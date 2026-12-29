@@ -2,8 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
-import { HeroTool } from "@/components/Layout";
-import { Container } from "@/components/Layout";
+import { HeroTool, Container, Closing } from "@/components/Layout";
 import TimerTool from "@/components/site/TimerTool";
 
 export default function StudyTimerPage(props: NativeRouteProps) {
@@ -25,6 +24,11 @@ export default function StudyTimerPage(props: NativeRouteProps) {
             <a href="/pomodoro-technique/">The Pomodoro Technique</a>
           </p>
         </Container>
+        <Closing
+          title="Start your study round"
+          line="Press Start above and the study preset runs a 25/5 round while you stay on the page."
+          action={<a href="#timer">Start</a>}
+        />
       </main>
       <SiteFooter config={config} />
     </>

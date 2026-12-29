@@ -2,7 +2,7 @@ import type { NativeRouteProps } from "./registry";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { PageSections } from "@/components/site/PageSections";
-import { HeroTool, Container } from "@/components/Layout";
+import { HeroTool, Container, Closing } from "@/components/Layout";
 import TimerTool from "@/components/site/TimerTool";
 
 export default function Page5010TimerPage(props: NativeRouteProps) {
@@ -21,6 +21,11 @@ export default function Page5010TimerPage(props: NativeRouteProps) {
             Prefer the classic rhythm for revision? The <a href="/study-timer/">Pomodoro Timer for Studying</a> runs 25/5 with study-specific guidance.
           </p>
         </Container>
+        <Closing
+          title="Start your 50/10 round"
+          line="Press Start above and the timer runs one 50/10 round from where you are."
+          action={<a href="#timer">Start</a>}
+        />
       </main>
       <SiteFooter config={config} />
     </>

@@ -440,11 +440,12 @@ summary:focus-visible {
   width: 100%;
   background: transparent;
   padding: 0;
-  border: 0;
+  border: 1px solid rgba(246, 239, 227, 0.45);
+  border-radius: 6px;
   cursor: pointer;
 }
-.timer input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: rgba(246, 239, 227, 0.4); }
-.timer input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: rgba(246, 239, 227, 0.4); }
+.timer input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; background: var(--cream); }
+.timer input[type="range"]::-moz-range-track { height: 6px; border-radius: 3px; background: var(--cream); }
 .timer input[type="range"]::-webkit-slider-thumb { appearance: none; width: 22px; height: 22px; border-radius: 50%; background: var(--cream); margin-top: -8px; border: 3px solid var(--accent); }
 .timer input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--cream); border: 3px solid var(--accent); }
 .timer input[type="range"]:hover::-webkit-slider-thumb { background: #fff; }
@@ -514,6 +515,15 @@ summary:focus-visible {
 .ss-plan[data-featured] li { color: var(--teal-text); }
 .ss-closing { background: var(--bg-deep); }
 .ss-closing h2, .ss-closing p { color: var(--cream); }
+/* Contact form submit shares the site's primary look (accent fill, full radius). */
+form[data-shipsite-contact] button[type="submit"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: transparent;
+  border-radius: 999px;
+}
+/* Sections rendered directly in main sit on the page's shared feature edge, like every other block. */
+main > .ss-container { inline-size: auto; margin-inline: 0; }
 .ss-closing .ss-closing-action a {
   background: var(--accent);
   color: var(--on-accent);

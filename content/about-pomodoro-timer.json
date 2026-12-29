@@ -13,7 +13,7 @@
     {
       "id": "what-is-a-pomodoro-timer",
       "title": "What is a pomodoro timer?",
-      "body": "A pomodoro timer is a countdown tool built around one rhythm: 25 minutes of focus on a single task, then a short break of about 5 minutes, then the next session. That is the pomodoro timer meaning in one sentence — it is not a general clock with extra dials, it is a timer whose whole job is this cycle. How does a pomodoro timer work in practice? You type your task, press Start, and forget about time. At 25 minutes the timer reminds you the session is over, banks it in a session count, and switches you into the break. After a set number of sessions it switches you into a longer break instead. You never set the durations by hand each time; the tool carries the rhythm so you only carry the task.",
+      "body": "A pomodoro timer is a countdown tool built around one rhythm: 25 minutes of focus on a single task, then a short break of about 5 minutes, then the next session. That is the pomodoro timer meaning in one sentence — it is not a general clock with extra dials, it is a timer whose whole job is this cycle. How does a pomodoro timer work in practice? You type your task, press Start, and forget about time. When the countdown reaches zero, the session is finished and the break begins. After a set number of sessions it switches you into a longer break instead. You never set the durations by hand each time; the tool carries the rhythm so you only carry the task.",
       "items": [
         {
           "title": "It counts down, not up",
@@ -54,7 +54,7 @@
       "body": "A pomodoro timer is precise about what it measures, and clear-eyed sites are honest about what it does not. What it counts: focus minutes, in units of finished 25-minute sessions; and the break rhythm — short breaks after each session, a long break after a set number of them. Together those give you a session count for the day, which is the most useful number the tool produces: not how long you sat, but how many complete rounds of focus you finished.",
       "items": [
         {
-          "title": "It counts focus minutes and finished sessions",
+          "title": "A finished session is the unit of the count",
           "body": "Every completed 25-minute session is one unit in the count. A session you abandoned mid-way is not half a unit; it is simply not counted, which keeps the day's number honest."
         },
         {
