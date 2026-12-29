@@ -6,7 +6,7 @@
   "ctas": [],
   "sections": [
     {
-      "id": "timer",
+      "id": "your-study-timer",
       "title": "Your study timer",
       "body": "This is the site's timer, preset for studying. The countdown runs on a timestamp inside your browser, so it keeps counting even if the tab loses focus. When a session ends you get the alarm and a browser notification, and the dial switches to the break automatically. No sign-up, no install: the timer is the page."
     },

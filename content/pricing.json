@@ -12,7 +12,7 @@
   ],
   "sections": [
     {
-      "id": "plans",
+      "id": "plans-overview",
       "title": "Choose your plan",
       "body": "Two ways to use the same timer. Pay monthly or pay for a year and spend less.",
       "items": [
@@ -69,7 +69,7 @@
       }
     },
     {
-      "id": "faq",
+      "id": "billing-questions",
       "title": "Billing questions",
       "body": "Secure checkout. You can cancel any time."
     }
