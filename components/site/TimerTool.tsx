@@ -274,8 +274,10 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
 
   return (
     <>
-    {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it. */}
-    <div className="timer-stack" data-instrument="" data-timer="" data-capability="focus-countdown" data-operation="tool-spec" data-state={frameState} data-phase={phase} data-tool-output="">
+    {/* One instrument wraps the dial panel and its settings fold, so every input belongs to the tool that reads it.
+        The focus surface is this root instrument: the real-use run looks for data-capability here, and the
+        duration, alarm, file and Start controls all sit inside it. */}
+    <div className="timer-stack" data-instrument="" data-timer="" data-state={frameState} data-phase={phase} data-tool-output="" data-capability="focus-countdown" data-operation="tool-spec">
     <div className="timer timer-head" data-state={frameState} data-phase={phase}>
       <style>{`@keyframes timer-enter{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}`}</style>
       <div className="dialwrap" role="timer" aria-live="off" aria-label={`${label} ${digits}`}>
