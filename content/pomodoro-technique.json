@@ -1,8 +1,8 @@
 {
-  "title": "Pomodoro Technique: Rules, Long Breaks, Interruptions and Daily Count",
-  "description": "The pomodoro technique in one page: how long a pomodoro is, how short and long breaks are arranged, what to do when interrupted at 10:40, and a worked weekday schedule.",
+  "title": "How Long Is a Pomodoro? 25 Minutes, Breaks and the Rules",
+  "description": "A pomodoro is 25 minutes on one task, then a 5-minute break, with a longer break after four rounds. See the worked times and start a 25/5 timer on the page.",
   "h1": "The Pomodoro Technique, Rule by Rule",
-  "heroText": "One task, one timed focus session, a short break, and a long break after four rounds. This page explains the pomodoro technique with worked times, an interruption example and a weekday schedule — and ends at a timer preset to 25/5.",
+  "heroText": "A pomodoro is 25 minutes of focus on a single task, ended by the alarm. A 5-minute break follows each one, and a longer break comes after four rounds. This page walks through those rules with worked times, an interruption at 10:40 and a weekday schedule, then hands you a timer already set to 25/5.",
   "ctas": [
     {
       "href": "#timer",
@@ -18,8 +18,8 @@
     },
     {
       "id": "how-long-is-one-pomodoro",
-      "title": "How long is one pomodoro?",
-      "body": "One pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the session is banked, whatever got done. Those timed stretches are the unit, so a pomodoro is never split: it counts as one or it does not count.",
+      "title": "How long is a pomodoro?",
+      "body": "A pomodoro is 25 minutes of focus on a single task, ended by the alarm and never by the feeling of being finished. Francesco Cirillo, who devised the method as a student in the late 1980s, settled on that length; the timer on this page opens at 25 minutes for that reason. Worked evening: at 19:00 you write the one task in the task bar and press Start; at 19:25 the alarm rings and the session is banked, whatever got done. Those timed stretches are the unit, so a pomodoro is never split: it counts as one or it does not count. If 25 minutes feels short once you can start reliably, the [best pomodoro interval](/best-pomodoro-interval/) page compares 25/5 with 50/10 and gives a one-week test. The short break on its own is a [5 minute timer](/5-minute-timer/).",
       "items": [
         {
           "title": "The unit is time, not the task",

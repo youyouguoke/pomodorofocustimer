@@ -300,11 +300,11 @@
       "path": "/pomodoro-technique/",
       "contentKey": "pomodoro-technique",
       "role": "guide",
-      "title": "What Is the Pomodoro Technique? Steps, Timing and Who It Fits",
-      "description": "Learn what the pomodoro technique is, its five steps, why sessions last 25 minutes, how to adjust durations, and whether it suits you.",
+      "title": "How Long Is a Pomodoro? 25 Minutes, Breaks and the Rules",
+      "description": "A pomodoro is 25 minutes on one task, then a 5-minute break, with a longer break after four rounds. See the worked times and start a 25/5 timer on the page.",
       "index": true,
       "navLabel": "Pomodoro Technique",
-      "lastModified": "2026-12-12",
+      "lastModified": "2026-12-31",
       "canonical": "/pomodoro-technique/"
     },
     {
