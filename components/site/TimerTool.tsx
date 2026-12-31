@@ -12,9 +12,18 @@ import {
 } from "@/lib/pomodoro-engine";
 import { audioCtx, playAlarm, startAmbient, type AlarmKind, type AmbientKind } from "@/lib/timer-sound";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
-import { TimerOptions } from "./TimerOptions";
+import { FocusFields, TimerOptions } from "./TimerOptions";
 
 type Props = { t: UiStrings; initial?: Partial<Settings>; single?: boolean; proHref?: string };
+
+/** Visible Start for the cycle sample: inside cycle-and-stats, not the focus surface. */
+function RecordStart({ label, onStart }: { label: string; onStart: () => void }) {
+  return (
+    <button type="button" className="primary" data-jtbd-action="" onClick={onStart} aria-label={label}>
+      {label}
+    </button>
+  );
+}
 
 const PRO_HINT_KEY = "pomodoro.prohint";
 const DIAL = 300;
@@ -265,6 +274,20 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
   const running = status === "running";
   const frameState = justFinished && !running ? "done" : error && status === "idle" ? "error" : running ? "running" : status === "paused" ? "paused" : "idle";
   const primaryLabel = running ? t.pause : status === "paused" ? t.resume : t.start;
+  const focusFields = (
+    <FocusFields
+      open={foldOpen} onOpen={setFoldOpen}
+      t={t} settings={settings} onChange={patch} single={single}
+      goal={stats.goal} onGoal={(goal) => { const next = { ...statsRef.current, goal: clampGoal(goal) }; statsRef.current = next; setStats(next); saveStats(next); }}
+      onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}
+      notifyStatus={notifyStatus} onRequestNotify={requestNotify}
+      onTestAlarm={testAlarm} testing={testing}
+      ambient={ambient} onAmbient={setAmbient}
+      tasks={tasks} onTasks={setTasks} activeTask={activeTask} onActiveTask={setActiveTask}
+      shareStatus={shareStatus} onShare={share}
+      fullscreen={fullscreen} onFullscreen={toggleFullscreen}
+    />
+  );
 
   const ticks = Array.from({ length: TOTAL_TICKS }, (_, i) => {
     const angle = (i / TOTAL_TICKS) * Math.PI * 2 - Math.PI / 2;
@@ -306,16 +329,22 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
         )}
 
         <div className="actions capability-actions">
-          <button type="button" className="primary" data-primary="" data-tool-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
-            {primaryLabel}
-          </button>
+          <div className="focus-surface" data-capability="focus-countdown">
+            <button type="button" className="primary" data-primary="" data-tool-primary="" data-jtbd-action="" onClick={start} aria-label={primaryLabel}>
+              {primaryLabel}
+            </button>
+            <div className="focus-fields">{focusFields}</div>
+          </div>
           <span className="key">Space</span>
           <button type="button" className="secondary reset" onClick={reset}>{t.reset}</button>
           {status !== "idle" && <button type="button" className="secondary" onClick={skip}>{t.skip}</button>}
         </div>
         {error && <p className="tool-error" role="alert">{error}</p>}
+      </div>
+    </div>
 
-        <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-operation="tool-spec" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
+      <div role="group" className="record" aria-label={t.todayLabel} data-capability="cycle-and-stats" data-operation="tool-spec" data-state={stats.sessions > 0 ? "success" : running ? "working" : "idle"}>
+        <RecordStart label={primaryLabel} onStart={start} />
           <div><span data-today-sessions="">{stats.sessions}</span><small>{t.statSessions}</small></div>
           <div><span data-today-minutes="">{stats.minutes}</span><small>{t.statMinutes}</small></div>
           <div><span data-today-streak="">{stats.streak}</span><small>{t.statStreak}</small></div>
@@ -329,9 +358,6 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
               ) : formatMessage(t.statGoal, { done: stats.sessions, goal: stats.goal })}
             </span>
           </div>
-        </div>
-
-      </div>
     </div>
 
     {/* The fold and the pro note sit in a second panel under the instrument: the first screen asks only
@@ -339,6 +365,7 @@ export default function TimerTool({ t, initial, single = false, proHref }: Props
     <div className="timer timer-foot" data-phase={phase}>
       <TimerOptions
         open={foldOpen} onOpen={setFoldOpen}
+        focusSlot={focusFields}
         t={t} settings={settings} onChange={patch} single={single}
         goal={stats.goal} onGoal={(goal) => { const next = { ...statsRef.current, goal: clampGoal(goal) }; statsRef.current = next; setStats(next); saveStats(next); }}
         onFile={async (buf) => { const ctx = audioCtx(); fileBuffer.current = buf && ctx ? await ctx.decodeAudioData(buf) : null; }}

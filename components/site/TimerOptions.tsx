@@ -2,7 +2,7 @@
 
 // The timer's fold of settings: durations, alarm, ambient sound, notifications, tasks, share and display.
 
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { TASKS_KEY, MINUTES_MAX, GOAL_MAX, GOAL_MIN, type Settings, type Task } from "@/lib/pomodoro-engine";
 import type { AlarmKind, AmbientKind } from "@/lib/timer-sound";
 import { formatMessage, type UiStrings } from "@/lib/ui-strings";
@@ -29,6 +29,7 @@ type Props = {
   onShare: () => void;
   fullscreen: boolean;
   onFullscreen: () => void;
+  focusSlot?: ReactNode;
   open: boolean;
   onOpen: (open: boolean) => void;
 };
@@ -36,21 +37,52 @@ type Props = {
 const ALARMS: AlarmKind[] = ["beep", "chime", "bell", "custom", "silent"];
 const AMBIENT: AmbientKind[] = ["rain", "cafe", "brown"];
 
+export function FocusFields(props: Props) {
+  const { t, settings, onChange } = props;
+  const [fileName, setFileName] = useState("");
+  const alarmText = (kind: AlarmKind) => kind === "beep" ? t.optAlarmDigital : kind === "chime" ? t.optAlarmChime : kind === "bell" ? t.optAlarmBell : kind === "custom" ? t.optAlarmCustom : t.optAlarmNone;
+  return (
+    <>
+      <label className="field">
+        <span>{t.optFocus}</span>
+        <input name="pfocus" id="pfocus" data-tool-input="pfocus" type="number" inputMode="numeric" min={1} max={MINUTES_MAX} step={1} value={settings.focus} onChange={(e) => onChange({ focus: e.target.value === "" ? undefined : Number(e.target.value) })} />
+        <small>{t.minutesUnit}</small>
+      </label>
+      <label className="field">
+        <span>{t.optAlarm}</span>
+        <select name="palarm" id="palarm" data-tool-input="palarm" value={settings.alarm} onChange={(e) => onChange({ alarm: e.target.value as AlarmKind })}>
+          {ALARMS.map((kind) => <option key={kind} value={kind}>{alarmText(kind)}</option>)}
+        </select>
+      </label>
+      <label className="field field-conditional" data-active={settings.alarm === "custom"}>
+        <span>{t.optAlarmFile}</span>
+        <span className="upload">
+          <input name="pfile" id="pfile" data-tool-input="pfile" type="file" accept="audio/*" onChange={(e) => {
+            const file = e.target.files?.[0] ?? null;
+            setFileName(file ? file.name : "");
+            if (!file) { props.onFile(null); return; }
+            file.arrayBuffer().then((buffer) => props.onFile(buffer)).catch(() => props.onFile(null));
+          }} />
+          <span className="upload-name">{fileName || t.chooseFile}</span>
+        </span>
+      </label>
+    </>
+  );
+}
+
 export function TimerOptions(props: Props) {
   const { t, settings, onChange } = props;
   // The fold's state lives in the tool: the mode buttons above already show each duration.
   const { open, onOpen } = props;
   // A custom alarm needs a file: choosing it unfolds the settings so the file field is in view.
   const needsFile = settings.alarm === "custom";
-  const [fileName, setFileName] = useState("");
   const [draft, setDraft] = useState("");
-  const alarmText = (kind: AlarmKind) => kind === "beep" ? t.optAlarmDigital : kind === "chime" ? t.optAlarmChime : kind === "bell" ? t.optAlarmBell : kind === "custom" ? t.optAlarmCustom : t.optAlarmNone;
   const ambientText = (kind: AmbientKind) => kind === "rain" ? t.ambientRain : kind === "cafe" ? t.ambientCafe : t.ambientBrown;
 
   const numberField = (name: string, label: string, value: number, max: number) => (
     <label className="field">
       <span>{label}</span>
-      <input name={name} id={name} data-tool-input={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name.slice(1)]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
+      <input name={name} type="number" inputMode="numeric" min={1} max={max} step={1} value={value} onChange={(e) => onChange({ [name.slice(1)]: e.target.value === "" ? undefined : Number(e.target.value) } as Partial<Settings>)} />
       <small>{t.minutesUnit}</small>
     </label>
   );
@@ -60,7 +92,7 @@ export function TimerOptions(props: Props) {
       <summary>{t.moreOptions}</summary>
       <div className="opts">
         <div className="opts-grid">
-          {numberField("pfocus", t.optFocus, settings.focus, MINUTES_MAX)}
+          <div className="focus-fields-slot" />
           {numberField("pshort", t.optShort, settings.short, 30)}
           {!props.single && numberField("plong", t.optLong, settings.long, 60)}
           {!props.single && (
@@ -72,30 +104,12 @@ export function TimerOptions(props: Props) {
           )}
           <label className="field">
             <span>{t.optGoal}</span>
-            <input name="pgoal" id="pgoal" data-tool-input="pgoal" type="number" inputMode="numeric" min={GOAL_MIN} max={GOAL_MAX} step={1} value={props.goal} onChange={(e) => props.onGoal(Number(e.target.value))} />
+            <input name="pgoal" type="number" inputMode="numeric" min={GOAL_MIN} max={GOAL_MAX} step={1} value={props.goal} onChange={(e) => props.onGoal(Number(e.target.value))} />
             <small>{t.optGoalUnit}</small>
           </label>
         </div>
         <div className="opt-group">
-          <label className="field">
-            <span>{t.optAlarm}</span>
-            <select name="palarm" id="palarm" data-tool-input="palarm" value={settings.alarm} onChange={(e) => onChange({ alarm: e.target.value as AlarmKind })}>
-              {ALARMS.map((kind) => <option key={kind} value={kind}>{alarmText(kind)}</option>)}
-            </select>
-          </label>
           <button type="button" className="secondary test-alarm" onClick={props.onTestAlarm} aria-busy={props.testing}>{t.testAlarm}</button>
-          <label className="field field-conditional" data-active={settings.alarm === "custom"}>
-            <span>{t.optAlarmFile}</span>
-            <span className="upload">
-              <input name="pfile" id="pfile" data-tool-input="pfile" type="file" accept="audio/*" onChange={(e) => {
-                const file = e.target.files?.[0] ?? null;
-                setFileName(file ? file.name : "");
-                if (!file) { props.onFile(null); return; }
-                file.arrayBuffer().then((buffer) => props.onFile(buffer)).catch(() => props.onFile(null));
-              }} />
-              <span className="upload-name">{fileName || t.chooseFile}</span>
-            </span>
-          </label>
         </div>
 
         <div className="opt-tool" data-capability="alarm-notifications" data-operation="tool-spec" data-state={props.testing ? "working" : props.notifyStatus ? "success" : "idle"}>
